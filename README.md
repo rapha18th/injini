@@ -114,6 +114,44 @@ Feature parity between the Kotlin and Python feature pipelines:
 cd android && ./gradlew testDebugUnitTest --tests "com.injini.app.AudioFeaturesParityTest"
 ```
 
+## Deze-1: the verifier (v0)
+
+Injini is the listening layer of Deze-1, an open Acoustic Language Model for working machines. The plan for Deze-1 is a small language model that reads the change between a machine's healthy baseline and today's recording and says what changed, trained with a reward that pays only for physical claims the audio supports. `src/deze_verify.py` is that reward, and the first piece of the language layer that runs today.
+
+It does two jobs with one set of measurements:
+
+- `evidence(baseline, current, sr)` measures the change and writes it as claims, a `<physics>` block and one plain sentence. Every claim is a number with its own baseline spread. It abstains when the audio cannot support a reading: too quiet, distorted, too short, a pause in the clip, recorded below 16 kHz, or a machine running at a different speed than at enrolment.
+- `verify_claims(claims, baseline, current, sr)` scores claims written by someone else, a person, a template or a language model. A supported claim earns +1, an unsupported or malformed one -1, and a claim about something sound cannot measure (a part, a cause) -0.5. With a change in the audio, the score also rewards covering what the verifier measured.
+
+The measurements are deterministic NumPy and SciPy: broadband level, third-octave band shape, new and lost tones, a shift of the whole tonal family (speed), periodic impacts above 1 kHz, impulsiveness, spectral centroid and flatness. Everything is read at 16 kHz after a steep anti-alias filter, from 30 Hz to 7.6 kHz, so a 48 kHz phone master and a 16 kHz benchmark clip give the same reading. A claim must clear three lines: 3 robust sigmas of the baseline's own variation (the larger of the within-clip and clip-to-clip spread), an absolute size a person could hear, and the largest z the same quantity reached when each baseline clip was checked against the others. The verifier says what changed. It never says why.
+
+```bash
+python src/deze_verify.py --baseline healthy1.wav healthy2.wav healthy3.wav healthy4.wav --current today.wav --json today.json
+python -m pytest tests/test_deze_verify.py
+python bench/deze_verify_bench.py --dcase20 <dcase2020 dev dir> --dcase24 <dcase2024 eval dir> --out bench/deze_verify_results.json
+```
+
+### Bench (public DCASE clips, six-clip baseline per machine type)
+
+| Machine type | Claims on normal clips | Claims on anomalous clips | Abstained | Injected tone | Injected impacts | Injected band | Injected level | Swap: own audio | Swap: other audio |
+|---|---|---|---|---|---|---|---|---|---|
+| dcase20/fan | 83% (n=18) | 67% (n=12) | 0% | 67% | 100% | 33% | 100% | +1.00 | -0.88 |
+| dcase20/pump | 67% (n=18) | 100% (n=12) | 0% | 83% | 83% | 50% | 100% | +1.00 | -0.70 |
+| dcase24/3DPrinter | 42% (n=50) | 60% (n=50) | 0% | 80% | 60% | 80% | 100% | +1.00 | -0.83 |
+| dcase24/AirCompressor | 46% (n=50) | 54% (n=50) | 0% | 70% | 10% | 90% | 100% | +1.00 | -0.77 |
+| dcase24/BrushlessMotor | 48% (n=50) | 50% (n=50) | 40% | 33% | 83% | 83% | 0% | +1.00 | -0.82 |
+| dcase24/HoveringDrone | 8% (n=50) | 18% (n=50) | 0% | 90% | 50% | 90% | 100% | +1.00 | -0.76 |
+| dcase24/RoboticArm | 86% (n=50) | 92% (n=50) | 0% | 29% | 71% | 0% | 43% | +1.00 | -0.59 |
+
+How to read it:
+
+- **Swap** is the result this version exists for. The claims written for an anomalous clip score +1.00 against that clip and fall to between -0.59 and -0.88 when the audio is swapped for another clip. A policy that writes claims without listening earns a negative reward. This is the same audio-swap ablation the Deze-1 language layer must pass in CI.
+- **Injected** changes are known changes added to healthy clips: a tone 14 dB below the clip's level, impacts at 5 to 23 per second, a 6 dB lift in one band, a 6 dB level step. Recall counts the right claim in the right place. Each cell rests on 3 to 10 clips, so read it as direction only. BrushlessMotor's level row is 0% because those clips already sit near full scale and a 6 dB step distorts them, which the verifier correctly refuses.
+- **Claims on normal clips** are high. DCASE normals mix units and operating conditions that six baseline clips do not cover, so the verifier reports differences that are physically present. RoboticArm's test normals, for example, carry tones at 4.8 and 6.6 kHz that appear in none of the six training clips. The field protocol answers this with the same machine, the same operating state and the same phone at enrolment and at every check. Field false-claim rates will be measured against mechanic verdicts and published.
+- **Claims on anomalous clips** barely exceed claims on normal clips. The verifier is a claim checker. Detection stays with the Injini scorer.
+
+Two adversarial review passes (signal processing, reward hacking, robustness) found 42 confirmed defects in earlier drafts. Each is fixed and has a regression test in `tests/test_deze_verify.py`.
+
 ## Limitations
 
 - The public HuggingFace mirror used for evaluation holds 5 of the 7 official DCASE 2025 machine types. ToyCar and ToyTrain are missing. Every result here covers bearing, fan, gearbox, slider, and valve.
@@ -122,4 +160,4 @@ cd android && ./gradlew testDebugUnitTest --tests "com.injini.app.AudioFeaturesP
 
 ## Licences
 
-Code is MIT. EfficientAT weights are MIT (fschmid56/EfficientAT). The DCASE 2025 dev set is CC BY-NC-SA 4.0 and is not redistributed here. Kaggle `zeyadzsm/engine-sounds` declares Apache-2.0. `malakragaie/car-diagnostics-dataset` has no stated licence and is used for local evaluation only.
+Code is MIT. EfficientAT weights are MIT (fschmid56/EfficientAT). The DCASE 2025 dev set is CC BY-NC-SA 4.0 and is not redistributed here. Kaggle `zeyadzsm/engine-sounds` declares Apache-2.0. `malakragaie/car-diagnostics-dataset` has no stated licence and is used for local evaluation only. The verifier bench reads DCASE 2020 Task 2 development clips and DCASE 2024 Task 2 evaluation clips with their released ground truth from local copies; neither is redistributed here.

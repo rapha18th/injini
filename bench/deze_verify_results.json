@@ -1,0 +1,367 @@
+{
+ "version": "0.3.0",
+ "n_baseline_clips": 6,
+ "results": [
+  {
+   "type": "dcase20/fan",
+   "n_baseline": 6,
+   "n_normal": 18,
+   "n_anomaly": 12,
+   "real": {
+    "claim_rate_normal": 0.8333333333333334,
+    "claim_rate_anomaly": 0.6666666666666666,
+    "abstain_normal": 0.0,
+    "abstain_anomaly": 0.0,
+    "auc_change_score": 0.5,
+    "kinds_anomaly": {
+     "band_delta": 10,
+     "new_tone": 12,
+     "level_delta": 2
+    },
+    "kinds_normal": {
+     "band_delta": 23,
+     "new_tone": 17
+    }
+   },
+   "injected": {
+    "tone": {
+     "n": 3,
+     "recall": 0.6666666666666666,
+     "other_claims_per_clip": 0.0
+    },
+    "impacts": {
+     "n": 3,
+     "recall": 1.0,
+     "other_claims_per_clip": 1.0
+    },
+    "band": {
+     "n": 3,
+     "recall": 0.3333333333333333,
+     "other_claims_per_clip": 0.0
+    },
+    "level": {
+     "n": 3,
+     "recall": 1.0,
+     "other_claims_per_clip": 0.0
+    }
+   },
+   "swap": {
+    "pairs": 60,
+    "reward_original": 1.0,
+    "reward_swapped": -0.8810333333333333
+   }
+  },
+  {
+   "type": "dcase20/pump",
+   "n_baseline": 6,
+   "n_normal": 18,
+   "n_anomaly": 12,
+   "real": {
+    "claim_rate_normal": 0.6666666666666666,
+    "claim_rate_anomaly": 1.0,
+    "abstain_normal": 0.0,
+    "abstain_anomaly": 0.0,
+    "auc_change_score": 0.7916666666666666,
+    "kinds_anomaly": {
+     "band_delta": 23,
+     "new_tone": 7,
+     "level_delta": 9
+    },
+    "kinds_normal": {
+     "new_tone": 18,
+     "band_delta": 18
+    }
+   },
+   "injected": {
+    "tone": {
+     "n": 6,
+     "recall": 0.8333333333333334,
+     "other_claims_per_clip": 0.0
+    },
+    "impacts": {
+     "n": 6,
+     "recall": 0.8333333333333334,
+     "other_claims_per_clip": 0.6666666666666666
+    },
+    "band": {
+     "n": 6,
+     "recall": 0.5,
+     "other_claims_per_clip": 0.0
+    },
+    "level": {
+     "n": 6,
+     "recall": 1.0,
+     "other_claims_per_clip": 0.0
+    }
+   },
+   "swap": {
+    "pairs": 60,
+    "reward_original": 1.0,
+    "reward_swapped": -0.7007833333333334
+   }
+  },
+  {
+   "type": "dcase24/3DPrinter",
+   "n_baseline": 6,
+   "n_normal": 50,
+   "n_anomaly": 50,
+   "real": {
+    "claim_rate_normal": 0.42,
+    "claim_rate_anomaly": 0.6,
+    "abstain_normal": 0.0,
+    "abstain_anomaly": 0.0,
+    "auc_change_score": 0.57,
+    "kinds_anomaly": {
+     "lost_tone": 20,
+     "new_tone": 13,
+     "band_delta": 5
+    },
+    "kinds_normal": {
+     "new_tone": 5,
+     "band_delta": 20,
+     "lost_tone": 5
+    }
+   },
+   "injected": {
+    "tone": {
+     "n": 10,
+     "recall": 0.8,
+     "other_claims_per_clip": 0.7
+    },
+    "impacts": {
+     "n": 10,
+     "recall": 0.6,
+     "other_claims_per_clip": 0.8
+    },
+    "band": {
+     "n": 10,
+     "recall": 0.8,
+     "other_claims_per_clip": 0.0
+    },
+    "level": {
+     "n": 10,
+     "recall": 1.0,
+     "other_claims_per_clip": 0.0
+    }
+   },
+   "swap": {
+    "pairs": 60,
+    "reward_original": 1.0,
+    "reward_swapped": -0.8304666666666667
+   }
+  },
+  {
+   "type": "dcase24/AirCompressor",
+   "n_baseline": 6,
+   "n_normal": 50,
+   "n_anomaly": 50,
+   "real": {
+    "claim_rate_normal": 0.46,
+    "claim_rate_anomaly": 0.54,
+    "abstain_normal": 0.0,
+    "abstain_anomaly": 0.0,
+    "auc_change_score": 0.5306,
+    "kinds_anomaly": {
+     "new_tone": 8,
+     "band_delta": 35,
+     "lost_tone": 4,
+     "centroid_shift": 15,
+     "flatness_shift": 17
+    },
+    "kinds_normal": {
+     "band_delta": 32,
+     "centroid_shift": 10,
+     "flatness_shift": 17,
+     "new_tone": 5,
+     "lost_tone": 5
+    }
+   },
+   "injected": {
+    "tone": {
+     "n": 10,
+     "recall": 0.7,
+     "other_claims_per_clip": 0.9
+    },
+    "impacts": {
+     "n": 10,
+     "recall": 0.1,
+     "other_claims_per_clip": 3.0
+    },
+    "band": {
+     "n": 10,
+     "recall": 0.9,
+     "other_claims_per_clip": 0.0
+    },
+    "level": {
+     "n": 10,
+     "recall": 1.0,
+     "other_claims_per_clip": 0.0
+    }
+   },
+   "swap": {
+    "pairs": 60,
+    "reward_original": 1.0,
+    "reward_swapped": -0.7711000000000001
+   }
+  },
+  {
+   "type": "dcase24/BrushlessMotor",
+   "n_baseline": 6,
+   "n_normal": 50,
+   "n_anomaly": 50,
+   "real": {
+    "claim_rate_normal": 0.48,
+    "claim_rate_anomaly": 0.5,
+    "abstain_normal": 0.4,
+    "abstain_anomaly": 0.42,
+    "auc_change_score": 0.5032,
+    "kinds_anomaly": {
+     "band_delta": 44,
+     "new_tone": 29,
+     "lost_tone": 14,
+     "impulsiveness": 3,
+     "centroid_shift": 1,
+     "flatness_shift": 1
+    },
+    "kinds_normal": {
+     "new_tone": 22,
+     "band_delta": 45,
+     "lost_tone": 10,
+     "centroid_shift": 4,
+     "flatness_shift": 3,
+     "impulsiveness": 1
+    }
+   },
+   "injected": {
+    "tone": {
+     "n": 6,
+     "recall": 0.3333333333333333,
+     "other_claims_per_clip": 0.5
+    },
+    "impacts": {
+     "n": 6,
+     "recall": 0.8333333333333334,
+     "other_claims_per_clip": 1.5
+    },
+    "band": {
+     "n": 6,
+     "recall": 0.8333333333333334,
+     "other_claims_per_clip": 0.0
+    },
+    "level": {
+     "n": 6,
+     "recall": 0.0,
+     "other_claims_per_clip": 0.0
+    }
+   },
+   "swap": {
+    "pairs": 60,
+    "reward_original": 1.0,
+    "reward_swapped": -0.8189333333333333
+   }
+  },
+  {
+   "type": "dcase24/HoveringDrone",
+   "n_baseline": 6,
+   "n_normal": 50,
+   "n_anomaly": 50,
+   "real": {
+    "claim_rate_normal": 0.08,
+    "claim_rate_anomaly": 0.18,
+    "abstain_normal": 0.0,
+    "abstain_anomaly": 0.0,
+    "auc_change_score": 0.5522,
+    "kinds_anomaly": {
+     "band_delta": 15,
+     "centroid_shift": 1,
+     "flatness_shift": 3,
+     "new_tone": 2
+    },
+    "kinds_normal": {
+     "band_delta": 4,
+     "new_tone": 1,
+     "centroid_shift": 1
+    }
+   },
+   "injected": {
+    "tone": {
+     "n": 10,
+     "recall": 0.9,
+     "other_claims_per_clip": 1.2
+    },
+    "impacts": {
+     "n": 10,
+     "recall": 0.5,
+     "other_claims_per_clip": 3.5
+    },
+    "band": {
+     "n": 10,
+     "recall": 0.9,
+     "other_claims_per_clip": 0.0
+    },
+    "level": {
+     "n": 10,
+     "recall": 1.0,
+     "other_claims_per_clip": 0.0
+    }
+   },
+   "swap": {
+    "pairs": 60,
+    "reward_original": 1.0,
+    "reward_swapped": -0.7633333333333334
+   }
+  },
+  {
+   "type": "dcase24/RoboticArm",
+   "n_baseline": 6,
+   "n_normal": 50,
+   "n_anomaly": 50,
+   "real": {
+    "claim_rate_normal": 0.86,
+    "claim_rate_anomaly": 0.92,
+    "abstain_normal": 0.0,
+    "abstain_anomaly": 0.0,
+    "auc_change_score": 0.57,
+    "kinds_anomaly": {
+     "new_tone": 79,
+     "band_delta": 2,
+     "lost_tone": 8,
+     "flatness_shift": 9
+    },
+    "kinds_normal": {
+     "new_tone": 71,
+     "lost_tone": 11,
+     "flatness_shift": 4,
+     "band_delta": 5
+    }
+   },
+   "injected": {
+    "tone": {
+     "n": 7,
+     "recall": 0.2857142857142857,
+     "other_claims_per_clip": 0.42857142857142855
+    },
+    "impacts": {
+     "n": 7,
+     "recall": 0.7142857142857143,
+     "other_claims_per_clip": 1.2857142857142858
+    },
+    "band": {
+     "n": 7,
+     "recall": 0.0,
+     "other_claims_per_clip": 0.0
+    },
+    "level": {
+     "n": 7,
+     "recall": 0.42857142857142855,
+     "other_claims_per_clip": 0.0
+    }
+   },
+   "swap": {
+    "pairs": 60,
+    "reward_original": 1.0,
+    "reward_swapped": -0.5874333333333333
+   }
+  }
+ ]
+}
