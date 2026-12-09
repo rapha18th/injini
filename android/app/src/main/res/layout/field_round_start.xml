@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- R0: pre-flight, mechanic consent and the withdraw contact. Once per round. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <ScrollView
+        android:id="@+id/scroll"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingBottom="16dp">
+
+            <include layout="@layout/field_preflight" />
+
+            <TextView
+                android:id="@+id/consentBody"
+                style="@style/FieldText"
+                android:layout_marginTop="16dp" />
+
+            <LinearLayout
+                android:id="@+id/needHost"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:orientation="vertical" />
+
+            <TextView style="@style/FieldText.Label" android:text="Credit. Needed. Pick one." />
+
+            <com.google.android.material.button.MaterialButtonToggleGroup
+                android:id="@+id/creditGroup"
+                style="@style/FieldToggleGroup"
+                android:orientation="vertical"
+                app:singleSelection="true">
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/creditNameBtn"
+                    style="@style/FieldToggle.Row" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/creditAnonBtn"
+                    style="@style/FieldToggle.Row" />
+            </com.google.android.material.button.MaterialButtonToggleGroup>
+
+            <EditText
+                android:imeOptions="flagNoPersonalizedLearning"
+                android:importantForAutofill="no"
+                android:id="@+id/creditNameEdit"
+                style="@style/FieldEdit"
+                android:hint="Name for credit, as the mechanic writes it"
+                android:inputType="textPersonName|textNoSuggestions"
+                android:visibility="gone" />
+
+            <LinearLayout
+                android:id="@+id/optHost"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:orientation="vertical" />
+
+            <include layout="@layout/field_explained" />
+
+            <TextView style="@style/FieldText.Label" android:text="Withdraw contact (phone). Needed." />
+
+            <EditText
+                android:imeOptions="flagNoPersonalizedLearning"
+                android:importantForAutofill="no"
+                android:id="@+id/withdrawEdit"
+                style="@style/FieldEdit"
+                android:hint="Rairo's phone number"
+                android:inputType="phone" />
+
+            <TextView
+                style="@style/FieldText.Hint"
+                android:text="Typed once. Shown on every receipt. Kept private on this phone." />
+
+            <CheckBox
+                android:id="@+id/attestCheck"
+                style="@style/FieldText"
+                android:layout_marginTop="18dp"
+                android:minHeight="60dp"
+                android:text="Researcher. I, Rairo Mukamuri, explained this form to the mechanic." />
+        </LinearLayout>
+    </ScrollView>
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/startRoundButton"
+        style="@style/FieldButton"
+        android:enabled="false"
+        android:text="Start round" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/mechNoButton"
+        style="@style/FieldButton.Secondary"
+        android:text="Mechanic said no" />
+</LinearLayout>

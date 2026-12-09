@@ -1,0 +1,19 @@
+DEZE-1 FIELD ROUND · HARARE · 9 TO 10 DECEMBER 2026
+Consent for the mechanic
+
+Your judgements are the ground truth for this work. For each machine you will write down whether it is healthy, what you think is wrong, and how sure you are. You do this before seeing anything the Injini app says, so your judgement stays independent.
+
+What is shared
+• Your written judgements, published with the sounds in the CC BY 4.0 dataset.
+• Your words as you wrote them, in English or Shona. Nothing is recorded of your voice.
+• Credit as you choose below. Your phone number and workshop address are never published.
+
+Your choices
+• Taking part is voluntary and you can stop at any point.
+• You can withdraw your judgements until 12 December 2026. After that, we remove them from the next version on request.
+
+[needed] I agree to judge the machines recorded on 9 and 10 December 2026.
+[needed] I agree to my written judgements being published under CC BY 4.0.
+[choice] Credit me by name, as written below.
+[choice] Keep me anonymous. Credit “a Harare mechanic”.
+[optional] Optional. I agree to appear in a short film about the project. My voice is not used.

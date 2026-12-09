@@ -9,9 +9,15 @@
          user-triggered "Sync to Hugging Face" upload in HfSync.kt — never
          automatic, never in the background. Everything else stays offline. -->
     <uses-permission android:name="android.permission.INTERNET" />
+    <!-- Field round: one short buzz after a take has closed. Never during one. -->
+    <uses-permission android:name="android.permission.VIBRATE" />
+    <!-- Field round pre-flight: reads whether Bluetooth is on. Needed only on
+         Android 11 and below; newer versions need no permission for this. -->
+    <uses-permission android:name="android.permission.BLUETOOTH" android:maxSdkVersion="30" />
 
     <application
-        android:allowBackup="true"
+        android:allowBackup="false"
+        android:dataExtractionRules="@xml/data_extraction_rules"
         android:icon="@mipmap/ic_launcher"
         android:label="Injini"
         android:theme="@style/Theme.Injini"
@@ -40,6 +46,26 @@
             android:name=".HfSyncActivity"
             android:exported="false"
             android:label="Sync to Injini Cloud" />
+
+        <!-- Field round (Deze-1). Portrait locked; configChanges keeps a
+             rotation or a screen-size change from recreating the activity
+             mid-take. -->
+        <activity
+            android:name=".field.FieldActivity"
+            android:exported="false"
+            android:label="Field round"
+            android:screenOrientation="portrait"
+            android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|keyboardHidden|uiMode"
+            android:theme="@style/Theme.Injini.Field" />
+
+        <!-- The Install 1 probe screen, opened from the pre-flight strip. -->
+        <activity
+            android:name=".field.FieldProbeActivity"
+            android:exported="false"
+            android:label="Field probe"
+            android:screenOrientation="portrait"
+            android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|keyboardHidden|uiMode"
+            android:theme="@style/Theme.Injini.Field" />
 
         <!-- Only exercised pre-Android 10, for sharing the exported dataset
              zip from its legacy public-Downloads path — see DatasetExporter. -->

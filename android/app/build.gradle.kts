@@ -11,8 +11,8 @@ android {
         applicationId = "com.injini.app"
         minSdk = 26
         targetSdk = 35
-        versionCode = 4
-        versionName = "0.4"
+        versionCode = 5
+        versionName = "0.5-field"
     }
 
     buildTypes {
@@ -46,4 +46,6 @@ dependencies {
     implementation("com.squareup.okhttp3:okhttp:4.12.0")
 
     testImplementation("junit:junit:4.13.2")
+    // The real org.json for JVM unit tests of FieldStore (android.jar only has stubs).
+    testImplementation("org.json:json:20240303")
 }

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Primary buttons: black when ready, light grey while a rule holds them back. -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:color="@color/field_disabled" android:state_enabled="false" />
+    <item android:color="@color/field_text" />
+</selector>

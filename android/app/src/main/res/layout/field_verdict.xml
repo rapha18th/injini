@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- G: the mechanic's verdict, given blind during the 5-minute wait.
+     Neutral black and white choices only: no answer is coloured as right
+     or wrong. Field mode shows no score anywhere. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <TextView
+        android:id="@+id/waitBar"
+        style="@style/FieldText"
+        android:background="@color/field_card"
+        android:padding="10dp"
+        android:textSize="24sp"
+        android:textStyle="bold" />
+
+    <ScrollView
+        android:id="@+id/scroll"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingBottom="16dp">
+
+            <TextView
+                android:id="@+id/verdictBanner"
+                style="@style/FieldText"
+                android:layout_marginTop="8dp"
+                android:textSize="22sp" />
+
+            <TextView style="@style/FieldText.Label" android:text="Overall" />
+
+            <com.google.android.material.button.MaterialButtonToggleGroup
+                android:id="@+id/overallGroup"
+                style="@style/FieldToggleGroup"
+                android:orientation="vertical"
+                app:singleSelection="true">
+
+                <com.google.android.material.button.MaterialButton android:id="@+id/overallHealthy" style="@style/FieldToggle.Row" android:text="Healthy" />
+                <com.google.android.material.button.MaterialButton android:id="@+id/overallSuspected" style="@style/FieldToggle.Row" android:text="Fault suspected" />
+                <com.google.android.material.button.MaterialButton android:id="@+id/overallConfirmed" style="@style/FieldToggle.Row" android:text="Fault confirmed" />
+            </com.google.android.material.button.MaterialButtonToggleGroup>
+
+            <TextView style="@style/FieldText.Label" android:text="How judged. Tick all that apply." />
+
+            <com.google.android.material.button.MaterialButtonToggleGroup
+                android:id="@+id/howJudgedGroup"
+                style="@style/FieldToggleGroup"
+                android:orientation="vertical"
+                app:singleSelection="false">
+
+                <com.google.android.material.button.MaterialButton android:id="@+id/judgedListening" style="@style/FieldToggle.Row" android:text="Listening" />
+                <com.google.android.material.button.MaterialButton android:id="@+id/judgedInspection" style="@style/FieldToggle.Row" android:text="Inspection" />
+                <com.google.android.material.button.MaterialButton android:id="@+id/judgedTool" style="@style/FieldToggle.Row" android:text="Diagnostic tool" />
+                <com.google.android.material.button.MaterialButton android:id="@+id/judgedOwner" style="@style/FieldToggle.Row" android:text="Owner's report" />
+            </com.google.android.material.button.MaterialButtonToggleGroup>
+
+            <TextView style="@style/FieldText.Label" android:text="How sure" />
+
+            <com.google.android.material.button.MaterialButtonToggleGroup
+                android:id="@+id/howSureGroup"
+                style="@style/FieldToggleGroup"
+                app:singleSelection="true">
+
+                <com.google.android.material.button.MaterialButton android:id="@+id/sureSure" style="@style/FieldToggle" android:text="Sure" />
+                <com.google.android.material.button.MaterialButton android:id="@+id/sureFairly" style="@style/FieldToggle" android:text="Fairly sure" />
+                <com.google.android.material.button.MaterialButton android:id="@+id/sureGuess" style="@style/FieldToggle" android:text="A guess" />
+            </com.google.android.material.button.MaterialButtonToggleGroup>
+
+            <TextView style="@style/FieldText.Label" android:text="What and where. Optional." />
+
+            <EditText
+                android:imeOptions="flagNoPersonalizedLearning"
+                android:importantForAutofill="no"
+                android:id="@+id/verdictTextEdit"
+                style="@style/FieldEdit"
+                android:gravity="top|start"
+                android:hint="English or Shona. No names, no plates."
+                android:inputType="textMultiLine|textNoSuggestions"
+                android:minLines="2" />
+
+            <TextView style="@style/FieldText.Label" android:text="Entered by" />
+
+            <com.google.android.material.button.MaterialButtonToggleGroup
+                android:id="@+id/enteredByGroup"
+                style="@style/FieldToggleGroup"
+                android:orientation="vertical"
+                app:singleSelection="true">
+
+                <com.google.android.material.button.MaterialButton android:id="@+id/enteredMechanic" style="@style/FieldToggle.Row" android:text="Mechanic" />
+                <com.google.android.material.button.MaterialButton android:id="@+id/enteredRairo" style="@style/FieldToggle.Row" android:text="Rairo for the mechanic" />
+            </com.google.android.material.button.MaterialButtonToggleGroup>
+        </LinearLayout>
+    </ScrollView>
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/lockVerdictButton"
+        style="@style/FieldButton"
+        android:enabled="false"
+        android:text="Lock verdict" />
+</LinearLayout>

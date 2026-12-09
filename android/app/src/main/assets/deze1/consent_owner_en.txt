@@ -1,0 +1,31 @@
+DEZE-1 FIELD ROUND · HARARE · 9 TO 10 DECEMBER 2026
+Consent to record a machine
+
+Rairo Mukamuri builds open tools that listen to engines, generators and pumps and warn early when something is going wrong. The project is called Deze-1 and the phone app is called Injini. To test them, we record the sound of working machines and ask a mechanic to judge each one.
+
+What we record
+• About two minutes of engine sound, from a phone held about 30 cm from the engine.
+• Facts about the machine: type, petrol or diesel, make, model, rough age, kilometres or hours.
+• The mechanic's written judgement of the machine's condition.
+• A photo of the engine or machine, only if you tick the box below.
+
+What we never record or publish
+• Voices. Nobody speaks while the phone records. We listen to every clip and delete any with speech before anything is shared.
+• Faces, number plates, VIN or serial numbers.
+• Your name, phone number or address. They stay on this phone and Rairo's computer, kept privately by Rairo.
+• Any location more exact than “Harare”.
+
+Where it goes
+• The sounds and machine facts will be published in a free public dataset on Hugging Face under the Creative Commons Attribution 4.0 licence (CC BY 4.0). Anyone can download and use it, including for commercial work.
+• They will be used to test the Injini app and the Deze-1 software, and as evidence in Rairo's applications for research funding and a software competition.
+• Once the dataset is public, copies others have downloaded cannot be recalled.
+
+Your choices
+• Taking part is voluntary. Saying no changes nothing about the service you receive.
+• You can withdraw until the dataset is published, planned for 12 December 2026, and everything from your machine will be deleted. After that, we remove it from the next version on request.
+
+[needed] I own this machine, or the owner has authorised me to agree for them.
+[needed] I agree to the sound recording and the machine facts described above.
+[needed] I agree to their public release under CC BY 4.0.
+[optional] Optional. I agree to a photo of the machine, with no people and no number plates.
+[optional] Optional. I agree to the machine appearing in a short film about the project, with no people and no number plates.

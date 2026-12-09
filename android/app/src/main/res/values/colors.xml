@@ -10,4 +10,20 @@
     <color name="injini_amber">#E0A64B</color>
     <color name="injini_green">#5BB98C</color>
     <color name="injini_red">#D4694E</color>
+
+    <!-- Field round: high-contrast light, readable in December sun. -->
+    <color name="field_bg">#FFFFFF</color>
+    <color name="field_card">#EEF1F3</color>
+    <color name="field_text">#000000</color>
+    <color name="field_red">#B3261E</color>
+    <color name="field_amber">#8A5A00</color>
+    <color name="field_green">#1B6B2F</color>
+    <color name="field_dim">#5F6B73</color>
+    <color name="field_disabled">#D5DADE</color>
+    <!-- Full-screen take bands. Light fills, black words on top. -->
+    <color name="band_quiet">#C9CED2</color>
+    <color name="band_idle">#9FD3F2</color>
+    <color name="band_load">#FFC857</color>
+    <color name="band_release">#A8E0A0</color>
+    <color name="band_countdown">#FFFFFF</color>
 </resources>

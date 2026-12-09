@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<resources>
+<resources xmlns:tools="http://schemas.android.com/tools">
     <style name="Theme.Injini" parent="Theme.MaterialComponents.DayNight.NoActionBar">
         <item name="colorPrimary">@color/injini_amber</item>
         <item name="colorSecondary">@color/injini_green</item>
@@ -7,5 +7,16 @@
         <item name="android:statusBarColor">@color/injini_bg</item>
         <item name="android:navigationBarColor">@color/injini_bg</item>
         <item name="android:windowLightStatusBar">false</item>
+    </style>
+
+    <!-- Field round screens: light, black type, light system bars. -->
+    <style name="Theme.Injini.Field" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">@color/field_text</item>
+        <item name="colorSecondary">@color/field_text</item>
+        <item name="android:windowBackground">@color/field_bg</item>
+        <item name="android:statusBarColor">@color/field_bg</item>
+        <item name="android:navigationBarColor">@color/field_bg</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar" tools:targetApi="27">true</item>
     </style>
 </resources>

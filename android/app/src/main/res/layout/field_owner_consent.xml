@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- B: owner consent. Agree stays grey until the three Needed ticks and the
+     role are set, and Rairo has said how it was explained and attested. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <ScrollView
+        android:id="@+id/scroll"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingBottom="16dp">
+
+            <TextView
+                android:id="@+id/consentBody"
+                style="@style/FieldText" />
+
+            <TextView style="@style/FieldText.Label" android:text="Who is agreeing. Needed." />
+
+            <com.google.android.material.button.MaterialButtonToggleGroup
+                android:id="@+id/roleGroup"
+                style="@style/FieldToggleGroup"
+                android:orientation="vertical"
+                app:singleSelection="true">
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/roleOwner"
+                    style="@style/FieldToggle.Row"
+                    android:text="Owner" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/roleAuthorised"
+                    style="@style/FieldToggle.Row"
+                    android:text="Authorised by the owner" />
+            </com.google.android.material.button.MaterialButtonToggleGroup>
+
+            <LinearLayout
+                android:id="@+id/needHost"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:orientation="vertical" />
+
+            <LinearLayout
+                android:id="@+id/optHost"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:orientation="vertical" />
+
+            <include layout="@layout/field_explained" />
+
+            <TextView style="@style/FieldText.Label" android:text="Owner name. Optional. Private, stays with Rairo." />
+
+            <EditText
+                android:imeOptions="flagNoPersonalizedLearning"
+                android:importantForAutofill="no"
+                android:id="@+id/ownerNameEdit"
+                style="@style/FieldEdit"
+                android:hint="Name, if they want to give it"
+                android:inputType="textPersonName|textNoSuggestions" />
+
+            <CheckBox
+                android:id="@+id/attestCheck"
+                style="@style/FieldText"
+                android:layout_marginTop="18dp"
+                android:minHeight="60dp"
+                android:text="Researcher. I, Rairo Mukamuri, explained this form to the person agreeing." />
+        </LinearLayout>
+    </ScrollView>
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/agreeButton"
+        style="@style/FieldButton"
+        android:enabled="false"
+        android:text="Agree" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/ownerNoButton"
+        style="@style/FieldButton.Secondary"
+        android:text="Owner said no" />
+</LinearLayout>

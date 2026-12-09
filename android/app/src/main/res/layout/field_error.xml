@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Shown when a file will not parse. The app stops and writes nothing. -->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <TextView
+        android:id="@+id/errorText"
+        style="@style/FieldText"
+        android:background="@color/field_red"
+        android:padding="16dp"
+        android:textColor="@color/field_bg"
+        android:textSize="22sp" />
+</ScrollView>

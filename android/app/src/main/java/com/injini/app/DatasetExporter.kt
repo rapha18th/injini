@@ -78,6 +78,10 @@ object DatasetExporter {
     }
 
     private fun zip(root: File, out: OutputStream) {
+        // Field round data (Deze1/) must never leave the phone through Export
+        // or Sync. Today root is always InjiniLabeled/; this fails loudly if a
+        // later change ever points it at the field folder.
+        require(!root.path.contains("Deze1")) { "Refusing to export field round data: $root" }
         ZipOutputStream(BufferedOutputStream(out)).use { zos ->
             if (root.exists()) zipDir(root, root, zos)
         }

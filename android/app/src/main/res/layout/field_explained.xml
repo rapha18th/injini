@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- "Explained to me in" with the paper's three answers. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <TextView style="@style/FieldText.Label" android:text="Explained to me in. Needed." />
+
+    <com.google.android.material.button.MaterialButtonToggleGroup
+        android:id="@+id/explainedGroup"
+        style="@style/FieldToggleGroup"
+        app:singleSelection="true">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/explainedEn"
+            style="@style/FieldToggle"
+            android:text="English" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/explainedSn"
+            style="@style/FieldToggle"
+            android:text="Shona" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/explainedOther"
+            style="@style/FieldToggle"
+            android:text="Other" />
+    </com.google.android.material.button.MaterialButtonToggleGroup>
+
+    <EditText
+                android:imeOptions="flagNoPersonalizedLearning"
+                android:importantForAutofill="no"
+        android:id="@+id/explainedOtherEdit"
+        style="@style/FieldEdit"
+        android:hint="Which language"
+        android:inputType="text|textNoSuggestions"
+        android:visibility="gone" />
+</LinearLayout>

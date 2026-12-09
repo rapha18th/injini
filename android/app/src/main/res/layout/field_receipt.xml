@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- C: receipt. Stays until Continue so the owner can photograph it. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/receiptId"
+                style="@style/FieldText"
+                android:gravity="center"
+                android:includeFontPadding="false"
+                android:textSize="96sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/receiptDate"
+                style="@style/FieldText"
+                android:gravity="center"
+                android:textSize="24sp" />
+
+            <TextView
+                android:id="@+id/receiptChoices"
+                style="@style/FieldText"
+                android:layout_marginTop="16dp"
+                android:background="@color/field_card"
+                android:padding="12dp" />
+
+            <TextView
+                android:id="@+id/receiptWithdraw"
+                style="@style/FieldText"
+                android:layout_marginTop="16dp"
+                android:background="@color/field_text"
+                android:padding="14dp"
+                android:textColor="@color/field_bg"
+                android:textSize="24sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+    </ScrollView>
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/continueButton"
+        style="@style/FieldButton"
+        android:text="Continue" />
+</LinearLayout>

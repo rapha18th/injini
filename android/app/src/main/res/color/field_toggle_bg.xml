@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Toggle chips: a chosen answer is solid black, so it reads in full sun. -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:color="@color/field_text" android:state_checked="true" />
+    <item android:color="@color/field_bg" />
+</selector>

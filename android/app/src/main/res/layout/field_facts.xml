@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- D: quick facts. Category and fuel are enough to go on. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingBottom="16dp">
+
+            <TextView
+                style="@style/FieldText.Hint"
+                android:text="Machine only. No names, no plates." />
+
+            <TextView style="@style/FieldText.Label" android:layout_marginTop="8dp" android:text="Category" />
+
+            <com.google.android.material.button.MaterialButtonToggleGroup
+                android:id="@+id/categoryGroup"
+                style="@style/FieldToggleGroup"
+                android:orientation="vertical"
+                app:singleSelection="true">
+
+                <com.google.android.material.button.MaterialButton android:id="@+id/catVehicle" style="@style/FieldToggle.Row" android:text="Vehicle" />
+                <com.google.android.material.button.MaterialButton android:id="@+id/catGenerator" style="@style/FieldToggle.Row" android:text="Generator" />
+                <com.google.android.material.button.MaterialButton android:id="@+id/catPump" style="@style/FieldToggle.Row" android:text="Pump" />
+                <com.google.android.material.button.MaterialButton android:id="@+id/catOther" style="@style/FieldToggle.Row" android:text="Other" />
+            </com.google.android.material.button.MaterialButtonToggleGroup>
+
+            <TextView style="@style/FieldText.Label" android:text="Fuel" />
+
+            <com.google.android.material.button.MaterialButtonToggleGroup
+                android:id="@+id/fuelGroup"
+                style="@style/FieldToggleGroup"
+                app:singleSelection="true">
+
+                <com.google.android.material.button.MaterialButton android:id="@+id/fuelPetrol" style="@style/FieldToggle" android:text="Petrol" />
+                <com.google.android.material.button.MaterialButton android:id="@+id/fuelDiesel" style="@style/FieldToggle" android:text="Diesel" />
+                <com.google.android.material.button.MaterialButton android:id="@+id/fuelUnsure" style="@style/FieldToggle" android:text="Not sure" />
+            </com.google.android.material.button.MaterialButtonToggleGroup>
+
+            <TextView style="@style/FieldText.Label" android:text="Load used" />
+
+            <EditText
+                android:imeOptions="flagNoPersonalizedLearning"
+                android:importantForAutofill="no"
+                android:id="@+id/loadEdit"
+                style="@style/FieldEdit"
+                android:hint="What load, and rpm if known"
+                android:inputType="text|textNoSuggestions" />
+
+            <TextView style="@style/FieldText.Label" android:text="Make and model. Optional." />
+
+            <EditText
+                android:imeOptions="flagNoPersonalizedLearning"
+                android:importantForAutofill="no"
+                android:id="@+id/makeEdit"
+                style="@style/FieldEdit"
+                android:hint="For example Toyota Hilux"
+                android:inputType="text|textNoSuggestions" />
+
+            <TextView style="@style/FieldText.Label" android:text="Year. Optional." />
+
+            <EditText
+                android:imeOptions="flagNoPersonalizedLearning"
+                android:importantForAutofill="no"
+                android:id="@+id/yearEdit"
+                style="@style/FieldEdit"
+                android:hint="For example 2009"
+                android:inputType="number"
+                android:maxLength="4" />
+
+            <TextView style="@style/FieldText.Label" android:text="Kilometres or hours. Optional." />
+
+            <EditText
+                android:imeOptions="flagNoPersonalizedLearning"
+                android:importantForAutofill="no"
+                android:id="@+id/usageEdit"
+                style="@style/FieldEdit"
+                android:hint="Reading"
+                android:inputType="number"
+                android:maxLength="9" />
+
+            <com.google.android.material.button.MaterialButtonToggleGroup
+                android:id="@+id/unitGroup"
+                style="@style/FieldToggleGroup"
+                app:selectionRequired="true"
+                app:singleSelection="true">
+
+                <com.google.android.material.button.MaterialButton android:id="@+id/unitKm" style="@style/FieldToggle" android:text="km" />
+                <com.google.android.material.button.MaterialButton android:id="@+id/unitHours" style="@style/FieldToggle" android:text="hours" />
+            </com.google.android.material.button.MaterialButtonToggleGroup>
+        </LinearLayout>
+    </ScrollView>
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/toTakesButton"
+        style="@style/FieldButton"
+        android:enabled="false"
+        android:text="To takes" />
+</LinearLayout>

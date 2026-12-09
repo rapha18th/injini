@@ -1,0 +1,2 @@
+# Consent texts are hashed byte for byte. Never convert their line endings.
+android/app/src/main/assets/deze1/*.txt -text

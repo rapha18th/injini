@@ -132,6 +132,11 @@ class MainActivity : AppCompatActivity() {
         cancelRecordingButton.setOnClickListener { confirmCancelRecording() }
         resultsLink.setOnClickListener { showResults() }
         howItWorksLink.setOnClickListener { OnboardingActivity.start(this) }
+        findViewById<View>(R.id.fieldRoundLink).setOnClickListener {
+            // Not while Enrol or Check is recording: the field probe would fight it for the mic.
+            if (busy) return@setOnClickListener
+            startActivity(Intent(this, com.injini.app.field.FieldActivity::class.java))
+        }
     }
 
     override fun onResume() {

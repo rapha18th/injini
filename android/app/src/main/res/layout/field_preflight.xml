@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Pre-flight strip. Amber chips open the matching Settings page. The probe
+     line opens the probe screen. Under 300 MB free, preflightBlock shows and
+     the round is blocked. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <com.google.android.material.chip.ChipGroup
+        android:id="@+id/preflightChips"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:chipSpacingHorizontal="6dp"
+        app:chipSpacingVertical="2dp" />
+
+    <TextView
+        android:id="@+id/probeLine"
+        style="@style/FieldText"
+        android:layout_marginTop="4dp"
+        android:background="@color/field_card"
+        android:padding="10dp"
+        android:text="Opening the microphone." />
+
+    <TextView
+        android:id="@+id/preflightBlock"
+        style="@style/FieldText"
+        android:layout_marginTop="6dp"
+        android:background="@color/field_red"
+        android:padding="12dp"
+        android:textColor="@color/field_bg"
+        android:textStyle="bold"
+        android:visibility="gone" />
+</LinearLayout>
