@@ -1,0 +1,122 @@
+Development units. Templated English. The changes were added by us. Not picked: these are the first forty.
+
+1. pump_04_6 dB, phone moved: False
+   added:  none
+   answer: knock slow 6.2 | A repeated tap comes about 6.2 times a second.
+2. valve_04_0 dB, phone moved: False
+   added:  tone high 4536; band down 794 7
+   answer: tone high 4222 | A hum at about 4222 Hz was not there before.
+3. slider_04_0 dB, phone moved: False
+   added:  knock slow 7.0; band up 250 3; speed up 7.9
+   answer: none | No difference from the healthy baseline.
+4. slider_04_6 dB, phone moved: True
+   added:  knock slow 8.6; band down 500 9
+   answer: knock slow 6.7; band down 630 8 | A pulse of clicks runs at about 6.7 per second, and the band at 630 Hz lost about 8 dB.
+5. pump_04_6 dB, phone moved: True
+   added:  none
+   answer: tone mid 1222 | A hum at about 1222 Hz was not there before.
+6. fan_04_0 dB, phone moved: True
+   added:  none
+   answer: none | The machine sounds as it did when healthy.
+7. slider_04_0 dB, phone moved: True
+   added:  knock slow 6.3; band up 4000 5; speed up 5.8
+   answer: knock slow 8.2; speed up 5.7 | A steady rattle beats about 8.2 times a second, and the running speed rose about 5.7 percent.
+8. valve_04_6 dB, phone moved: True
+   added:  knock slow 6.9
+   answer: knock slow 6.2 | A steady rattle beats about 6.2 times a second.
+9. valve_04_6 dB, phone moved: False
+   added:  tone mid 986; knock slow 6.3
+   answer: knock slow 7.0 | A steady rattle beats about 7.0 times a second.
+10. valve_04_0 dB, phone moved: False
+   added:  speed down 9.7
+   answer: speed down 9.8 | The running speed dropped about 9.8 percent.
+11. valve_04_0 dB, phone moved: False
+   added:  band down 500 8
+   answer: none | The machine sounds as it did when healthy.
+12. slider_04_6 dB, phone moved: True
+   added:  tone mid 1113; knock fast 24.2; level down 12
+   answer: knock fast 22.4; level down 11 | A steady rattle beats about 22.4 times a second, and the volume is down about 11 dB.
+13. valve_04_0 dB, phone moved: True
+   added:  level down 6
+   answer: none | No difference from the healthy baseline.
+14. slider_04_0 dB, phone moved: False
+   added:  none
+   answer: none | The machine sounds as it did when healthy.
+15. valve_04_0 dB, phone moved: False
+   added:  none
+   answer: none | No difference from the healthy baseline.
+16. valve_04_6 dB, phone moved: True
+   added:  tone low 730; knock slow 8.9
+   answer: knock fast 10.8 | A repeated tap comes about 10.8 times a second.
+17. valve_04_0 dB, phone moved: False
+   added:  band up 500 8
+   answer: band up 397 8 | The tone colour shifted: 397 Hz is 8 dB higher.
+18. fan_04_6 dB, phone moved: False
+   added:  none
+   answer: none | No difference from the healthy baseline.
+19. fan_04_6 dB, phone moved: False
+   added:  level up 5
+   answer: none | The machine sounds as it did when healthy.
+20. fan_04_0 dB, phone moved: True
+   added:  band down 500 4
+   answer: level down 5 | The total level fell by about 5 dB.
+21. fan_04_6 dB, phone moved: False
+   added:  none
+   answer: none | No difference from the healthy baseline.
+22. fan_04_0 dB, phone moved: True
+   added:  level down 9
+   answer: level down 10 | The volume is down about 10 dB.
+23. valve_04_0 dB, phone moved: False
+   added:  knock fast 16.6
+   answer: knock fast 15.7 | A repeated tap comes about 15.7 times a second.
+24. valve_04_6 dB, phone moved: False
+   added:  none
+   answer: none | No difference from the healthy baseline.
+25. valve_04_6 dB, phone moved: True
+   added:  knock fast 11.1; band up 2000 7; level down 6
+   answer: knock fast 10.8; level down 8 | A steady rattle beats about 10.8 times a second, and the volume is down about 8 dB.
+26. valve_04_0 dB, phone moved: True
+   added:  none
+   answer: none | The machine sounds as it did when healthy.
+27. pump_04_0 dB, phone moved: False
+   added:  knock slow 8.9
+   answer: knock slow 9.2 | A steady rattle beats about 9.2 times a second.
+28. fan_04_0 dB, phone moved: False
+   added:  none
+   answer: none | The machine sounds as it did when healthy.
+29. valve_04_6 dB, phone moved: False
+   added:  none
+   answer: tone mid 1222 | A hum at about 1222 Hz was not there before.
+30. fan_04_6 dB, phone moved: False
+   added:  speed up 7.9
+   answer: speed up 2.1 | The running speed rose about 2.1 percent.
+31. valve_04_0 dB, phone moved: True
+   added:  tone low 329; band up 4000 3
+   answer: none | The machine sounds as it did when healthy.
+32. fan_04_6 dB, phone moved: True
+   added:  speed up 3.3
+   answer: speed up 3.1 | The running speed rose about 3.1 percent.
+33. fan_04_0 dB, phone moved: True
+   added:  band down 3175 3; level down 4; speed up 5.4
+   answer: speed up 9.8 | The running speed rose about 9.8 percent.
+34. fan_04_0 dB, phone moved: True
+   added:  tone mid 2237; level down 7
+   answer: tone mid 2088; level down 7 | A hum at about 2088 Hz was not there before, and the volume is down about 7 dB.
+35. slider_04_0 dB, phone moved: False
+   added:  band down 2000 4; level up 8
+   answer: level up 10 | The total level rose by about 10 dB.
+36. pump_04_0 dB, phone moved: False
+   added:  none
+   answer: none | No difference from the healthy baseline.
+37. valve_04_6 dB, phone moved: False
+   added:  none
+   answer: none | The machine sounds as it did when healthy.
+38. fan_04_6 dB, phone moved: True
+   added:  none
+   answer: none | The machine sounds as it did when healthy.
+39. valve_04_6 dB, phone moved: True
+   added:  level up 8
+   answer: level up 10 | The volume is up about 10 dB.
+40. valve_04_0 dB, phone moved: False
+   added:  speed down 8.1
+   answer: speed down 9.0 | The running speed dropped about 9.0 percent.

@@ -1,0 +1,10 @@
+# Deze-1 v0: listen.py and deze_v0.py. Checked with torch 2.9 and transformers 4.57 on CPU; trained with torch 2.11 and transformers 5.20.
+numpy>=1.26
+scipy>=1.11
+soundfile>=0.12
+torch>=2.2
+torchvision>=0.17
+transformers>=4.56
+huggingface_hub>=0.30
+safetensors>=0.4
+matplotlib>=3.8

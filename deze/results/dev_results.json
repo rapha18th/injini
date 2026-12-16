@@ -1,0 +1,8294 @@
+{
+ "label": "development units, not a test",
+ "versions": {
+  "python": "3.13.16",
+  "torch": "2.11.0+cu130",
+  "cuda": "13.0",
+  "transformers": "5.20.2",
+  "numpy": "2.1.3",
+  "scipy": "1.16.3",
+  "lm": "HuggingFaceTB/SmolLM2-135M-Instruct",
+  "lm_revision": "12fd25f77366fa6b3b4b768ec3050bf629380bac",
+  "cpus": 4,
+  "core_sha256": "1337f6d0a2c85518fbc8a90efe3e48ddddfa434dea92416d58ab1f337836630e",
+  "spec_sha256": "41cefe3eaef6ffe97a51416836ba59d6030678e703f18e094d88b21ac4c38b7d",
+  "verifier": "0.3.0",
+  "verifier_sha256": "614cd2ff16c38fc1bfb67f101fe94151bdc6f5dc8d8a0e2caa994cc35ebf5225",
+  "script_sha256": "d29882260c83be677686eb87797501acbc2b2fa285dd6f7057f3fea571cfd23c"
+ },
+ "plan": {
+  "frozen": 1500,
+  "joint": 4500,
+  "total": 6000,
+  "hours": 1.69001616636912
+ },
+ "exit_codes": [
+  0,
+  0
+ ],
+ "missing_models": [],
+ "data_sha": {
+  "data": "d69a6d8fd617397e0051615f164914ec245ce632bacdc4e7ae0a5e40ae849935"
+ },
+ "clips_dropped": {
+  "fan_00_6_pair": 21,
+  "fan_02_6_pair": 22,
+  "pump_00_6_pair": 26,
+  "pump_02_6_pair": 10,
+  "slider_00_6_pair": 21,
+  "slider_02_6_pair": 24,
+  "valve_00_6_pair": 20,
+  "valve_02_6_pair": 27,
+  "fan_00_0_pair": 23,
+  "fan_02_0_pair": 24,
+  "pump_00_0_pair": 22,
+  "pump_02_0_pair": 21,
+  "slider_00_0_pair": 22,
+  "slider_02_0_pair": 18,
+  "valve_00_0_pair": 24,
+  "valve_02_0_pair": 28,
+  "fan_04_6_spare": 6,
+  "pump_04_6_spare": 3,
+  "slider_04_6_spare": 14,
+  "valve_04_6_spare": 5,
+  "fan_04_0_spare": 2,
+  "pump_04_0_spare": 5,
+  "slider_04_0_spare": 4,
+  "valve_04_0_spare": 4
+ },
+ "weights_sha256": {
+  "hearing": {
+   "audio_maps.pt": "697513f6070c57266215a8d2c6a48193f83d02de567d05983a64446d60ddb565",
+   "model.safetensors": "79fda05f1721327ea7e3a3047afec4348075bd87078f28927cc353c18b803350"
+  },
+  "blind": {
+   "audio_maps.pt": "51d03afc592694be8ef5e764cca7982c2a793a7a51f6c642af7647b4098125ba",
+   "model.safetensors": "b010ba46553ca09bb53141b3a536b00074c14ed00fcb5f184fd1102bb3be7c07"
+  },
+  "nolang": {
+   "nolang.pt": "348b420af9e09c1eed22e9bb84b3413acb3b51c516623234dd38b0cdc48d39de"
+  }
+ },
+ "complete": true,
+ "training": {
+  "hearing": {
+   "best": {
+    "step": 3500,
+    "seconds": 3500,
+    "f1": 0.3902439024390244,
+    "tp": 136,
+    "fp": 169,
+    "fn": 256,
+    "silent": 0.405,
+    "malformed": 0.0
+   },
+   "steps": 6000,
+   "steps_planned": 6000,
+   "stopped": "finished",
+   "sec_per_step": 1.0267274379730225,
+   "peak_gb": 10.501982208,
+   "skipped": null,
+   "bad_grads": 4,
+   "claim_loss_drop_last_tenth": 0.025457606961329704
+  },
+  "blind": {
+   "best": {
+    "step": 500,
+    "seconds": 296,
+    "f1": 0.0025252525252525255,
+    "tp": 1,
+    "fp": 399,
+    "fn": 391,
+    "silent": 0.0,
+    "malformed": 0.0
+   },
+   "steps": 3000,
+   "steps_planned": 3000,
+   "stopped": "finished",
+   "sec_per_step": 0.590048713684082,
+   "peak_gb": 10.610103808,
+   "skipped": null,
+   "bad_grads": 5,
+   "claim_loss_drop_last_tenth": -0.0012881364425023634
+  },
+  "nolang": {
+   "best": {
+    "step": 5500,
+    "seconds": 2273,
+    "f1": 0.2714285714285714,
+    "tp": 76,
+    "fp": 92,
+    "fn": 316,
+    "silent": 0.6175,
+    "malformed": 0.0
+   },
+   "steps": 6000,
+   "steps_planned": 6000,
+   "stopped": "finished",
+   "sec_per_step": 0.40807127952575684,
+   "peak_gb": 2.839553024,
+   "skipped": null,
+   "bad_grads": 6,
+   "claim_loss_drop_last_tenth": 0.012933004846175322
+  }
+ },
+ "units": [
+  "fan_04",
+  "pump_04",
+  "slider_04",
+  "valve_04"
+ ],
+ "snr_db": "6",
+ "gates": {
+  "G1 hears": {
+   "passed": true,
+   "f1": {
+    "value": 0.34510298444724674,
+    "lo": 0.3279177262030117,
+    "hi": 0.3615353358274629
+   },
+   "blind": {
+    "value": 0.004195804195804196,
+    "lo": 0.0020971688220901784,
+    "hi": 0.006657352218332052
+   },
+   "gap": {
+    "value": 0.34090718025144257,
+    "lo": 0.3235413083919417,
+    "hi": 0.35750789329528104
+   },
+   "current_swap": {
+    "value": 0.01800327332242226,
+    "lo": 0.012725323518810384,
+    "hi": 0.02337556326122823
+   }
+  },
+  "G2 compares": {
+   "passed": true,
+   "f1": {
+    "value": 0.34510298444724674,
+    "lo": 0.3279177262030117,
+    "hi": 0.3615353358274629
+   },
+   "baseline_swap": {
+    "value": 0.17257861635220126,
+    "lo": 0.16266443950525392,
+    "hi": 0.18202561174417464
+   },
+   "drop": {
+    "value": 0.17252436809504548,
+    "lo": 0.15836219140892197,
+    "hi": 0.1863518854700206
+   }
+  },
+  "G3 beats hand-written rules": {
+   "passed": false,
+   "model_bar": "priced",
+   "rival": "verifier, sayable kinds, priced",
+   "recall": {
+    "value": 0.23194444444444443,
+    "lo": 0.2068171707554629,
+    "hi": 0.25209157674370825
+   },
+   "recall_no_fallback": {
+    "value": 0.2201388888888889,
+    "lo": 0.19897227229758516,
+    "hi": 0.2423176088430963
+   },
+   "rival_recall": {
+    "value": 0.16805555555555554,
+    "lo": 0.13526037721929532,
+    "hi": 0.18663526856737664
+   },
+   "difference": {
+    "value": 0.06388888888888888,
+    "lo": 0.03982375355327669,
+    "hi": 0.09800428798372221
+   },
+   "per_unit": {
+    "fan_04": 0.016666666666666663,
+    "pump_04": 0.005555555555555536,
+    "slider_04": 0.09444444444444447,
+    "valve_04": 0.1388888888888889
+   },
+   "false_alarms": {
+    "value": 0.26666666666666666,
+    "lo": 0.12666666666666668,
+    "hi": 0.3183333333333333
+   },
+   "rival_false_alarms": {
+    "value": 0.25,
+    "lo": 0.175,
+    "hi": 0.30504166666666643
+   },
+   "all_rivals": {
+    "verifier, flat": 0.12916666666666668,
+    "verifier, priced": 0.1645833333333333,
+    "verifier, sayable kinds, flat": 0.12916666666666668,
+    "verifier, sayable kinds, priced": 0.16805555555555554
+   }
+  },
+  "G4 bits": {
+   "passed": true,
+   "hearing": {
+    "value": 1.6285090241532012,
+    "lo": 1.5556540724473642,
+    "hi": 1.6997668366313936
+   },
+   "blind": {
+    "value": -2.408915893425956e-07,
+    "lo": -2.408915900087294e-07,
+    "hi": -2.408915893425956e-07
+   }
+  },
+  "G5 language earns its place": {
+   "passed": true,
+   "f1": {
+    "value": 0.34510298444724674,
+    "lo": 0.3279177262030117,
+    "hi": 0.3615353358274629
+   },
+   "nolang": {
+    "value": 0.29239766081871343,
+    "lo": 0.2751137253834617,
+    "hi": 0.310585746489377
+   },
+   "difference": {
+    "value": 0.05270532362853331,
+    "lo": 0.03285105089380933,
+    "hi": 0.0715173625532075
+   },
+   "steps": {
+    "hearing": 6000,
+    "nolang": 6000
+   },
+   "unequal_training": false
+  },
+  "G6 price helps": {
+   "passed": false,
+   "priced": {
+    "value": 0.23194444444444443,
+    "lo": 0.2068171707554629,
+    "hi": 0.25209157674370825
+   },
+   "flat": {
+    "value": 0.22430555555555556,
+    "lo": 0.20424169016128613,
+    "hi": 0.24566669822706066
+   },
+   "difference": {
+    "value": 0.007638888888888862,
+    "lo": -0.006898586335538902,
+    "hi": 0.016544685040674054
+   }
+  }
+ },
+ "pooled": {
+  "hearing": {
+   "base_swap f1": {
+    "value": 0.17257861635220126,
+    "lo": 0.16266443950525392,
+    "hi": 0.18202561174417464
+   },
+   "bits": {
+    "value": 1.6285090241532012,
+    "lo": 1.5556540724473642,
+    "hi": 1.6997668366313936
+   },
+   "cur_swap f1": {
+    "value": 0.01800327332242226,
+    "lo": 0.012725323518810384,
+    "hi": 0.02337556326122823
+   },
+   "f1": {
+    "value": 0.34510298444724674,
+    "lo": 0.3279177262030117,
+    "hi": 0.3615353358274629
+   },
+   "flat false alarms": {
+    "value": 0.11,
+    "lo": 0.08166666666666668,
+    "hi": 0.15666666666666668
+   },
+   "flat false alarms, phone moved": {
+    "value": 0.17,
+    "lo": 0.12315382744105557,
+    "hi": 0.22670712966200007
+   },
+   "flat false alarms, phone still": {
+    "value": 0.05,
+    "lo": 0.029608402408068828,
+    "hi": 0.10613162777492519
+   },
+   "flat fault AUC": {
+    "value": 0.7238166666666667,
+    "lo": 0.6928495833333334,
+    "hi": 0.7538783333333333
+   },
+   "flat recall": {
+    "value": 0.22430555555555556,
+    "lo": 0.20424169016128613,
+    "hi": 0.24566669822706066
+   },
+   "flat recall speed": {
+    "value": 0.6125,
+    "lo": 0.5636399996462005,
+    "hi": 0.6600397273008597
+   },
+   "flat recall, no fallback": {
+    "value": 0.22291666666666668,
+    "lo": 0.2025286552958777,
+    "hi": 0.2431205451871313
+   },
+   "flat spoke on a change": {
+    "value": 0.5801136363636363,
+    "lo": 0.5524861736150614,
+    "hi": 0.6198135522609897
+   },
+   "flat spoke on am": {
+    "value": 0.5249999999999999,
+    "lo": 0.4645989507646428,
+    "hi": 0.6265964531582942
+   },
+   "flat spoke on faults": {
+    "value": 0.3775,
+    "lo": 0.31000000000000005,
+    "hi": 0.465
+   },
+   "flat spoke on sham": {
+    "value": 0.02,
+    "lo": 0.0070913327185334225,
+    "hi": 0.04247524132228698
+   },
+   "flat spoke on sham_b": {
+    "value": 0.10666666666666667,
+    "lo": 0.07375870952001201,
+    "hi": 0.17512289359783484
+   },
+   "priced false alarms": {
+    "value": 0.26666666666666666,
+    "lo": 0.12666666666666668,
+    "hi": 0.3183333333333333
+   },
+   "priced false alarms, phone moved": {
+    "value": 0.4433333333333333,
+    "lo": 0.1965729696042196,
+    "hi": 0.5201835180450829
+   },
+   "priced false alarms, phone still": {
+    "value": 0.09,
+    "lo": 0.04157993084631745,
+    "hi": 0.1326501847850676
+   },
+   "priced fault AUC": {
+    "value": 0.7339166666666667,
+    "lo": 0.6994820833333335,
+    "hi": 0.7633170833333333
+   },
+   "priced recall": {
+    "value": 0.23194444444444443,
+    "lo": 0.2068171707554629,
+    "hi": 0.25209157674370825
+   },
+   "priced recall speed": {
+    "value": 0.64375,
+    "lo": 0.5814001790709242,
+    "hi": 0.685576749175576
+   },
+   "priced recall, no fallback": {
+    "value": 0.2201388888888889,
+    "lo": 0.19897227229758516,
+    "hi": 0.2423176088430963
+   },
+   "priced spoke on a change": {
+    "value": 0.6789772727272727,
+    "lo": 0.5835634811277691,
+    "hi": 0.6933772137365546
+   },
+   "priced spoke on am": {
+    "value": 0.65625,
+    "lo": 0.4968515234861466,
+    "hi": 0.7262866599930913
+   },
+   "priced spoke on faults": {
+    "value": 0.6024999999999999,
+    "lo": 0.35000000000000003,
+    "hi": 0.6700624999999996
+   },
+   "priced spoke on sham": {
+    "value": 0.03333333333333333,
+    "lo": 0.009201904813156105,
+    "hi": 0.06062056225621734
+   },
+   "priced spoke on sham_b": {
+    "value": 0.25,
+    "lo": 0.12555437271297715,
+    "hi": 0.29904702314676745
+   }
+  },
+  "blind": {
+   "base_swap f1": {
+    "value": 0.004195804195804196,
+    "lo": 0.0020971688220901784,
+    "hi": 0.006657352218332052
+   },
+   "bits": {
+    "value": -2.408915893425956e-07,
+    "lo": -2.408915900087294e-07,
+    "hi": -2.408915893425956e-07
+   },
+   "cur_swap f1": {
+    "value": 0.004195804195804196,
+    "lo": 0.0020971688220901784,
+    "hi": 0.006657352218332052
+   },
+   "f1": {
+    "value": 0.004195804195804196,
+    "lo": 0.0020971688220901784,
+    "hi": 0.006657352218332052
+   },
+   "flat false alarms": {
+    "value": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "flat false alarms, phone moved": {
+    "value": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "flat false alarms, phone still": {
+    "value": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "flat fault AUC": {
+    "value": 0.5,
+    "lo": 0.5,
+    "hi": 0.5
+   },
+   "flat recall": {
+    "value": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "flat recall speed": {
+    "value": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "flat recall, no fallback": {
+    "value": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "flat spoke on a change": {
+    "value": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "flat spoke on am": {
+    "value": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "flat spoke on faults": {
+    "value": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "flat spoke on sham": {
+    "value": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "flat spoke on sham_b": {
+    "value": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "priced false alarms": {
+    "value": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "priced false alarms, phone moved": {
+    "value": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "priced false alarms, phone still": {
+    "value": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "priced fault AUC": {
+    "value": 0.5,
+    "lo": 0.5,
+    "hi": 0.5
+   },
+   "priced recall": {
+    "value": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "priced recall speed": {
+    "value": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "priced recall, no fallback": {
+    "value": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "priced spoke on a change": {
+    "value": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "priced spoke on am": {
+    "value": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "priced spoke on faults": {
+    "value": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "priced spoke on sham": {
+    "value": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "priced spoke on sham_b": {
+    "value": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   }
+  },
+  "nolang": {
+   "base_swap f1": {
+    "value": 0.2104265402843602,
+    "lo": 0.19384012999566808,
+    "hi": 0.22702300548028198
+   },
+   "bits": {
+    "value": 1.1849957073064445,
+    "lo": 1.1211170323527242,
+    "hi": 1.2500226211864958
+   },
+   "cur_swap f1": {
+    "value": 0.016116454380036394,
+    "lo": 0.010509307940905148,
+    "hi": 0.021863897384174907
+   },
+   "f1": {
+    "value": 0.29239766081871343,
+    "lo": 0.2751137253834617,
+    "hi": 0.310585746489377
+   },
+   "flat false alarms": {
+    "value": 0.135,
+    "lo": 0.10833333333333334,
+    "hi": 0.2033333333333333
+   },
+   "flat false alarms, phone moved": {
+    "value": 0.19666666666666666,
+    "lo": 0.15539174994875113,
+    "hi": 0.2902056667353475
+   },
+   "flat false alarms, phone still": {
+    "value": 0.07333333333333333,
+    "lo": 0.04736638608546984,
+    "hi": 0.13646085242439113
+   },
+   "flat fault AUC": {
+    "value": 0.7439833333333334,
+    "lo": 0.7131325,
+    "hi": 0.7745729166666666
+   },
+   "flat recall": {
+    "value": 0.22638888888888892,
+    "lo": 0.20581944656009002,
+    "hi": 0.2471359843480355
+   },
+   "flat recall speed": {
+    "value": 0.25,
+    "lo": 0.20196823456491492,
+    "hi": 0.3003229100849202
+   },
+   "flat recall, no fallback": {
+    "value": 0.2138888888888889,
+    "lo": 0.1941187934622203,
+    "hi": 0.23379652649406996
+   },
+   "flat spoke on a change": {
+    "value": 0.5767045454545454,
+    "lo": 0.546760411589909,
+    "hi": 0.635314211642141
+   },
+   "flat spoke on am": {
+    "value": 0.7,
+    "lo": 0.6163686816502262,
+    "hi": 0.8018238078948156
+   },
+   "flat spoke on faults": {
+    "value": 0.48000000000000004,
+    "lo": 0.41750000000000004,
+    "hi": 0.5775
+   },
+   "flat spoke on sham": {
+    "value": 0.016666666666666666,
+    "lo": 0.003246753246753247,
+    "hi": 0.03357667212803596
+   },
+   "flat spoke on sham_b": {
+    "value": 0.13666666666666666,
+    "lo": 0.09937221457074126,
+    "hi": 0.20130685227204298
+   },
+   "priced false alarms": {
+    "value": 0.2,
+    "lo": 0.14,
+    "hi": 0.25333333333333335
+   },
+   "priced false alarms, phone moved": {
+    "value": 0.30666666666666664,
+    "lo": 0.21521400369859275,
+    "hi": 0.37695855516360477
+   },
+   "priced false alarms, phone still": {
+    "value": 0.09333333333333334,
+    "lo": 0.05351373164294884,
+    "hi": 0.14946201415518623
+   },
+   "priced fault AUC": {
+    "value": 0.76535,
+    "lo": 0.7329825,
+    "hi": 0.7962016666666667
+   },
+   "priced recall": {
+    "value": 0.23402777777777778,
+    "lo": 0.2081184610976971,
+    "hi": 0.2522477621509496
+   },
+   "priced recall speed": {
+    "value": 0.26875,
+    "lo": 0.21705281581726668,
+    "hi": 0.3162533542140992
+   },
+   "priced recall, no fallback": {
+    "value": 0.2152777777777778,
+    "lo": 0.1910896391304997,
+    "hi": 0.23300193342927253
+   },
+   "priced spoke on a change": {
+    "value": 0.6119318181818182,
+    "lo": 0.5614604203947082,
+    "hi": 0.6574304179846557
+   },
+   "priced spoke on am": {
+    "value": 0.73125,
+    "lo": 0.6276555015401072,
+    "hi": 0.8139858310578804
+   },
+   "priced spoke on faults": {
+    "value": 0.6050000000000001,
+    "lo": 0.49237499999999995,
+    "hi": 0.68
+   },
+   "priced spoke on sham": {
+    "value": 0.03,
+    "lo": 0.006717667748917749,
+    "hi": 0.04723180261214429
+   },
+   "priced spoke on sham_b": {
+    "value": 0.19,
+    "lo": 0.14083124399292238,
+    "hi": 0.25750863974410304
+   }
+  },
+  "spectral rule": {
+   "flat false alarms": {
+    "value": 0.34,
+    "lo": 0.275,
+    "hi": 0.39666666666666667
+   },
+   "flat false alarms, phone moved": {
+    "value": 0.5800000000000001,
+    "lo": 0.4824459207580458,
+    "hi": 0.6620662574741537
+   },
+   "flat false alarms, phone still": {
+    "value": 0.09999999999999999,
+    "lo": 0.05955387165903248,
+    "hi": 0.14068190146609544
+   },
+   "flat fault AUC": {
+    "value": 0.7553000000000001,
+    "lo": 0.72636625,
+    "hi": 0.78293375
+   },
+   "flat recall": {
+    "value": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "flat recall speed": {
+    "value": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "flat recall, no fallback": {
+    "value": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "flat spoke on a change": {
+    "value": 0.5147727272727273,
+    "lo": 0.4473907704707704,
+    "hi": 0.5589671151697765
+   },
+   "flat spoke on am": {
+    "value": 0.33749999999999997,
+    "lo": 0.2668951080663137,
+    "hi": 0.4421084671837429
+   },
+   "flat spoke on faults": {
+    "value": 0.7125,
+    "lo": 0.625,
+    "hi": 0.7649999999999999
+   },
+   "flat spoke on sham": {
+    "value": 0.5033333333333334,
+    "lo": 0.4166990896748978,
+    "hi": 0.5786921676574294
+   },
+   "flat spoke on sham_b": {
+    "value": 0.31333333333333335,
+    "lo": 0.23784501373427763,
+    "hi": 0.3996207049963493
+   },
+   "priced false alarms": {
+    "value": 0.34,
+    "lo": 0.275,
+    "hi": 0.39666666666666667
+   },
+   "priced false alarms, phone moved": {
+    "value": 0.5800000000000001,
+    "lo": 0.4824459207580458,
+    "hi": 0.6620662574741537
+   },
+   "priced false alarms, phone still": {
+    "value": 0.09999999999999999,
+    "lo": 0.05955387165903248,
+    "hi": 0.14068190146609544
+   },
+   "priced fault AUC": {
+    "value": 0.7553000000000001,
+    "lo": 0.72636625,
+    "hi": 0.78293375
+   },
+   "priced recall": {
+    "value": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "priced recall speed": {
+    "value": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "priced recall, no fallback": {
+    "value": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "priced spoke on a change": {
+    "value": 0.5147727272727273,
+    "lo": 0.4473907704707704,
+    "hi": 0.5589671151697765
+   },
+   "priced spoke on am": {
+    "value": 0.33749999999999997,
+    "lo": 0.2668951080663137,
+    "hi": 0.4421084671837429
+   },
+   "priced spoke on faults": {
+    "value": 0.7125,
+    "lo": 0.625,
+    "hi": 0.7649999999999999
+   },
+   "priced spoke on sham": {
+    "value": 0.5033333333333334,
+    "lo": 0.4166990896748978,
+    "hi": 0.5786921676574294
+   },
+   "priced spoke on sham_b": {
+    "value": 0.31333333333333335,
+    "lo": 0.23784501373427763,
+    "hi": 0.3996207049963493
+   }
+  },
+  "mn10 distance": {
+   "flat false alarms": {
+    "value": 0.09833333333333334,
+    "lo": 0.06833333333333333,
+    "hi": 0.15499999999999997
+   },
+   "flat false alarms, phone moved": {
+    "value": 0.12333333333333334,
+    "lo": 0.08049244174539391,
+    "hi": 0.18738531497159205
+   },
+   "flat false alarms, phone still": {
+    "value": 0.07333333333333333,
+    "lo": 0.03951819649693419,
+    "hi": 0.13049677048268138
+   },
+   "flat fault AUC": {
+    "value": 0.80995,
+    "lo": 0.7821979166666668,
+    "hi": 0.8361512499999999
+   },
+   "flat recall": {
+    "value": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "flat recall speed": {
+    "value": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "flat recall, no fallback": {
+    "value": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "flat spoke on a change": {
+    "value": 0.2443181818181818,
+    "lo": 0.20613384010584623,
+    "hi": 0.29296848457449126
+   },
+   "flat spoke on am": {
+    "value": 0.9750000000000001,
+    "lo": 0.9420433479808481,
+    "hi": 0.9946808510638298
+   },
+   "flat spoke on faults": {
+    "value": 0.505,
+    "lo": 0.44,
+    "hi": 0.5725
+   },
+   "flat spoke on sham": {
+    "value": 0.23333333333333334,
+    "lo": 0.1691513197256123,
+    "hi": 0.3122454142145171
+   },
+   "flat spoke on sham_b": {
+    "value": 0.13,
+    "lo": 0.07933736817545337,
+    "hi": 0.1820045310370314
+   },
+   "priced false alarms": {
+    "value": 0.09833333333333334,
+    "lo": 0.06833333333333333,
+    "hi": 0.15499999999999997
+   },
+   "priced false alarms, phone moved": {
+    "value": 0.12333333333333334,
+    "lo": 0.08049244174539391,
+    "hi": 0.18738531497159205
+   },
+   "priced false alarms, phone still": {
+    "value": 0.07333333333333333,
+    "lo": 0.03951819649693419,
+    "hi": 0.13049677048268138
+   },
+   "priced fault AUC": {
+    "value": 0.80995,
+    "lo": 0.7821979166666668,
+    "hi": 0.8361512499999999
+   },
+   "priced recall": {
+    "value": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "priced recall speed": {
+    "value": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "priced recall, no fallback": {
+    "value": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "priced spoke on a change": {
+    "value": 0.2443181818181818,
+    "lo": 0.20613384010584623,
+    "hi": 0.29296848457449126
+   },
+   "priced spoke on am": {
+    "value": 0.9750000000000001,
+    "lo": 0.9420433479808481,
+    "hi": 0.9946808510638298
+   },
+   "priced spoke on faults": {
+    "value": 0.505,
+    "lo": 0.44,
+    "hi": 0.5725
+   },
+   "priced spoke on sham": {
+    "value": 0.23333333333333334,
+    "lo": 0.1691513197256123,
+    "hi": 0.3122454142145171
+   },
+   "priced spoke on sham_b": {
+    "value": 0.13,
+    "lo": 0.07933736817545337,
+    "hi": 0.1820045310370314
+   }
+  },
+  "verifier": {
+   "f1": {
+    "value": 0.14448940728398,
+    "lo": 0.13496421071078535,
+    "hi": 0.1545335753773046
+   },
+   "flat false alarms": {
+    "value": 0.16166666666666665,
+    "lo": 0.12166666666666667,
+    "hi": 0.20666666666666667
+   },
+   "flat false alarms, phone moved": {
+    "value": 0.21333333333333332,
+    "lo": 0.1578970732921341,
+    "hi": 0.2787262946099217
+   },
+   "flat false alarms, phone still": {
+    "value": 0.11,
+    "lo": 0.06653506263023207,
+    "hi": 0.15562613279680396
+   },
+   "flat fault AUC": {
+    "value": 0.70525,
+    "lo": 0.675124375,
+    "hi": 0.7366654166666667
+   },
+   "flat recall": {
+    "value": 0.12916666666666668,
+    "lo": 0.11196584979278208,
+    "hi": 0.1498229186655892
+   },
+   "flat recall speed": {
+    "value": 0.03125,
+    "lo": 0.01261867088607595,
+    "hi": 0.05546123870342619
+   },
+   "flat recall, no fallback": {
+    "value": 0.12916666666666668,
+    "lo": 0.11196584979278208,
+    "hi": 0.1498229186655892
+   },
+   "flat spoke on a change": {
+    "value": 0.31420454545454546,
+    "lo": 0.27670168436254533,
+    "hi": 0.3633710454895037
+   },
+   "flat spoke on am": {
+    "value": 0.15625,
+    "lo": 0.08596780039941183,
+    "hi": 0.23492341105914008
+   },
+   "flat spoke on faults": {
+    "value": 0.375,
+    "lo": 0.29000000000000004,
+    "hi": 0.45
+   },
+   "flat spoke on sham": {
+    "value": 0.20333333333333334,
+    "lo": 0.14499971256146077,
+    "hi": 0.2706945877699248
+   },
+   "flat spoke on sham_b": {
+    "value": 0.16666666666666666,
+    "lo": 0.11165326418768687,
+    "hi": 0.22240095902652376
+   },
+   "priced false alarms": {
+    "value": 0.2616666666666667,
+    "lo": 0.17666666666666667,
+    "hi": 0.31166666666666665
+   },
+   "priced false alarms, phone moved": {
+    "value": 0.39999999999999997,
+    "lo": 0.2739858870755265,
+    "hi": 0.4754965272152863
+   },
+   "priced false alarms, phone still": {
+    "value": 0.12333333333333335,
+    "lo": 0.059543703610669275,
+    "hi": 0.16693851965611653
+   },
+   "priced fault AUC": {
+    "value": 0.7215999999999999,
+    "lo": 0.683133125,
+    "hi": 0.7596454166666665
+   },
+   "priced recall": {
+    "value": 0.1645833333333333,
+    "lo": 0.13212579178362796,
+    "hi": 0.18122306548665423
+   },
+   "priced recall speed": {
+    "value": 0.0625,
+    "lo": 0.034998983739837404,
+    "hi": 0.0914846441092025
+   },
+   "priced recall, no fallback": {
+    "value": 0.1645833333333333,
+    "lo": 0.13212579178362796,
+    "hi": 0.18122306548665423
+   },
+   "priced spoke on a change": {
+    "value": 0.4857954545454546,
+    "lo": 0.35794970730213665,
+    "hi": 0.5264238485912169
+   },
+   "priced spoke on am": {
+    "value": 0.45,
+    "lo": 0.2687357813924539,
+    "hi": 0.5521796327454486
+   },
+   "priced spoke on faults": {
+    "value": 0.6,
+    "lo": 0.39,
+    "hi": 0.6525
+   },
+   "priced spoke on sham": {
+    "value": 0.3133333333333333,
+    "lo": 0.22002600858000484,
+    "hi": 0.3963533224332828
+   },
+   "priced spoke on sham_b": {
+    "value": 0.24333333333333335,
+    "lo": 0.16799975812884552,
+    "hi": 0.3102044156710239
+   }
+  },
+  "verifier, sayable kinds": {
+   "f1": {
+    "value": 0.14448940728398,
+    "lo": 0.13496421071078535,
+    "hi": 0.1545335753773046
+   },
+   "flat false alarms": {
+    "value": 0.155,
+    "lo": 0.11499999999999999,
+    "hi": 0.20166666666666666
+   },
+   "flat false alarms, phone moved": {
+    "value": 0.20666666666666667,
+    "lo": 0.15185065319080557,
+    "hi": 0.2716086061110357
+   },
+   "flat false alarms, phone still": {
+    "value": 0.10333333333333333,
+    "lo": 0.060420114102023754,
+    "hi": 0.14982141106211744
+   },
+   "flat fault AUC": {
+    "value": 0.6662666666666668,
+    "lo": 0.63359625,
+    "hi": 0.69790875
+   },
+   "flat recall": {
+    "value": 0.12916666666666668,
+    "lo": 0.11263197000764207,
+    "hi": 0.15127241835484798
+   },
+   "flat recall speed": {
+    "value": 0.03125,
+    "lo": 0.01282051282051282,
+    "hi": 0.05797822040208486
+   },
+   "flat recall, no fallback": {
+    "value": 0.12916666666666668,
+    "lo": 0.11263197000764207,
+    "hi": 0.15127241835484798
+   },
+   "flat spoke on a change": {
+    "value": 0.29715909090909093,
+    "lo": 0.2617376403491063,
+    "hi": 0.3548604426438147
+   },
+   "flat spoke on am": {
+    "value": 0.1375,
+    "lo": 0.07132699510251977,
+    "hi": 0.21828010745593376
+   },
+   "flat spoke on faults": {
+    "value": 0.27,
+    "lo": 0.215,
+    "hi": 0.35
+   },
+   "flat spoke on sham": {
+    "value": 0.2,
+    "lo": 0.14111486486486488,
+    "hi": 0.26938107185392385
+   },
+   "flat spoke on sham_b": {
+    "value": 0.16,
+    "lo": 0.1048256798551555,
+    "hi": 0.21737118424126403
+   },
+   "priced false alarms": {
+    "value": 0.25,
+    "lo": 0.175,
+    "hi": 0.30504166666666643
+   },
+   "priced false alarms, phone moved": {
+    "value": 0.3933333333333333,
+    "lo": 0.2740668695428583,
+    "hi": 0.47043765467813675
+   },
+   "priced false alarms, phone still": {
+    "value": 0.10666666666666666,
+    "lo": 0.06017384309578214,
+    "hi": 0.15657517925240236
+   },
+   "priced fault AUC": {
+    "value": 0.6635833333333334,
+    "lo": 0.6308827083333333,
+    "hi": 0.6965756249999999
+   },
+   "priced recall": {
+    "value": 0.16805555555555554,
+    "lo": 0.13526037721929532,
+    "hi": 0.18663526856737664
+   },
+   "priced recall speed": {
+    "value": 0.0625,
+    "lo": 0.03571428571428571,
+    "hi": 0.0914846441092025
+   },
+   "priced recall, no fallback": {
+    "value": 0.16805555555555554,
+    "lo": 0.13526037721929532,
+    "hi": 0.18663526856737664
+   },
+   "priced spoke on a change": {
+    "value": 0.4198863636363637,
+    "lo": 0.32593960619680246,
+    "hi": 0.4717409749715426
+   },
+   "priced spoke on am": {
+    "value": 0.375,
+    "lo": 0.2049234073057788,
+    "hi": 0.47456505027382595
+   },
+   "priced spoke on faults": {
+    "value": 0.4125,
+    "lo": 0.3075,
+    "hi": 0.49
+   },
+   "priced spoke on sham": {
+    "value": 0.29000000000000004,
+    "lo": 0.2044134937656627,
+    "hi": 0.38072838863118164
+   },
+   "priced spoke on sham_b": {
+    "value": 0.22,
+    "lo": 0.155257680775044,
+    "hi": 0.3044078008043737
+   }
+  }
+ },
+ "per_unit": {
+  "fan_04": {
+   "hearing": {
+    "base_swap f1": {
+     "value": 0.14958448753462603,
+     "lo": 0.13027522935779817,
+     "hi": 0.16839137701653123
+    },
+    "bits": {
+     "value": 1.9195667069310731,
+     "lo": 1.79883515527804,
+     "hi": 2.0315086203673123
+    },
+    "cur_swap f1": {
+     "value": 0.012195121951219513,
+     "lo": 0.003603360773172094,
+     "hi": 0.021353741734153216
+    },
+    "f1": {
+     "value": 0.32021466905187834,
+     "lo": 0.2818603310781282,
+     "hi": 0.3585270637843343
+    },
+    "flat false alarms": {
+     "value": 0.18666666666666668,
+     "lo": 0.09983333333333334,
+     "hi": 0.28
+    },
+    "flat false alarms, phone moved": {
+     "value": 0.28,
+     "lo": 0.14080495632019968,
+     "hi": 0.42105263157894735
+    },
+    "flat false alarms, phone still": {
+     "value": 0.09333333333333334,
+     "lo": 0.029850746268656716,
+     "hi": 0.18575892857142834
+    },
+    "flat fault AUC": {
+     "value": 0.8502,
+     "lo": 0.798925,
+     "hi": 0.8973383333333332
+    },
+    "flat recall": {
+     "value": 0.26666666666666666,
+     "lo": 0.22221441947565543,
+     "hi": 0.31215469613259667
+    },
+    "flat recall speed": {
+     "value": 0.3375,
+     "lo": 0.22972972972972974,
+     "hi": 0.44871794871794873
+    },
+    "flat recall, no fallback": {
+     "value": 0.2611111111111111,
+     "lo": 0.21773915844663647,
+     "hi": 0.30748455145962067
+    },
+    "flat spoke on a change": {
+     "value": 0.6954545454545454,
+     "lo": 0.6505576095978269,
+     "hi": 0.7460808887081193
+    },
+    "flat spoke on am": {
+     "value": 0.85,
+     "lo": 0.7291193181818182,
+     "hi": 0.9592040816326529
+    },
+    "flat spoke on faults": {
+     "value": 0.76,
+     "lo": 0.54,
+     "hi": 0.87
+    },
+    "flat spoke on sham": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "flat spoke on sham_b": {
+     "value": 0.16,
+     "lo": 0.06666666666666667,
+     "hi": 0.2702702702702703
+    },
+    "priced false alarms": {
+     "value": 0.34,
+     "lo": 0.15316666666666667,
+     "hi": 0.44666666666666666
+    },
+    "priced false alarms, phone moved": {
+     "value": 0.5333333333333333,
+     "lo": 0.20450428194993414,
+     "hi": 0.6923076923076923
+    },
+    "priced false alarms, phone still": {
+     "value": 0.14666666666666667,
+     "lo": 0.03998684210526316,
+     "hi": 0.246917211328976
+    },
+    "priced fault AUC": {
+     "value": 0.8239333333333333,
+     "lo": 0.7584533333333333,
+     "hi": 0.8710066666666666
+    },
+    "priced recall": {
+     "value": 0.2722222222222222,
+     "lo": 0.22714681440443213,
+     "hi": 0.3156461334901499
+    },
+    "priced recall speed": {
+     "value": 0.375,
+     "lo": 0.24690957190957188,
+     "hi": 0.5
+    },
+    "priced recall, no fallback": {
+     "value": 0.2611111111111111,
+     "lo": 0.21508304799663602,
+     "hi": 0.3057201537838931
+    },
+    "priced spoke on a change": {
+     "value": 0.7863636363636364,
+     "lo": 0.6772674124316663,
+     "hi": 0.8200156950672645
+    },
+    "priced spoke on am": {
+     "value": 0.85,
+     "lo": 0.7222222222222222,
+     "hi": 0.9534883720930233
+    },
+    "priced spoke on faults": {
+     "value": 0.93,
+     "lo": 0.51,
+     "hi": 0.99
+    },
+    "priced spoke on sham": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "priced spoke on sham_b": {
+     "value": 0.44,
+     "lo": 0.13792025862068966,
+     "hi": 0.5507385730211817
+    }
+   },
+   "blind": {
+    "base_swap f1": {
+     "value": 0.004189944134078212,
+     "lo": 0.0,
+     "hi": 0.009776536312849162
+    },
+    "bits": {
+     "value": -2.408915893425956e-07,
+     "lo": -2.408915906748632e-07,
+     "hi": -2.408915893425956e-07
+    },
+    "cur_swap f1": {
+     "value": 0.004189944134078212,
+     "lo": 0.0,
+     "hi": 0.009776536312849162
+    },
+    "f1": {
+     "value": 0.004189944134078212,
+     "lo": 0.0,
+     "hi": 0.009776536312849162
+    },
+    "flat false alarms": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "flat false alarms, phone moved": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "flat false alarms, phone still": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "flat fault AUC": {
+     "value": 0.5,
+     "lo": 0.5,
+     "hi": 0.5
+    },
+    "flat recall": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "flat recall speed": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "flat recall, no fallback": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "flat spoke on a change": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "flat spoke on am": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "flat spoke on faults": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "flat spoke on sham": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "flat spoke on sham_b": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "priced false alarms": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "priced false alarms, phone moved": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "priced false alarms, phone still": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "priced fault AUC": {
+     "value": 0.5,
+     "lo": 0.5,
+     "hi": 0.5
+    },
+    "priced recall": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "priced recall speed": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "priced recall, no fallback": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "priced spoke on a change": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "priced spoke on am": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "priced spoke on faults": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "priced spoke on sham": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "priced spoke on sham_b": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    }
+   },
+   "nolang": {
+    "base_swap f1": {
+     "value": 0.17884914463452567,
+     "lo": 0.15035124741173475,
+     "hi": 0.20759141367580752
+    },
+    "bits": {
+     "value": 1.5177817073012552,
+     "lo": 1.380546175603743,
+     "hi": 1.6438750353433536
+    },
+    "cur_swap f1": {
+     "value": 0.008492569002123142,
+     "lo": 0.0020833333333333333,
+     "hi": 0.01702127659574468
+    },
+    "f1": {
+     "value": 0.29718004338394793,
+     "lo": 0.26010709908885854,
+     "hi": 0.33618936582329634
+    },
+    "flat false alarms": {
+     "value": 0.26,
+     "lo": 0.16666666666666666,
+     "hi": 0.36
+    },
+    "flat false alarms, phone moved": {
+     "value": 0.36,
+     "lo": 0.24358974358974358,
+     "hi": 0.5206440026729029
+    },
+    "flat false alarms, phone still": {
+     "value": 0.16,
+     "lo": 0.05128205128205128,
+     "hi": 0.24699074074074032
+    },
+    "flat fault AUC": {
+     "value": 0.8873333333333333,
+     "lo": 0.841795,
+     "hi": 0.9267333333333333
+    },
+    "flat recall": {
+     "value": 0.2916666666666667,
+     "lo": 0.2506641689373297,
+     "hi": 0.3342698618582296
+    },
+    "flat recall speed": {
+     "value": 0.0625,
+     "lo": 0.01282051282051282,
+     "hi": 0.11904761904761904
+    },
+    "flat recall, no fallback": {
+     "value": 0.2638888888888889,
+     "lo": 0.22282608695652173,
+     "hi": 0.30899384995774776
+    },
+    "flat spoke on a change": {
+     "value": 0.775,
+     "lo": 0.7319516632016632,
+     "hi": 0.819424301033787
+    },
+    "flat spoke on am": {
+     "value": 0.8,
+     "lo": 0.6485782657657658,
+     "hi": 0.9545948616600788
+    },
+    "flat spoke on faults": {
+     "value": 0.9,
+     "lo": 0.83,
+     "hi": 0.97
+    },
+    "flat spoke on sham": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "flat spoke on sham_b": {
+     "value": 0.22666666666666666,
+     "lo": 0.13043478260869565,
+     "hi": 0.3333333333333333
+    },
+    "priced false alarms": {
+     "value": 0.3,
+     "lo": 0.19316666666666668,
+     "hi": 0.3933333333333333
+    },
+    "priced false alarms, phone moved": {
+     "value": 0.4533333333333333,
+     "lo": 0.3026315789473684,
+     "hi": 0.5942126909518213
+    },
+    "priced false alarms, phone still": {
+     "value": 0.14666666666666667,
+     "lo": 0.03614457831325301,
+     "hi": 0.24615384615384617
+    },
+    "priced fault AUC": {
+     "value": 0.8900666666666667,
+     "lo": 0.8463200000000001,
+     "hi": 0.9278666666666666
+    },
+    "priced recall": {
+     "value": 0.2833333333333333,
+     "lo": 0.24316751200072456,
+     "hi": 0.3296104733255571
+    },
+    "priced recall speed": {
+     "value": 0.0875,
+     "lo": 0.024390243902439025,
+     "hi": 0.14866806461634038
+    },
+    "priced recall, no fallback": {
+     "value": 0.2638888888888889,
+     "lo": 0.22282608695652173,
+     "hi": 0.30899384995774776
+    },
+    "priced spoke on a change": {
+     "value": 0.7840909090909091,
+     "lo": 0.7190992592224321,
+     "hi": 0.8288355907870919
+    },
+    "priced spoke on am": {
+     "value": 0.85,
+     "lo": 0.6888541666666667,
+     "hi": 0.9722222222222222
+    },
+    "priced spoke on faults": {
+     "value": 0.97,
+     "lo": 0.8,
+     "hi": 1.0
+    },
+    "priced spoke on sham": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "priced spoke on sham_b": {
+     "value": 0.28,
+     "lo": 0.17567567567567569,
+     "hi": 0.4237416538263995
+    }
+   },
+   "spectral rule": {
+    "flat false alarms": {
+     "value": 0.4066666666666667,
+     "lo": 0.30666666666666664,
+     "hi": 0.5201666666666658
+    },
+    "flat false alarms, phone moved": {
+     "value": 0.7733333333333333,
+     "lo": 0.6263392857142858,
+     "hi": 0.9142857142857143
+    },
+    "flat false alarms, phone still": {
+     "value": 0.04,
+     "lo": 0.0,
+     "hi": 0.12122235872235868
+    },
+    "flat fault AUC": {
+     "value": 0.8252666666666667,
+     "lo": 0.7687166666666667,
+     "hi": 0.8721366666666667
+    },
+    "flat recall": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "flat recall speed": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "flat recall, no fallback": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "flat spoke on a change": {
+     "value": 0.6204545454545455,
+     "lo": 0.5538452914798206,
+     "hi": 0.6988505747126437
+    },
+    "flat spoke on am": {
+     "value": 0.425,
+     "lo": 0.2825947603121516,
+     "hi": 0.6154411764705879
+    },
+    "flat spoke on faults": {
+     "value": 0.95,
+     "lo": 0.88,
+     "hi": 0.99
+    },
+    "flat spoke on sham": {
+     "value": 0.6133333333333333,
+     "lo": 0.4794520547945205,
+     "hi": 0.7435975609756097
+    },
+    "flat spoke on sham_b": {
+     "value": 0.41333333333333333,
+     "lo": 0.3124797077922078,
+     "hi": 0.5811373873873871
+    },
+    "priced false alarms": {
+     "value": 0.4066666666666667,
+     "lo": 0.30666666666666664,
+     "hi": 0.5201666666666658
+    },
+    "priced false alarms, phone moved": {
+     "value": 0.7733333333333333,
+     "lo": 0.6263392857142858,
+     "hi": 0.9142857142857143
+    },
+    "priced false alarms, phone still": {
+     "value": 0.04,
+     "lo": 0.0,
+     "hi": 0.12122235872235868
+    },
+    "priced fault AUC": {
+     "value": 0.8252666666666667,
+     "lo": 0.7687166666666667,
+     "hi": 0.8721366666666667
+    },
+    "priced recall": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "priced recall speed": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "priced recall, no fallback": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "priced spoke on a change": {
+     "value": 0.6204545454545455,
+     "lo": 0.5538452914798206,
+     "hi": 0.6988505747126437
+    },
+    "priced spoke on am": {
+     "value": 0.425,
+     "lo": 0.2825947603121516,
+     "hi": 0.6154411764705879
+    },
+    "priced spoke on faults": {
+     "value": 0.95,
+     "lo": 0.88,
+     "hi": 0.99
+    },
+    "priced spoke on sham": {
+     "value": 0.6133333333333333,
+     "lo": 0.4794520547945205,
+     "hi": 0.7435975609756097
+    },
+    "priced spoke on sham_b": {
+     "value": 0.41333333333333333,
+     "lo": 0.3124797077922078,
+     "hi": 0.5811373873873871
+    }
+   },
+   "mn10 distance": {
+    "flat false alarms": {
+     "value": 0.08666666666666667,
+     "lo": 0.03333333333333333,
+     "hi": 0.24666666666666667
+    },
+    "flat false alarms, phone moved": {
+     "value": 0.09333333333333334,
+     "lo": 0.02702702702702703,
+     "hi": 0.27848101265822783
+    },
+    "flat false alarms, phone still": {
+     "value": 0.08,
+     "lo": 0.013513513513513514,
+     "hi": 0.22978358793576156
+    },
+    "flat fault AUC": {
+     "value": 0.8118666666666666,
+     "lo": 0.7543266666666666,
+     "hi": 0.8662
+    },
+    "flat recall": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "flat recall speed": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "flat recall, no fallback": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "flat spoke on a change": {
+     "value": 0.3340909090909091,
+     "lo": 0.26173036013902207,
+     "hi": 0.45376451742090496
+    },
+    "flat spoke on am": {
+     "value": 1.0,
+     "lo": 1.0,
+     "hi": 1.0
+    },
+    "flat spoke on faults": {
+     "value": 0.63,
+     "lo": 0.49975,
+     "hi": 0.74
+    },
+    "flat spoke on sham": {
+     "value": 0.21333333333333335,
+     "lo": 0.08694310252281266,
+     "hi": 0.410958904109589
+    },
+    "flat spoke on sham_b": {
+     "value": 0.13333333333333333,
+     "lo": 0.05063291139240506,
+     "hi": 0.23076923076923078
+    },
+    "priced false alarms": {
+     "value": 0.08666666666666667,
+     "lo": 0.03333333333333333,
+     "hi": 0.24666666666666667
+    },
+    "priced false alarms, phone moved": {
+     "value": 0.09333333333333334,
+     "lo": 0.02702702702702703,
+     "hi": 0.27848101265822783
+    },
+    "priced false alarms, phone still": {
+     "value": 0.08,
+     "lo": 0.013513513513513514,
+     "hi": 0.22978358793576156
+    },
+    "priced fault AUC": {
+     "value": 0.8118666666666666,
+     "lo": 0.7543266666666666,
+     "hi": 0.8662
+    },
+    "priced recall": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "priced recall speed": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "priced recall, no fallback": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "priced spoke on a change": {
+     "value": 0.3340909090909091,
+     "lo": 0.26173036013902207,
+     "hi": 0.45376451742090496
+    },
+    "priced spoke on am": {
+     "value": 1.0,
+     "lo": 1.0,
+     "hi": 1.0
+    },
+    "priced spoke on faults": {
+     "value": 0.63,
+     "lo": 0.49975,
+     "hi": 0.74
+    },
+    "priced spoke on sham": {
+     "value": 0.21333333333333335,
+     "lo": 0.08694310252281266,
+     "hi": 0.410958904109589
+    },
+    "priced spoke on sham_b": {
+     "value": 0.13333333333333333,
+     "lo": 0.05063291139240506,
+     "hi": 0.23076923076923078
+    }
+   },
+   "verifier": {
+    "f1": {
+     "value": 0.16254713028906578,
+     "lo": 0.14363858195211787,
+     "hi": 0.18059660292559274
+    },
+    "flat false alarms": {
+     "value": 0.24,
+     "lo": 0.16666666666666666,
+     "hi": 0.32666666666666666
+    },
+    "flat false alarms, phone moved": {
+     "value": 0.38666666666666666,
+     "lo": 0.2650309571619813,
+     "hi": 0.5143073593073592
+    },
+    "flat false alarms, phone still": {
+     "value": 0.09333333333333334,
+     "lo": 0.030291723202170964,
+     "hi": 0.18312638991845798
+    },
+    "flat fault AUC": {
+     "value": 0.7423,
+     "lo": 0.6798325,
+     "hi": 0.7997091666666666
+    },
+    "flat recall": {
+     "value": 0.22777777777777777,
+     "lo": 0.18748355263157895,
+     "hi": 0.27246397166585246
+    },
+    "flat recall speed": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "flat recall, no fallback": {
+     "value": 0.22777777777777777,
+     "lo": 0.18748355263157895,
+     "hi": 0.27246397166585246
+    },
+    "flat spoke on a change": {
+     "value": 0.47045454545454546,
+     "lo": 0.41386831751909275,
+     "hi": 0.5367598539389858
+    },
+    "flat spoke on am": {
+     "value": 0.25,
+     "lo": 0.11622923588039867,
+     "hi": 0.461666666666666
+    },
+    "flat spoke on faults": {
+     "value": 0.51,
+     "lo": 0.39,
+     "hi": 0.64
+    },
+    "flat spoke on sham": {
+     "value": 0.30666666666666664,
+     "lo": 0.1999342105263158,
+     "hi": 0.4533333333333333
+    },
+    "flat spoke on sham_b": {
+     "value": 0.25333333333333335,
+     "lo": 0.125,
+     "hi": 0.36486486486486486
+    },
+    "priced false alarms": {
+     "value": 0.30666666666666664,
+     "lo": 0.18,
+     "hi": 0.42
+    },
+    "priced false alarms, phone moved": {
+     "value": 0.52,
+     "lo": 0.27394146948941467,
+     "hi": 0.6962577858147476
+    },
+    "priced false alarms, phone still": {
+     "value": 0.09333333333333334,
+     "lo": 0.027777777777777776,
+     "hi": 0.18423489278752422
+    },
+    "priced fault AUC": {
+     "value": 0.7616666666666667,
+     "lo": 0.6950283333333332,
+     "hi": 0.8151666666666667
+    },
+    "priced recall": {
+     "value": 0.25555555555555554,
+     "lo": 0.18783667127071824,
+     "hi": 0.3019993894993895
+    },
+    "priced recall speed": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "priced recall, no fallback": {
+     "value": 0.25555555555555554,
+     "lo": 0.18783667127071824,
+     "hi": 0.3019993894993895
+    },
+    "priced spoke on a change": {
+     "value": 0.6681818181818182,
+     "lo": 0.39770114942528734,
+     "hi": 0.7348348389679937
+    },
+    "priced spoke on am": {
+     "value": 0.725,
+     "lo": 0.14634146341463414,
+     "hi": 0.854241071428571
+    },
+    "priced spoke on faults": {
+     "value": 0.72,
+     "lo": 0.39,
+     "hi": 0.82
+    },
+    "priced spoke on sham": {
+     "value": 0.36,
+     "lo": 0.1857010582010582,
+     "hi": 0.5294881588999232
+    },
+    "priced spoke on sham_b": {
+     "value": 0.32,
+     "lo": 0.1527777777777778,
+     "hi": 0.44783476981290693
+    }
+   },
+   "verifier, sayable kinds": {
+    "f1": {
+     "value": 0.16254713028906578,
+     "lo": 0.14363858195211787,
+     "hi": 0.18059660292559274
+    },
+    "flat false alarms": {
+     "value": 0.22666666666666666,
+     "lo": 0.15333333333333332,
+     "hi": 0.32
+    },
+    "flat false alarms, phone moved": {
+     "value": 0.36,
+     "lo": 0.23527596223674654,
+     "hi": 0.5
+    },
+    "flat false alarms, phone still": {
+     "value": 0.09333333333333334,
+     "lo": 0.028985507246376812,
+     "hi": 0.18571428571428572
+    },
+    "flat fault AUC": {
+     "value": 0.7507,
+     "lo": 0.6893841666666667,
+     "hi": 0.8070683333333334
+    },
+    "flat recall": {
+     "value": 0.22777777777777777,
+     "lo": 0.18748355263157895,
+     "hi": 0.27450980392156865
+    },
+    "flat recall speed": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "flat recall, no fallback": {
+     "value": 0.22777777777777777,
+     "lo": 0.18748355263157895,
+     "hi": 0.27450980392156865
+    },
+    "flat spoke on a change": {
+     "value": 0.4318181818181818,
+     "lo": 0.3719362503724578,
+     "hi": 0.5227625391849527
+    },
+    "flat spoke on am": {
+     "value": 0.225,
+     "lo": 0.0975609756097561,
+     "hi": 0.4615853658536583
+    },
+    "flat spoke on faults": {
+     "value": 0.5,
+     "lo": 0.38,
+     "hi": 0.65
+    },
+    "flat spoke on sham": {
+     "value": 0.29333333333333333,
+     "lo": 0.18516081871345028,
+     "hi": 0.4568287037037035
+    },
+    "flat spoke on sham_b": {
+     "value": 0.24,
+     "lo": 0.11834514170040486,
+     "hi": 0.3651295961422541
+    },
+    "priced false alarms": {
+     "value": 0.2866666666666667,
+     "lo": 0.15333333333333332,
+     "hi": 0.4
+    },
+    "priced false alarms, phone moved": {
+     "value": 0.49333333333333335,
+     "lo": 0.23605248917748917,
+     "hi": 0.6508116883116882
+    },
+    "priced false alarms, phone still": {
+     "value": 0.08,
+     "lo": 0.027777777777777776,
+     "hi": 0.18072289156626506
+    },
+    "priced fault AUC": {
+     "value": 0.7637666666666667,
+     "lo": 0.7016616666666666,
+     "hi": 0.8188
+    },
+    "priced recall": {
+     "value": 0.25555555555555554,
+     "lo": 0.18867140542518163,
+     "hi": 0.3033796400631016
+    },
+    "priced recall speed": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "priced recall, no fallback": {
+     "value": 0.25555555555555554,
+     "lo": 0.18867140542518163,
+     "hi": 0.3033796400631016
+    },
+    "priced spoke on a change": {
+     "value": 0.5204545454545455,
+     "lo": 0.3370038028128284,
+     "hi": 0.6216114518298433
+    },
+    "priced spoke on am": {
+     "value": 0.7,
+     "lo": 0.128125,
+     "hi": 0.8372250157133878
+    },
+    "priced spoke on faults": {
+     "value": 0.65,
+     "lo": 0.37,
+     "hi": 0.78
+    },
+    "priced spoke on sham": {
+     "value": 0.3466666666666667,
+     "lo": 0.1732857142857143,
+     "hi": 0.5324675324675324
+    },
+    "priced spoke on sham_b": {
+     "value": 0.32,
+     "lo": 0.13333333333333333,
+     "hi": 0.44931108389467217
+    }
+   }
+  },
+  "pump_04": {
+   "hearing": {
+    "base_swap f1": {
+     "value": 0.15073529411764705,
+     "lo": 0.13265484570164973,
+     "hi": 0.16885582046456896
+    },
+    "bits": {
+     "value": 0.6345951153778082,
+     "lo": 0.40883975766485925,
+     "hi": 0.8615951169222807
+    },
+    "cur_swap f1": {
+     "value": 0.021005251312828207,
+     "lo": 0.009181155808876691,
+     "hi": 0.03357692093386081
+    },
+    "f1": {
+     "value": 0.2488479262672811,
+     "lo": 0.2198238486300301,
+     "hi": 0.27952415361400973
+    },
+    "flat false alarms": {
+     "value": 0.10666666666666667,
+     "lo": 0.06,
+     "hi": 0.20666666666666667
+    },
+    "flat false alarms, phone moved": {
+     "value": 0.17333333333333334,
+     "lo": 0.09210526315789473,
+     "hi": 0.298733766233766
+    },
+    "flat false alarms, phone still": {
+     "value": 0.04,
+     "lo": 0.0,
+     "hi": 0.14773779461279457
+    },
+    "flat fault AUC": {
+     "value": 0.5365333333333333,
+     "lo": 0.46259833333333333,
+     "hi": 0.6124783333333333
+    },
+    "flat recall": {
+     "value": 0.1527777777777778,
+     "lo": 0.12181118364330583,
+     "hi": 0.18980169971671387
+    },
+    "flat recall speed": {
+     "value": 0.4,
+     "lo": 0.29069767441860467,
+     "hi": 0.5139448924731179
+    },
+    "flat recall, no fallback": {
+     "value": 0.1527777777777778,
+     "lo": 0.12181118364330583,
+     "hi": 0.18980169971671387
+    },
+    "flat spoke on a change": {
+     "value": 0.42727272727272725,
+     "lo": 0.38095238095238093,
+     "hi": 0.4966856840670794
+    },
+    "flat spoke on am": {
+     "value": 0.3,
+     "lo": 0.14705882352941177,
+     "hi": 0.4418604651162791
+    },
+    "flat spoke on faults": {
+     "value": 0.26,
+     "lo": 0.18,
+     "hi": 0.36
+    },
+    "flat spoke on sham": {
+     "value": 0.05333333333333334,
+     "lo": 0.012195121951219513,
+     "hi": 0.10975609756097561
+    },
+    "flat spoke on sham_b": {
+     "value": 0.13333333333333333,
+     "lo": 0.058135321873946745,
+     "hi": 0.22535211267605634
+    },
+    "priced false alarms": {
+     "value": 0.29333333333333333,
+     "lo": 0.07983333333333334,
+     "hi": 0.38
+    },
+    "priced false alarms, phone moved": {
+     "value": 0.52,
+     "lo": 0.11686801570522501,
+     "hi": 0.640635016025641
+    },
+    "priced false alarms, phone still": {
+     "value": 0.06666666666666667,
+     "lo": 0.012987012987012988,
+     "hi": 0.13889767932489447
+    },
+    "priced fault AUC": {
+     "value": 0.6150666666666667,
+     "lo": 0.5390566666666667,
+     "hi": 0.6850733333333333
+    },
+    "priced recall": {
+     "value": 0.18333333333333332,
+     "lo": 0.13812154696132597,
+     "hi": 0.21739437484647506
+    },
+    "priced recall speed": {
+     "value": 0.4625,
+     "lo": 0.32141754850088183,
+     "hi": 0.5625179597701149
+    },
+    "priced recall, no fallback": {
+     "value": 0.17222222222222222,
+     "lo": 0.13513141240413967,
+     "hi": 0.20718483526007087
+    },
+    "priced spoke on a change": {
+     "value": 0.5772727272727273,
+     "lo": 0.3926919548229934,
+     "hi": 0.6473250288018433
+    },
+    "priced spoke on am": {
+     "value": 0.425,
+     "lo": 0.17142857142857143,
+     "hi": 0.6286180124223599
+    },
+    "priced spoke on faults": {
+     "value": 0.46,
+     "lo": 0.21,
+     "hi": 0.58
+    },
+    "priced spoke on sham": {
+     "value": 0.05333333333333334,
+     "lo": 0.0,
+     "hi": 0.10666666666666667
+    },
+    "priced spoke on sham_b": {
+     "value": 0.22666666666666666,
+     "lo": 0.0641025641025641,
+     "hi": 0.370979262672811
+    }
+   },
+   "blind": {
+    "base_swap f1": {
+     "value": 0.008432888264230498,
+     "lo": 0.0027912495653717377,
+     "hi": 0.015384615384615385
+    },
+    "bits": {
+     "value": -2.408915893425956e-07,
+     "lo": -2.408915906748632e-07,
+     "hi": -2.408915893425956e-07
+    },
+    "cur_swap f1": {
+     "value": 0.008432888264230498,
+     "lo": 0.0027912495653717377,
+     "hi": 0.015384615384615385
+    },
+    "f1": {
+     "value": 0.008432888264230498,
+     "lo": 0.0027912495653717377,
+     "hi": 0.015384615384615385
+    },
+    "flat false alarms": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "flat false alarms, phone moved": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "flat false alarms, phone still": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "flat fault AUC": {
+     "value": 0.5,
+     "lo": 0.5,
+     "hi": 0.5
+    },
+    "flat recall": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "flat recall speed": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "flat recall, no fallback": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "flat spoke on a change": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "flat spoke on am": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "flat spoke on faults": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "flat spoke on sham": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "flat spoke on sham_b": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "priced false alarms": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "priced false alarms, phone moved": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "priced false alarms, phone still": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "priced fault AUC": {
+     "value": 0.5,
+     "lo": 0.5,
+     "hi": 0.5
+    },
+    "priced recall": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "priced recall speed": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "priced recall, no fallback": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "priced spoke on a change": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "priced spoke on am": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "priced spoke on faults": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "priced spoke on sham": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "priced spoke on sham_b": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    }
+   },
+   "nolang": {
+    "base_swap f1": {
+     "value": 0.24118316268486917,
+     "lo": 0.2028936545240893,
+     "hi": 0.2811076808671256
+    },
+    "bits": {
+     "value": 0.25010870826620923,
+     "lo": 0.09367016714911995,
+     "hi": 0.406688858000337
+    },
+    "cur_swap f1": {
+     "value": 0.01945945945945946,
+     "lo": 0.0067790884104443425,
+     "hi": 0.03397208293806748
+    },
+    "f1": {
+     "value": 0.2511111111111111,
+     "lo": 0.2168104719764012,
+     "hi": 0.28815987126258347
+    },
+    "flat false alarms": {
+     "value": 0.07333333333333333,
+     "lo": 0.02666666666666667,
+     "hi": 0.22
+    },
+    "flat false alarms, phone moved": {
+     "value": 0.12,
+     "lo": 0.0410958904109589,
+     "hi": 0.2972972972972973
+    },
+    "flat false alarms, phone still": {
+     "value": 0.02666666666666667,
+     "lo": 0.0,
+     "hi": 0.16926829268292665
+    },
+    "flat fault AUC": {
+     "value": 0.6362,
+     "lo": 0.55933,
+     "hi": 0.7124733333333333
+    },
+    "flat recall": {
+     "value": 0.13333333333333333,
+     "lo": 0.09695290858725762,
+     "hi": 0.16807677616501143
+    },
+    "flat recall speed": {
+     "value": 0.2125,
+     "lo": 0.1080977130977131,
+     "hi": 0.34922619047619036
+    },
+    "flat recall, no fallback": {
+     "value": 0.13333333333333333,
+     "lo": 0.09695290858725762,
+     "hi": 0.16807677616501143
+    },
+    "flat spoke on a change": {
+     "value": 0.32045454545454544,
+     "lo": 0.23500917386895853,
+     "hi": 0.475024313501144
+    },
+    "flat spoke on am": {
+     "value": 0.6,
+     "lo": 0.35413602941176475,
+     "hi": 0.8372250157133878
+    },
+    "flat spoke on faults": {
+     "value": 0.36,
+     "lo": 0.18,
+     "hi": 0.54
+    },
+    "flat spoke on sham": {
+     "value": 0.02666666666666667,
+     "lo": 0.0,
+     "hi": 0.07897368421052617
+    },
+    "flat spoke on sham_b": {
+     "value": 0.10666666666666667,
+     "lo": 0.028169014084507043,
+     "hi": 0.20270270270270271
+    },
+    "priced false alarms": {
+     "value": 0.07333333333333333,
+     "lo": 0.02666666666666667,
+     "hi": 0.22666666666666666
+    },
+    "priced false alarms, phone moved": {
+     "value": 0.12,
+     "lo": 0.04165239726027397,
+     "hi": 0.30137529897803866
+    },
+    "priced false alarms, phone still": {
+     "value": 0.02666666666666667,
+     "lo": 0.0,
+     "hi": 0.1643878966533726
+    },
+    "priced fault AUC": {
+     "value": 0.6586666666666666,
+     "lo": 0.5829966666666666,
+     "hi": 0.7369383333333333
+    },
+    "priced recall": {
+     "value": 0.13333333333333333,
+     "lo": 0.09748814273883911,
+     "hi": 0.1712707182320442
+    },
+    "priced recall speed": {
+     "value": 0.2125,
+     "lo": 0.1080977130977131,
+     "hi": 0.32877162941600574
+    },
+    "priced recall, no fallback": {
+     "value": 0.13333333333333333,
+     "lo": 0.09748814273883911,
+     "hi": 0.16897604463345167
+    },
+    "priced spoke on a change": {
+     "value": 0.32045454545454544,
+     "lo": 0.23500917386895853,
+     "hi": 0.4782736874487284
+    },
+    "priced spoke on am": {
+     "value": 0.6,
+     "lo": 0.35413602941176475,
+     "hi": 0.8333333333333334
+    },
+    "priced spoke on faults": {
+     "value": 0.33,
+     "lo": 0.18,
+     "hi": 0.56
+    },
+    "priced spoke on sham": {
+     "value": 0.02666666666666667,
+     "lo": 0.0,
+     "hi": 0.07692307692307693
+    },
+    "priced spoke on sham_b": {
+     "value": 0.10666666666666667,
+     "lo": 0.028169014084507043,
+     "hi": 0.2153977272727272
+    }
+   },
+   "spectral rule": {
+    "flat false alarms": {
+     "value": 0.30666666666666664,
+     "lo": 0.16666666666666666,
+     "hi": 0.4266666666666667
+    },
+    "flat false alarms, phone moved": {
+     "value": 0.48,
+     "lo": 0.260854675402025,
+     "hi": 0.6800138888888888
+    },
+    "flat false alarms, phone still": {
+     "value": 0.13333333333333333,
+     "lo": 0.03896103896103896,
+     "hi": 0.2077922077922078
+    },
+    "flat fault AUC": {
+     "value": 0.8147333333333333,
+     "lo": 0.7607916666666666,
+     "hi": 0.8638683333333333
+    },
+    "flat recall": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "flat recall speed": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "flat recall, no fallback": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "flat spoke on a change": {
+     "value": 0.4659090909090909,
+     "lo": 0.3210106736291361,
+     "hi": 0.5678065829301162
+    },
+    "flat spoke on am": {
+     "value": 0.3,
+     "lo": 0.13513513513513514,
+     "hi": 0.5
+    },
+    "flat spoke on faults": {
+     "value": 0.76,
+     "lo": 0.56,
+     "hi": 0.88
+    },
+    "flat spoke on sham": {
+     "value": 0.68,
+     "lo": 0.48779725609756097,
+     "hi": 0.8209210795338375
+    },
+    "flat spoke on sham_b": {
+     "value": 0.30666666666666664,
+     "lo": 0.11842105263157894,
+     "hi": 0.5151633522727272
+    },
+    "priced false alarms": {
+     "value": 0.30666666666666664,
+     "lo": 0.16666666666666666,
+     "hi": 0.4266666666666667
+    },
+    "priced false alarms, phone moved": {
+     "value": 0.48,
+     "lo": 0.260854675402025,
+     "hi": 0.6800138888888888
+    },
+    "priced false alarms, phone still": {
+     "value": 0.13333333333333333,
+     "lo": 0.03896103896103896,
+     "hi": 0.2077922077922078
+    },
+    "priced fault AUC": {
+     "value": 0.8147333333333333,
+     "lo": 0.7607916666666666,
+     "hi": 0.8638683333333333
+    },
+    "priced recall": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "priced recall speed": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "priced recall, no fallback": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "priced spoke on a change": {
+     "value": 0.4659090909090909,
+     "lo": 0.3210106736291361,
+     "hi": 0.5678065829301162
+    },
+    "priced spoke on am": {
+     "value": 0.3,
+     "lo": 0.13513513513513514,
+     "hi": 0.5
+    },
+    "priced spoke on faults": {
+     "value": 0.76,
+     "lo": 0.56,
+     "hi": 0.88
+    },
+    "priced spoke on sham": {
+     "value": 0.68,
+     "lo": 0.48779725609756097,
+     "hi": 0.8209210795338375
+    },
+    "priced spoke on sham_b": {
+     "value": 0.30666666666666664,
+     "lo": 0.11842105263157894,
+     "hi": 0.5151633522727272
+    }
+   },
+   "mn10 distance": {
+    "flat false alarms": {
+     "value": 0.11333333333333333,
+     "lo": 0.05333333333333334,
+     "hi": 0.25333333333333335
+    },
+    "flat false alarms, phone moved": {
+     "value": 0.14666666666666667,
+     "lo": 0.05555555555555555,
+     "hi": 0.2894832189168573
+    },
+    "flat false alarms, phone still": {
+     "value": 0.08,
+     "lo": 0.02468383017163505,
+     "hi": 0.2308219178082189
+    },
+    "flat fault AUC": {
+     "value": 0.9224,
+     "lo": 0.88733,
+     "hi": 0.9540666666666666
+    },
+    "flat recall": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "flat recall speed": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "flat recall, no fallback": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "flat spoke on a change": {
+     "value": 0.225,
+     "lo": 0.14284918867324212,
+     "hi": 0.35454545454545455
+    },
+    "flat spoke on am": {
+     "value": 1.0,
+     "lo": 1.0,
+     "hi": 1.0
+    },
+    "flat spoke on faults": {
+     "value": 0.78,
+     "lo": 0.69,
+     "hi": 0.9
+    },
+    "flat spoke on sham": {
+     "value": 0.4,
+     "lo": 0.23684210526315788,
+     "hi": 0.6233804430863255
+    },
+    "flat spoke on sham_b": {
+     "value": 0.25333333333333335,
+     "lo": 0.10975192114934848,
+     "hi": 0.4155844155844156
+    },
+    "priced false alarms": {
+     "value": 0.11333333333333333,
+     "lo": 0.05333333333333334,
+     "hi": 0.25333333333333335
+    },
+    "priced false alarms, phone moved": {
+     "value": 0.14666666666666667,
+     "lo": 0.05555555555555555,
+     "hi": 0.2894832189168573
+    },
+    "priced false alarms, phone still": {
+     "value": 0.08,
+     "lo": 0.02468383017163505,
+     "hi": 0.2308219178082189
+    },
+    "priced fault AUC": {
+     "value": 0.9224,
+     "lo": 0.88733,
+     "hi": 0.9540666666666666
+    },
+    "priced recall": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "priced recall speed": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "priced recall, no fallback": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "priced spoke on a change": {
+     "value": 0.225,
+     "lo": 0.14284918867324212,
+     "hi": 0.35454545454545455
+    },
+    "priced spoke on am": {
+     "value": 1.0,
+     "lo": 1.0,
+     "hi": 1.0
+    },
+    "priced spoke on faults": {
+     "value": 0.78,
+     "lo": 0.69,
+     "hi": 0.9
+    },
+    "priced spoke on sham": {
+     "value": 0.4,
+     "lo": 0.23684210526315788,
+     "hi": 0.6233804430863255
+    },
+    "priced spoke on sham_b": {
+     "value": 0.25333333333333335,
+     "lo": 0.10975192114934848,
+     "hi": 0.4155844155844156
+    }
+   },
+   "verifier": {
+    "f1": {
+     "value": 0.1370338248048569,
+     "lo": 0.11881040090339662,
+     "hi": 0.15635602124245435
+    },
+    "flat false alarms": {
+     "value": 0.20666666666666667,
+     "lo": 0.08,
+     "hi": 0.32
+    },
+    "flat false alarms, phone moved": {
+     "value": 0.21333333333333335,
+     "lo": 0.07226764199655766,
+     "hi": 0.38461538461538464
+    },
+    "flat false alarms, phone still": {
+     "value": 0.2,
+     "lo": 0.06491425241425242,
+     "hi": 0.3026607261825448
+    },
+    "flat fault AUC": {
+     "value": 0.8335,
+     "lo": 0.7814991666666666,
+     "hi": 0.8848075
+    },
+    "flat recall": {
+     "value": 0.14722222222222223,
+     "lo": 0.10810810810810811,
+     "hi": 0.18104119859333787
+    },
+    "flat recall speed": {
+     "value": 0.05,
+     "lo": 0.01110805860805861,
+     "hi": 0.11270006402048642
+    },
+    "flat recall, no fallback": {
+     "value": 0.14722222222222223,
+     "lo": 0.10810810810810811,
+     "hi": 0.18104119859333787
+    },
+    "flat spoke on a change": {
+     "value": 0.4340909090909091,
+     "lo": 0.32060760311881387,
+     "hi": 0.5191098655285012
+    },
+    "flat spoke on am": {
+     "value": 0.25,
+     "lo": 0.046485200845665965,
+     "hi": 0.431833538083538
+    },
+    "flat spoke on faults": {
+     "value": 0.73,
+     "lo": 0.4,
+     "hi": 0.92
+    },
+    "flat spoke on sham": {
+     "value": 0.28,
+     "lo": 0.10602103120759837,
+     "hi": 0.4246575342465753
+    },
+    "flat spoke on sham_b": {
+     "value": 0.17333333333333334,
+     "lo": 0.05194805194805195,
+     "hi": 0.29887931034482745
+    },
+    "priced false alarms": {
+     "value": 0.25333333333333335,
+     "lo": 0.12666666666666668,
+     "hi": 0.4
+    },
+    "priced false alarms, phone moved": {
+     "value": 0.3466666666666667,
+     "lo": 0.20729287650019357,
+     "hi": 0.5733333333333334
+    },
+    "priced false alarms, phone still": {
+     "value": 0.16,
+     "lo": 0.013888888888888888,
+     "hi": 0.2571428571428571
+    },
+    "priced fault AUC": {
+     "value": 0.839,
+     "lo": 0.7453624999999999,
+     "hi": 0.9353125
+    },
+    "priced recall": {
+     "value": 0.16666666666666666,
+     "lo": 0.11764705882352941,
+     "hi": 0.2066115702479339
+    },
+    "priced recall speed": {
+     "value": 0.1625,
+     "lo": 0.075,
+     "hi": 0.25
+    },
+    "priced recall, no fallback": {
+     "value": 0.16666666666666666,
+     "lo": 0.11764705882352941,
+     "hi": 0.2066115702479339
+    },
+    "priced spoke on a change": {
+     "value": 0.5386363636363637,
+     "lo": 0.33564774904214556,
+     "hi": 0.6258503401360545
+    },
+    "priced spoke on am": {
+     "value": 0.475,
+     "lo": 0.21043557168784027,
+     "hi": 0.6571616541353382
+    },
+    "priced spoke on faults": {
+     "value": 0.88,
+     "lo": 0.34,
+     "hi": 0.97
+    },
+    "priced spoke on sham": {
+     "value": 0.4,
+     "lo": 0.22215447154471543,
+     "hi": 0.5454545454545454
+    },
+    "priced spoke on sham_b": {
+     "value": 0.24,
+     "lo": 0.09859154929577464,
+     "hi": 0.40230631437527986
+    }
+   },
+   "verifier, sayable kinds": {
+    "f1": {
+     "value": 0.1370338248048569,
+     "lo": 0.11881040090339662,
+     "hi": 0.15635602124245435
+    },
+    "flat false alarms": {
+     "value": 0.19333333333333333,
+     "lo": 0.07333333333333333,
+     "hi": 0.29333333333333333
+    },
+    "flat false alarms, phone moved": {
+     "value": 0.21333333333333335,
+     "lo": 0.07226764199655766,
+     "hi": 0.35137038446897595
+    },
+    "flat false alarms, phone still": {
+     "value": 0.17333333333333334,
+     "lo": 0.04407104391052196,
+     "hi": 0.2820588235294117
+    },
+    "flat fault AUC": {
+     "value": 0.6811333333333334,
+     "lo": 0.6155658333333334,
+     "hi": 0.7448391666666666
+    },
+    "flat recall": {
+     "value": 0.14722222222222223,
+     "lo": 0.10863509749303621,
+     "hi": 0.18995057395392265
+    },
+    "flat recall speed": {
+     "value": 0.05,
+     "lo": 0.011235955056179775,
+     "hi": 0.12678303865747664
+    },
+    "flat recall, no fallback": {
+     "value": 0.14722222222222223,
+     "lo": 0.10863509749303621,
+     "hi": 0.18995057395392265
+    },
+    "flat spoke on a change": {
+     "value": 0.40454545454545454,
+     "lo": 0.29694946496412555,
+     "hi": 0.5256240877939891
+    },
+    "flat spoke on am": {
+     "value": 0.2,
+     "lo": 0.021739130434782608,
+     "hi": 0.3695652173913043
+    },
+    "flat spoke on faults": {
+     "value": 0.32,
+     "lo": 0.16,
+     "hi": 0.5202499999999987
+    },
+    "flat spoke on sham": {
+     "value": 0.28,
+     "lo": 0.10602103120759837,
+     "hi": 0.44155844155844154
+    },
+    "flat spoke on sham_b": {
+     "value": 0.16,
+     "lo": 0.04493962770417575,
+     "hi": 0.2894832189168573
+    },
+    "priced false alarms": {
+     "value": 0.25333333333333335,
+     "lo": 0.12,
+     "hi": 0.3933333333333333
+    },
+    "priced false alarms, phone moved": {
+     "value": 0.37333333333333335,
+     "lo": 0.19444444444444445,
+     "hi": 0.5769230769230769
+    },
+    "priced false alarms, phone still": {
+     "value": 0.13333333333333333,
+     "lo": 0.02701801801801802,
+     "hi": 0.25317347120698874
+    },
+    "priced fault AUC": {
+     "value": 0.6687666666666666,
+     "lo": 0.607465,
+     "hi": 0.7365758333333333
+    },
+    "priced recall": {
+     "value": 0.17777777777777778,
+     "lo": 0.12463785315060102,
+     "hi": 0.21716097739475904
+    },
+    "priced recall speed": {
+     "value": 0.1625,
+     "lo": 0.0795305023923445,
+     "hi": 0.25
+    },
+    "priced recall, no fallback": {
+     "value": 0.17777777777777778,
+     "lo": 0.12463785315060102,
+     "hi": 0.21716097739475904
+    },
+    "priced spoke on a change": {
+     "value": 0.5022727272727273,
+     "lo": 0.32420440779051346,
+     "hi": 0.5990990990990991
+    },
+    "priced spoke on am": {
+     "value": 0.3,
+     "lo": 0.14285714285714285,
+     "hi": 0.475
+    },
+    "priced spoke on faults": {
+     "value": 0.41,
+     "lo": 0.24,
+     "hi": 0.61
+    },
+    "priced spoke on sham": {
+     "value": 0.3466666666666667,
+     "lo": 0.17567567567567569,
+     "hi": 0.538486842105263
+    },
+    "priced spoke on sham_b": {
+     "value": 0.17333333333333334,
+     "lo": 0.07352044476327116,
+     "hi": 0.4155844155844156
+    }
+   }
+  },
+  "slider_04": {
+   "hearing": {
+    "base_swap f1": {
+     "value": 0.09483488569009314,
+     "lo": 0.07986231163801256,
+     "hi": 0.10989359772686051
+    },
+    "bits": {
+     "value": 1.8514583478126434,
+     "lo": 1.7526149524177392,
+     "hi": 1.9488170691091946
+    },
+    "cur_swap f1": {
+     "value": 0.020600858369098713,
+     "lo": 0.010572687224669603,
+     "hi": 0.032313612679114194
+    },
+    "f1": {
+     "value": 0.39338555265448216,
+     "lo": 0.35937141029657477,
+     "hi": 0.42424771734815403
+    },
+    "flat false alarms": {
+     "value": 0.09333333333333334,
+     "lo": 0.04,
+     "hi": 0.17333333333333334
+    },
+    "flat false alarms, phone moved": {
+     "value": 0.16,
+     "lo": 0.07462686567164178,
+     "hi": 0.25
+    },
+    "flat false alarms, phone still": {
+     "value": 0.02666666666666667,
+     "lo": 0.0,
+     "hi": 0.13752403846153835
+    },
+    "flat fault AUC": {
+     "value": 0.7218,
+     "lo": 0.6521333333333333,
+     "hi": 0.7829483333333332
+    },
+    "flat recall": {
+     "value": 0.2388888888888889,
+     "lo": 0.2022654498879283,
+     "hi": 0.28011732995084826
+    },
+    "flat recall speed": {
+     "value": 0.8,
+     "lo": 0.6938639455782313,
+     "hi": 0.8783969408969409
+    },
+    "flat recall, no fallback": {
+     "value": 0.2388888888888889,
+     "lo": 0.2005357142857143,
+     "hi": 0.2770158756023185
+    },
+    "flat spoke on a change": {
+     "value": 0.5818181818181818,
+     "lo": 0.5070366517285532,
+     "hi": 0.674266396613229
+    },
+    "flat spoke on am": {
+     "value": 0.275,
+     "lo": 0.13636363636363635,
+     "hi": 0.5834239130434778
+    },
+    "flat spoke on faults": {
+     "value": 0.29,
+     "lo": 0.17,
+     "hi": 0.49
+    },
+    "flat spoke on sham": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.038461538461538464
+    },
+    "flat spoke on sham_b": {
+     "value": 0.08,
+     "lo": 0.027777777777777776,
+     "hi": 0.2891645529486366
+    },
+    "priced false alarms": {
+     "value": 0.32666666666666666,
+     "lo": 0.04666666666666667,
+     "hi": 0.47333333333333333
+    },
+    "priced false alarms, phone moved": {
+     "value": 0.56,
+     "lo": 0.0795305023923445,
+     "hi": 0.7397260273972602
+    },
+    "priced false alarms, phone still": {
+     "value": 0.09333333333333334,
+     "lo": 0.0,
+     "hi": 0.23943661971830985
+    },
+    "priced fault AUC": {
+     "value": 0.7106,
+     "lo": 0.6363333333333333,
+     "hi": 0.7686033333333333
+    },
+    "priced recall": {
+     "value": 0.2611111111111111,
+     "lo": 0.20774698596071517,
+     "hi": 0.292482471828311
+    },
+    "priced recall speed": {
+     "value": 0.825,
+     "lo": 0.7101128233351679,
+     "hi": 0.9
+    },
+    "priced recall, no fallback": {
+     "value": 0.2388888888888889,
+     "lo": 0.19828706589755932,
+     "hi": 0.2732460575418322
+    },
+    "priced spoke on a change": {
+     "value": 0.7295454545454545,
+     "lo": 0.5377194191223235,
+     "hi": 0.7802828797837704
+    },
+    "priced spoke on am": {
+     "value": 0.625,
+     "lo": 0.17643382352941178,
+     "hi": 0.8048780487804879
+    },
+    "priced spoke on faults": {
+     "value": 0.7,
+     "lo": 0.22,
+     "hi": 0.84
+    },
+    "priced spoke on sham": {
+     "value": 0.02666666666666667,
+     "lo": 0.0,
+     "hi": 0.06025009127418761
+    },
+    "priced spoke on sham_b": {
+     "value": 0.26666666666666666,
+     "lo": 0.056318466353677626,
+     "hi": 0.3816285147801007
+    }
+   },
+   "blind": {
+    "base_swap f1": {
+     "value": 0.0013937282229965157,
+     "lo": 0.0,
+     "hi": 0.004210526315789474
+    },
+    "bits": {
+     "value": -2.408915893425956e-07,
+     "lo": -2.408915906748632e-07,
+     "hi": -2.408915893425956e-07
+    },
+    "cur_swap f1": {
+     "value": 0.0013937282229965157,
+     "lo": 0.0,
+     "hi": 0.004210526315789474
+    },
+    "f1": {
+     "value": 0.0013937282229965157,
+     "lo": 0.0,
+     "hi": 0.004210526315789474
+    },
+    "flat false alarms": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "flat false alarms, phone moved": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "flat false alarms, phone still": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "flat fault AUC": {
+     "value": 0.5,
+     "lo": 0.5,
+     "hi": 0.5
+    },
+    "flat recall": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "flat recall speed": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "flat recall, no fallback": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "flat spoke on a change": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "flat spoke on am": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "flat spoke on faults": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "flat spoke on sham": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "flat spoke on sham_b": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "priced false alarms": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "priced false alarms, phone moved": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "priced false alarms, phone still": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "priced fault AUC": {
+     "value": 0.5,
+     "lo": 0.5,
+     "hi": 0.5
+    },
+    "priced recall": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "priced recall speed": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "priced recall, no fallback": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "priced spoke on a change": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "priced spoke on am": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "priced spoke on faults": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "priced spoke on sham": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "priced spoke on sham_b": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    }
+   },
+   "nolang": {
+    "base_swap f1": {
+     "value": 0.19021739130434784,
+     "lo": 0.15908987036729266,
+     "hi": 0.2218150947170622
+    },
+    "bits": {
+     "value": 1.3735200170363324,
+     "lo": 1.2537109529788806,
+     "hi": 1.4856480207071676
+    },
+    "cur_swap f1": {
+     "value": 0.01818181818181818,
+     "lo": 0.008,
+     "hi": 0.030182607743233586
+    },
+    "f1": {
+     "value": 0.2917933130699088,
+     "lo": 0.255610679854764,
+     "hi": 0.32705716261975554
+    },
+    "flat false alarms": {
+     "value": 0.11333333333333333,
+     "lo": 0.06666666666666667,
+     "hi": 0.24
+    },
+    "flat false alarms, phone moved": {
+     "value": 0.18666666666666668,
+     "lo": 0.09996913580246915,
+     "hi": 0.3552856885364094
+    },
+    "flat false alarms, phone still": {
+     "value": 0.04,
+     "lo": 0.011904761904761904,
+     "hi": 0.15476609657947685
+    },
+    "flat fault AUC": {
+     "value": 0.7558,
+     "lo": 0.6951983333333334,
+     "hi": 0.8147366666666667
+    },
+    "flat recall": {
+     "value": 0.21666666666666667,
+     "lo": 0.1746413631653682,
+     "hi": 0.26271549636803876
+    },
+    "flat recall speed": {
+     "value": 0.45,
+     "lo": 0.33749623493975905,
+     "hi": 0.5479562527618205
+    },
+    "flat recall, no fallback": {
+     "value": 0.20833333333333334,
+     "lo": 0.1684402471167177,
+     "hi": 0.2506965749931343
+    },
+    "flat spoke on a change": {
+     "value": 0.5727272727272728,
+     "lo": 0.5156933155829597,
+     "hi": 0.6682030322794487
+    },
+    "flat spoke on am": {
+     "value": 0.625,
+     "lo": 0.47058823529411764,
+     "hi": 0.8095238095238095
+    },
+    "flat spoke on faults": {
+     "value": 0.36,
+     "lo": 0.23,
+     "hi": 0.6
+    },
+    "flat spoke on sham": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "flat spoke on sham_b": {
+     "value": 0.12,
+     "lo": 0.05333333333333334,
+     "hi": 0.26374007936507937
+    },
+    "priced false alarms": {
+     "value": 0.25333333333333335,
+     "lo": 0.08,
+     "hi": 0.35333333333333333
+    },
+    "priced false alarms, phone moved": {
+     "value": 0.41333333333333333,
+     "lo": 0.13689497716894977,
+     "hi": 0.5556201550387594
+    },
+    "priced false alarms, phone still": {
+     "value": 0.09333333333333334,
+     "lo": 0.014084507042253521,
+     "hi": 0.18988848704038572
+    },
+    "priced fault AUC": {
+     "value": 0.8115333333333333,
+     "lo": 0.7473949999999999,
+     "hi": 0.860605
+    },
+    "priced recall": {
+     "value": 0.24444444444444444,
+     "lo": 0.19337016574585636,
+     "hi": 0.28450704225352114
+    },
+    "priced recall speed": {
+     "value": 0.4875,
+     "lo": 0.37349397590361444,
+     "hi": 0.5882554391619661
+    },
+    "priced recall, no fallback": {
+     "value": 0.2111111111111111,
+     "lo": 0.1684685835501053,
+     "hi": 0.250017409470752
+    },
+    "priced spoke on a change": {
+     "value": 0.6727272727272727,
+     "lo": 0.5354626615528412,
+     "hi": 0.7317130024447097
+    },
+    "priced spoke on am": {
+     "value": 0.725,
+     "lo": 0.5262828947368421,
+     "hi": 0.8571428571428571
+    },
+    "priced spoke on faults": {
+     "value": 0.73,
+     "lo": 0.27,
+     "hi": 0.85
+    },
+    "priced spoke on sham": {
+     "value": 0.02666666666666667,
+     "lo": 0.0,
+     "hi": 0.05884103641456573
+    },
+    "priced spoke on sham_b": {
+     "value": 0.26666666666666666,
+     "lo": 0.09090909090909091,
+     "hi": 0.3809680451127819
+    }
+   },
+   "spectral rule": {
+    "flat false alarms": {
+     "value": 0.43333333333333335,
+     "lo": 0.31333333333333335,
+     "hi": 0.52
+    },
+    "flat false alarms, phone moved": {
+     "value": 0.7333333333333333,
+     "lo": 0.5569620253164557,
+     "hi": 0.8353021756647865
+    },
+    "flat false alarms, phone still": {
+     "value": 0.13333333333333333,
+     "lo": 0.049155638949239584,
+     "hi": 0.22390858208955208
+    },
+    "flat fault AUC": {
+     "value": 0.7810666666666667,
+     "lo": 0.7229283333333333,
+     "hi": 0.8373433333333333
+    },
+    "flat recall": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "flat recall speed": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "flat recall, no fallback": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "flat spoke on a change": {
+     "value": 0.5795454545454546,
+     "lo": 0.4685411165968139,
+     "hi": 0.6443494294717682
+    },
+    "flat spoke on am": {
+     "value": 0.425,
+     "lo": 0.25,
+     "hi": 0.6176470588235294
+    },
+    "flat spoke on faults": {
+     "value": 0.78,
+     "lo": 0.62,
+     "hi": 0.87
+    },
+    "flat spoke on sham": {
+     "value": 0.4666666666666667,
+     "lo": 0.2898455377574371,
+     "hi": 0.6377113526570046
+    },
+    "flat spoke on sham_b": {
+     "value": 0.38666666666666666,
+     "lo": 0.24280981067125645,
+     "hi": 0.5277777777777778
+    },
+    "priced false alarms": {
+     "value": 0.43333333333333335,
+     "lo": 0.31333333333333335,
+     "hi": 0.52
+    },
+    "priced false alarms, phone moved": {
+     "value": 0.7333333333333333,
+     "lo": 0.5569620253164557,
+     "hi": 0.8353021756647865
+    },
+    "priced false alarms, phone still": {
+     "value": 0.13333333333333333,
+     "lo": 0.049155638949239584,
+     "hi": 0.22390858208955208
+    },
+    "priced fault AUC": {
+     "value": 0.7810666666666667,
+     "lo": 0.7229283333333333,
+     "hi": 0.8373433333333333
+    },
+    "priced recall": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "priced recall speed": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "priced recall, no fallback": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "priced spoke on a change": {
+     "value": 0.5795454545454546,
+     "lo": 0.4685411165968139,
+     "hi": 0.6443494294717682
+    },
+    "priced spoke on am": {
+     "value": 0.425,
+     "lo": 0.25,
+     "hi": 0.6176470588235294
+    },
+    "priced spoke on faults": {
+     "value": 0.78,
+     "lo": 0.62,
+     "hi": 0.87
+    },
+    "priced spoke on sham": {
+     "value": 0.4666666666666667,
+     "lo": 0.2898455377574371,
+     "hi": 0.6377113526570046
+    },
+    "priced spoke on sham_b": {
+     "value": 0.38666666666666666,
+     "lo": 0.24280981067125645,
+     "hi": 0.5277777777777778
+    }
+   },
+   "mn10 distance": {
+    "flat false alarms": {
+     "value": 0.1,
+     "lo": 0.04666666666666667,
+     "hi": 0.1734999999999991
+    },
+    "flat false alarms, phone moved": {
+     "value": 0.14666666666666667,
+     "lo": 0.05477600888559792,
+     "hi": 0.24726123595505578
+    },
+    "flat false alarms, phone still": {
+     "value": 0.05333333333333334,
+     "lo": 0.011761285909712722,
+     "hi": 0.13515181848515173
+    },
+    "flat fault AUC": {
+     "value": 0.7197333333333333,
+     "lo": 0.6560583333333333,
+     "hi": 0.781
+    },
+    "flat recall": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "flat recall speed": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "flat recall, no fallback": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "flat spoke on a change": {
+     "value": 0.22272727272727272,
+     "lo": 0.1633976106999091,
+     "hi": 0.3035882749326144
+    },
+    "flat spoke on am": {
+     "value": 0.95,
+     "lo": 0.868421052631579,
+     "hi": 1.0
+    },
+    "flat spoke on faults": {
+     "value": 0.29,
+     "lo": 0.19,
+     "hi": 0.43
+    },
+    "flat spoke on sham": {
+     "value": 0.17333333333333334,
+     "lo": 0.08,
+     "hi": 0.32395317853064326
+    },
+    "flat spoke on sham_b": {
+     "value": 0.09333333333333334,
+     "lo": 0.012658227848101266,
+     "hi": 0.1917808219178082
+    },
+    "priced false alarms": {
+     "value": 0.1,
+     "lo": 0.04666666666666667,
+     "hi": 0.1734999999999991
+    },
+    "priced false alarms, phone moved": {
+     "value": 0.14666666666666667,
+     "lo": 0.05477600888559792,
+     "hi": 0.24726123595505578
+    },
+    "priced false alarms, phone still": {
+     "value": 0.05333333333333334,
+     "lo": 0.011761285909712722,
+     "hi": 0.13515181848515173
+    },
+    "priced fault AUC": {
+     "value": 0.7197333333333333,
+     "lo": 0.6560583333333333,
+     "hi": 0.781
+    },
+    "priced recall": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "priced recall speed": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "priced recall, no fallback": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "priced spoke on a change": {
+     "value": 0.22272727272727272,
+     "lo": 0.1633976106999091,
+     "hi": 0.3035882749326144
+    },
+    "priced spoke on am": {
+     "value": 0.95,
+     "lo": 0.868421052631579,
+     "hi": 1.0
+    },
+    "priced spoke on faults": {
+     "value": 0.29,
+     "lo": 0.19,
+     "hi": 0.43
+    },
+    "priced spoke on sham": {
+     "value": 0.17333333333333334,
+     "lo": 0.08,
+     "hi": 0.32395317853064326
+    },
+    "priced spoke on sham_b": {
+     "value": 0.09333333333333334,
+     "lo": 0.012658227848101266,
+     "hi": 0.1917808219178082
+    }
+   },
+   "verifier": {
+    "f1": {
+     "value": 0.16012238653748087,
+     "lo": 0.13972659122998404,
+     "hi": 0.18200832577612486
+    },
+    "flat false alarms": {
+     "value": 0.1,
+     "lo": 0.05333333333333334,
+     "hi": 0.21333333333333335
+    },
+    "flat false alarms, phone moved": {
+     "value": 0.14666666666666667,
+     "lo": 0.06664473684210526,
+     "hi": 0.30233323133414924
+    },
+    "flat false alarms, phone still": {
+     "value": 0.05333333333333334,
+     "lo": 0.012345679012345678,
+     "hi": 0.13753472222222204
+    },
+    "flat fault AUC": {
+     "value": 0.6875333333333333,
+     "lo": 0.6200325,
+     "hi": 0.7495708333333334
+    },
+    "flat recall": {
+     "value": 0.10555555555555556,
+     "lo": 0.07449560728409388,
+     "hi": 0.15909408329101066
+    },
+    "flat recall speed": {
+     "value": 0.075,
+     "lo": 0.013513513513513514,
+     "hi": 0.15001712328767114
+    },
+    "flat recall, no fallback": {
+     "value": 0.10555555555555556,
+     "lo": 0.07449560728409388,
+     "hi": 0.15909408329101066
+    },
+    "flat spoke on a change": {
+     "value": 0.19545454545454546,
+     "lo": 0.14829905216014824,
+     "hi": 0.35862507982120045
+    },
+    "flat spoke on am": {
+     "value": 0.025,
+     "lo": 0.0,
+     "hi": 0.15555555555555556
+    },
+    "flat spoke on faults": {
+     "value": 0.17,
+     "lo": 0.09,
+     "hi": 0.36
+    },
+    "flat spoke on sham": {
+     "value": 0.12,
+     "lo": 0.043478260869565216,
+     "hi": 0.24325190575190572
+    },
+    "flat spoke on sham_b": {
+     "value": 0.10666666666666667,
+     "lo": 0.029411764705882353,
+     "hi": 0.24102084011722535
+    },
+    "priced false alarms": {
+     "value": 0.32,
+     "lo": 0.13333333333333333,
+     "hi": 0.38666666666666666
+    },
+    "priced false alarms, phone moved": {
+     "value": 0.5333333333333333,
+     "lo": 0.23746527777777776,
+     "hi": 0.6389002732240436
+    },
+    "priced false alarms, phone still": {
+     "value": 0.10666666666666667,
+     "lo": 0.012982850482850484,
+     "hi": 0.17746148290804023
+    },
+    "priced fault AUC": {
+     "value": 0.7161333333333333,
+     "lo": 0.648965,
+     "hi": 0.7754008333333333
+    },
+    "priced recall": {
+     "value": 0.1638888888888889,
+     "lo": 0.12219696969696969,
+     "hi": 0.20055710306406685
+    },
+    "priced recall speed": {
+     "value": 0.0875,
+     "lo": 0.02466931216931217,
+     "hi": 0.1643835616438356
+    },
+    "priced recall, no fallback": {
+     "value": 0.1638888888888889,
+     "lo": 0.12219696969696969,
+     "hi": 0.20055710306406685
+    },
+    "priced spoke on a change": {
+     "value": 0.48409090909090907,
+     "lo": 0.2733485193621868,
+     "hi": 0.547945205479452
+    },
+    "priced spoke on am": {
+     "value": 0.5,
+     "lo": 0.2631265664160401,
+     "hi": 0.6428571428571429
+    },
+    "priced spoke on faults": {
+     "value": 0.59,
+     "lo": 0.26975000000000005,
+     "hi": 0.68
+    },
+    "priced spoke on sham": {
+     "value": 0.3333333333333333,
+     "lo": 0.14666666666666667,
+     "hi": 0.4411764705882353
+    },
+    "priced spoke on sham_b": {
+     "value": 0.28,
+     "lo": 0.12985867074102367,
+     "hi": 0.39437546330615264
+    }
+   },
+   "verifier, sayable kinds": {
+    "f1": {
+     "value": 0.16012238653748087,
+     "lo": 0.13972659122998404,
+     "hi": 0.18200832577612486
+    },
+    "flat false alarms": {
+     "value": 0.1,
+     "lo": 0.05333333333333334,
+     "hi": 0.21333333333333335
+    },
+    "flat false alarms, phone moved": {
+     "value": 0.14666666666666667,
+     "lo": 0.06664473684210526,
+     "hi": 0.30233323133414924
+    },
+    "flat false alarms, phone still": {
+     "value": 0.05333333333333334,
+     "lo": 0.012345679012345678,
+     "hi": 0.13753472222222204
+    },
+    "flat fault AUC": {
+     "value": 0.6848,
+     "lo": 0.6178108333333333,
+     "hi": 0.7478075
+    },
+    "flat recall": {
+     "value": 0.10555555555555556,
+     "lo": 0.07449560728409388,
+     "hi": 0.15909408329101066
+    },
+    "flat recall speed": {
+     "value": 0.075,
+     "lo": 0.013513513513513514,
+     "hi": 0.15001712328767114
+    },
+    "flat recall, no fallback": {
+     "value": 0.10555555555555556,
+     "lo": 0.07449560728409388,
+     "hi": 0.15909408329101066
+    },
+    "flat spoke on a change": {
+     "value": 0.19545454545454546,
+     "lo": 0.14829905216014824,
+     "hi": 0.35862507982120045
+    },
+    "flat spoke on am": {
+     "value": 0.025,
+     "lo": 0.0,
+     "hi": 0.15555555555555556
+    },
+    "flat spoke on faults": {
+     "value": 0.17,
+     "lo": 0.09,
+     "hi": 0.36
+    },
+    "flat spoke on sham": {
+     "value": 0.12,
+     "lo": 0.043478260869565216,
+     "hi": 0.24325190575190572
+    },
+    "flat spoke on sham_b": {
+     "value": 0.10666666666666667,
+     "lo": 0.029411764705882353,
+     "hi": 0.24102084011722535
+    },
+    "priced false alarms": {
+     "value": 0.31333333333333335,
+     "lo": 0.1731666666666667,
+     "hi": 0.4
+    },
+    "priced false alarms, phone moved": {
+     "value": 0.5333333333333333,
+     "lo": 0.31938516260162597,
+     "hi": 0.6591520979020975
+    },
+    "priced false alarms, phone still": {
+     "value": 0.09333333333333334,
+     "lo": 0.013513513513513514,
+     "hi": 0.16666666666666666
+    },
+    "priced fault AUC": {
+     "value": 0.6737666666666666,
+     "lo": 0.6024566666666668,
+     "hi": 0.7385416666666667
+    },
+    "priced recall": {
+     "value": 0.16666666666666666,
+     "lo": 0.12565173796791443,
+     "hi": 0.20937302460609178
+    },
+    "priced recall speed": {
+     "value": 0.0875,
+     "lo": 0.02466931216931217,
+     "hi": 0.1643835616438356
+    },
+    "priced recall, no fallback": {
+     "value": 0.16666666666666666,
+     "lo": 0.12565173796791443,
+     "hi": 0.20937302460609178
+    },
+    "priced spoke on a change": {
+     "value": 0.4159090909090909,
+     "lo": 0.3126244387314447,
+     "hi": 0.5067531734696934
+    },
+    "priced spoke on am": {
+     "value": 0.4,
+     "lo": 0.21621621621621623,
+     "hi": 0.5609756097560976
+    },
+    "priced spoke on faults": {
+     "value": 0.44,
+     "lo": 0.26,
+     "hi": 0.6
+    },
+    "priced spoke on sham": {
+     "value": 0.32,
+     "lo": 0.15377906976744188,
+     "hi": 0.4473684210526316
+    },
+    "priced spoke on sham_b": {
+     "value": 0.26666666666666666,
+     "lo": 0.12987012987012986,
+     "hi": 0.3972602739726027
+    }
+   }
+  },
+  "valve_04": {
+   "hearing": {
+    "base_swap f1": {
+     "value": 0.39807383627608345,
+     "lo": 0.3688339789096924,
+     "hi": 0.43090320121951214
+    },
+    "bits": {
+     "value": 2.10841592649128,
+     "lo": 2.0042621653347594,
+     "hi": 2.2105238106227385
+    },
+    "cur_swap f1": {
+     "value": 0.017713365539452495,
+     "lo": 0.00832553165341762,
+     "hi": 0.02836909032785138
+    },
+    "f1": {
+     "value": 0.4272497897392767,
+     "lo": 0.3915090482393194,
+     "hi": 0.45971162001696353
+    },
+    "flat false alarms": {
+     "value": 0.05333333333333334,
+     "lo": 0.013333333333333334,
+     "hi": 0.14
+    },
+    "flat false alarms, phone moved": {
+     "value": 0.06666666666666667,
+     "lo": 0.0,
+     "hi": 0.1780821917808219
+    },
+    "flat false alarms, phone still": {
+     "value": 0.04,
+     "lo": 0.0,
+     "hi": 0.12987012987012986
+    },
+    "flat fault AUC": {
+     "value": 0.7867333333333333,
+     "lo": 0.7277883333333334,
+     "hi": 0.8405333333333334
+    },
+    "flat recall": {
+     "value": 0.2388888888888889,
+     "lo": 0.19498430196874558,
+     "hi": 0.28255759367458894
+    },
+    "flat recall speed": {
+     "value": 0.9125,
+     "lo": 0.8461538461538461,
+     "hi": 0.9642857142857143
+    },
+    "flat recall, no fallback": {
+     "value": 0.2388888888888889,
+     "lo": 0.19498430196874558,
+     "hi": 0.28192009390229406
+    },
+    "flat spoke on a change": {
+     "value": 0.615909090909091,
+     "lo": 0.5542678015182335,
+     "hi": 0.6764853268701689
+    },
+    "flat spoke on am": {
+     "value": 0.675,
+     "lo": 0.5263157894736842,
+     "hi": 0.857225913621262
+    },
+    "flat spoke on faults": {
+     "value": 0.2,
+     "lo": 0.09,
+     "hi": 0.43
+    },
+    "flat spoke on sham": {
+     "value": 0.02666666666666667,
+     "lo": 0.0,
+     "hi": 0.0800114942528735
+    },
+    "flat spoke on sham_b": {
+     "value": 0.05333333333333334,
+     "lo": 0.0,
+     "hi": 0.11764705882352941
+    },
+    "priced false alarms": {
+     "value": 0.10666666666666667,
+     "lo": 0.013333333333333334,
+     "hi": 0.24
+    },
+    "priced false alarms, phone moved": {
+     "value": 0.16,
+     "lo": 0.0,
+     "hi": 0.3974358974358974
+    },
+    "priced false alarms, phone still": {
+     "value": 0.05333333333333334,
+     "lo": 0.0,
+     "hi": 0.11428571428571428
+    },
+    "priced fault AUC": {
+     "value": 0.7860666666666667,
+     "lo": 0.7305933333333333,
+     "hi": 0.8459483333333332
+    },
+    "priced recall": {
+     "value": 0.2111111111111111,
+     "lo": 0.1712688415805909,
+     "hi": 0.2752808988764045
+    },
+    "priced recall speed": {
+     "value": 0.9125,
+     "lo": 0.8461538461538461,
+     "hi": 0.9642857142857143
+    },
+    "priced recall, no fallback": {
+     "value": 0.20833333333333334,
+     "lo": 0.16990349635447585,
+     "hi": 0.2695676599902296
+    },
+    "priced spoke on a change": {
+     "value": 0.6227272727272727,
+     "lo": 0.5424039771802799,
+     "hi": 0.6856165870603559
+    },
+    "priced spoke on am": {
+     "value": 0.725,
+     "lo": 0.5318982712765957,
+     "hi": 0.8604651162790697
+    },
+    "priced spoke on faults": {
+     "value": 0.32,
+     "lo": 0.08,
+     "hi": 0.62
+    },
+    "priced spoke on sham": {
+     "value": 0.05333333333333334,
+     "lo": 0.0,
+     "hi": 0.16130218216318779
+    },
+    "priced spoke on sham_b": {
+     "value": 0.06666666666666667,
+     "lo": 0.0,
+     "hi": 0.2083719135802467
+    }
+   },
+   "blind": {
+    "base_swap f1": {
+     "value": 0.002797202797202797,
+     "lo": 0.0,
+     "hi": 0.007057287617270512
+    },
+    "bits": {
+     "value": -2.408915893425956e-07,
+     "lo": -2.408915906748632e-07,
+     "hi": -2.408915893425956e-07
+    },
+    "cur_swap f1": {
+     "value": 0.002797202797202797,
+     "lo": 0.0,
+     "hi": 0.007057287617270512
+    },
+    "f1": {
+     "value": 0.002797202797202797,
+     "lo": 0.0,
+     "hi": 0.007057287617270512
+    },
+    "flat false alarms": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "flat false alarms, phone moved": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "flat false alarms, phone still": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "flat fault AUC": {
+     "value": 0.5,
+     "lo": 0.5,
+     "hi": 0.5
+    },
+    "flat recall": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "flat recall speed": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "flat recall, no fallback": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "flat spoke on a change": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "flat spoke on am": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "flat spoke on faults": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "flat spoke on sham": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "flat spoke on sham_b": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "priced false alarms": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "priced false alarms, phone moved": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "priced false alarms, phone still": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "priced fault AUC": {
+     "value": 0.5,
+     "lo": 0.5,
+     "hi": 0.5
+    },
+    "priced recall": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "priced recall speed": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "priced recall, no fallback": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "priced spoke on a change": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "priced spoke on am": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "priced spoke on faults": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "priced spoke on sham": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "priced spoke on sham_b": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    }
+   },
+   "nolang": {
+    "base_swap f1": {
+     "value": 0.24815983175604628,
+     "lo": 0.21119088628772148,
+     "hi": 0.28600618124650584
+    },
+    "bits": {
+     "value": 1.5985723966219814,
+     "lo": 1.477769579906556,
+     "hi": 1.7125485143995887
+    },
+    "cur_swap f1": {
+     "value": 0.01818181818181818,
+     "lo": 0.008048087520095448,
+     "hi": 0.029880478087649404
+    },
+    "f1": {
+     "value": 0.3273871983210913,
+     "lo": 0.29009154067478105,
+     "hi": 0.36288281145210904
+    },
+    "flat false alarms": {
+     "value": 0.09333333333333334,
+     "lo": 0.04,
+     "hi": 0.22666666666666666
+    },
+    "flat false alarms, phone moved": {
+     "value": 0.12,
+     "lo": 0.038461538461538464,
+     "hi": 0.30438618925831185
+    },
+    "flat false alarms, phone still": {
+     "value": 0.06666666666666667,
+     "lo": 0.014280684104627767,
+     "hi": 0.18055973895582328
+    },
+    "flat fault AUC": {
+     "value": 0.6966,
+     "lo": 0.6310483333333333,
+     "hi": 0.7636016666666666
+    },
+    "flat recall": {
+     "value": 0.2638888888888889,
+     "lo": 0.22437673130193905,
+     "hi": 0.30878590018194796
+    },
+    "flat recall speed": {
+     "value": 0.275,
+     "lo": 0.18518518518518517,
+     "hi": 0.37681159420289856
+    },
+    "flat recall, no fallback": {
+     "value": 0.25,
+     "lo": 0.21008403361344538,
+     "hi": 0.2926911224757408
+    },
+    "flat spoke on a change": {
+     "value": 0.6386363636363637,
+     "lo": 0.576373106060606,
+     "hi": 0.7459602624729645
+    },
+    "flat spoke on am": {
+     "value": 0.775,
+     "lo": 0.6270656779661017,
+     "hi": 0.918918918918919
+    },
+    "flat spoke on faults": {
+     "value": 0.3,
+     "lo": 0.18,
+     "hi": 0.53
+    },
+    "flat spoke on sham": {
+     "value": 0.04,
+     "lo": 0.0,
+     "hi": 0.08824460163812356
+    },
+    "flat spoke on sham_b": {
+     "value": 0.09333333333333334,
+     "lo": 0.02531645569620253,
+     "hi": 0.24615384615384617
+    },
+    "priced false alarms": {
+     "value": 0.17333333333333334,
+     "lo": 0.05333333333333334,
+     "hi": 0.2866666666666667
+    },
+    "priced false alarms, phone moved": {
+     "value": 0.24,
+     "lo": 0.05333333333333334,
+     "hi": 0.4109974315068491
+    },
+    "priced false alarms, phone still": {
+     "value": 0.10666666666666667,
+     "lo": 0.028985507246376812,
+     "hi": 0.22034521435692916
+    },
+    "priced fault AUC": {
+     "value": 0.7011333333333334,
+     "lo": 0.6289183333333334,
+     "hi": 0.7732733333333333
+    },
+    "priced recall": {
+     "value": 0.275,
+     "lo": 0.2160609948079863,
+     "hi": 0.3131876026272578
+    },
+    "priced recall speed": {
+     "value": 0.2875,
+     "lo": 0.19147740855845088,
+     "hi": 0.38751838235294106
+    },
+    "priced recall, no fallback": {
+     "value": 0.25277777777777777,
+     "lo": 0.1972972972972973,
+     "hi": 0.28925793945584544
+    },
+    "priced spoke on a change": {
+     "value": 0.6704545454545454,
+     "lo": 0.571745850959974,
+     "hi": 0.7460682915842947
+    },
+    "priced spoke on am": {
+     "value": 0.75,
+     "lo": 0.5554824561403509,
+     "hi": 0.9
+    },
+    "priced spoke on faults": {
+     "value": 0.39,
+     "lo": 0.2,
+     "hi": 0.57
+    },
+    "priced spoke on sham": {
+     "value": 0.06666666666666667,
+     "lo": 0.0,
+     "hi": 0.12680583501006013
+    },
+    "priced spoke on sham_b": {
+     "value": 0.10666666666666667,
+     "lo": 0.043462732919254655,
+     "hi": 0.26924157303370777
+    }
+   },
+   "spectral rule": {
+    "flat false alarms": {
+     "value": 0.21333333333333335,
+     "lo": 0.1,
+     "hi": 0.37333333333333335
+    },
+    "flat false alarms, phone moved": {
+     "value": 0.3333333333333333,
+     "lo": 0.13846153846153847,
+     "hi": 0.5774860003393856
+    },
+    "flat false alarms, phone still": {
+     "value": 0.09333333333333334,
+     "lo": 0.029839771729587357,
+     "hi": 0.19718773165307632
+    },
+    "flat fault AUC": {
+     "value": 0.6001333333333333,
+     "lo": 0.52939,
+     "hi": 0.6731366666666667
+    },
+    "flat recall": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "flat recall speed": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "flat recall, no fallback": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "flat spoke on a change": {
+     "value": 0.3931818181818182,
+     "lo": 0.26280000711881296,
+     "hi": 0.5189713823717849
+    },
+    "flat spoke on am": {
+     "value": 0.2,
+     "lo": 0.07497685185185185,
+     "hi": 0.42857142857142855
+    },
+    "flat spoke on faults": {
+     "value": 0.36,
+     "lo": 0.18,
+     "hi": 0.52
+    },
+    "flat spoke on sham": {
+     "value": 0.25333333333333335,
+     "lo": 0.09090909090909091,
+     "hi": 0.43374682942295495
+    },
+    "flat spoke on sham_b": {
+     "value": 0.14666666666666667,
+     "lo": 0.03570378151260504,
+     "hi": 0.31430528375733846
+    },
+    "priced false alarms": {
+     "value": 0.21333333333333335,
+     "lo": 0.1,
+     "hi": 0.37333333333333335
+    },
+    "priced false alarms, phone moved": {
+     "value": 0.3333333333333333,
+     "lo": 0.13846153846153847,
+     "hi": 0.5774860003393856
+    },
+    "priced false alarms, phone still": {
+     "value": 0.09333333333333334,
+     "lo": 0.029839771729587357,
+     "hi": 0.19718773165307632
+    },
+    "priced fault AUC": {
+     "value": 0.6001333333333333,
+     "lo": 0.52939,
+     "hi": 0.6731366666666667
+    },
+    "priced recall": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "priced recall speed": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "priced recall, no fallback": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "priced spoke on a change": {
+     "value": 0.3931818181818182,
+     "lo": 0.26280000711881296,
+     "hi": 0.5189713823717849
+    },
+    "priced spoke on am": {
+     "value": 0.2,
+     "lo": 0.07497685185185185,
+     "hi": 0.42857142857142855
+    },
+    "priced spoke on faults": {
+     "value": 0.36,
+     "lo": 0.18,
+     "hi": 0.52
+    },
+    "priced spoke on sham": {
+     "value": 0.25333333333333335,
+     "lo": 0.09090909090909091,
+     "hi": 0.43374682942295495
+    },
+    "priced spoke on sham_b": {
+     "value": 0.14666666666666667,
+     "lo": 0.03570378151260504,
+     "hi": 0.31430528375733846
+    }
+   },
+   "mn10 distance": {
+    "flat false alarms": {
+     "value": 0.09333333333333334,
+     "lo": 0.02666666666666667,
+     "hi": 0.16666666666666666
+    },
+    "flat false alarms, phone moved": {
+     "value": 0.10666666666666667,
+     "lo": 0.02857142857142857,
+     "hi": 0.1875
+    },
+    "flat false alarms, phone still": {
+     "value": 0.08,
+     "lo": 0.0,
+     "hi": 0.18181818181818182
+    },
+    "flat fault AUC": {
+     "value": 0.7858,
+     "lo": 0.728445,
+     "hi": 0.8402700000000001
+    },
+    "flat recall": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "flat recall speed": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "flat recall, no fallback": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "flat spoke on a change": {
+     "value": 0.19545454545454546,
+     "lo": 0.11337440636632012,
+     "hi": 0.2943920864225839
+    },
+    "flat spoke on am": {
+     "value": 0.95,
+     "lo": 0.8444270833333334,
+     "hi": 1.0
+    },
+    "flat spoke on faults": {
+     "value": 0.32,
+     "lo": 0.14,
+     "hi": 0.49
+    },
+    "flat spoke on sham": {
+     "value": 0.14666666666666667,
+     "lo": 0.0428420523138833,
+     "hi": 0.25
+    },
+    "flat spoke on sham_b": {
+     "value": 0.04,
+     "lo": 0.0,
+     "hi": 0.11268173557473872
+    },
+    "priced false alarms": {
+     "value": 0.09333333333333334,
+     "lo": 0.02666666666666667,
+     "hi": 0.16666666666666666
+    },
+    "priced false alarms, phone moved": {
+     "value": 0.10666666666666667,
+     "lo": 0.02857142857142857,
+     "hi": 0.1875
+    },
+    "priced false alarms, phone still": {
+     "value": 0.08,
+     "lo": 0.0,
+     "hi": 0.18181818181818182
+    },
+    "priced fault AUC": {
+     "value": 0.7858,
+     "lo": 0.728445,
+     "hi": 0.8402700000000001
+    },
+    "priced recall": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "priced recall speed": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "priced recall, no fallback": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "priced spoke on a change": {
+     "value": 0.19545454545454546,
+     "lo": 0.11337440636632012,
+     "hi": 0.2943920864225839
+    },
+    "priced spoke on am": {
+     "value": 0.95,
+     "lo": 0.8444270833333334,
+     "hi": 1.0
+    },
+    "priced spoke on faults": {
+     "value": 0.32,
+     "lo": 0.14,
+     "hi": 0.49
+    },
+    "priced spoke on sham": {
+     "value": 0.14666666666666667,
+     "lo": 0.0428420523138833,
+     "hi": 0.25
+    },
+    "priced spoke on sham_b": {
+     "value": 0.04,
+     "lo": 0.0,
+     "hi": 0.11268173557473872
+    }
+   },
+   "verifier": {
+    "f1": {
+     "value": 0.11212814645308924,
+     "lo": 0.0907600902250877,
+     "hi": 0.135260390246109
+    },
+    "flat false alarms": {
+     "value": 0.1,
+     "lo": 0.04666666666666667,
+     "hi": 0.18
+    },
+    "flat false alarms, phone moved": {
+     "value": 0.10666666666666667,
+     "lo": 0.039473684210526314,
+     "hi": 0.19402985074626866
+    },
+    "flat false alarms, phone still": {
+     "value": 0.09333333333333334,
+     "lo": 0.02701801801801802,
+     "hi": 0.2
+    },
+    "flat fault AUC": {
+     "value": 0.5576666666666666,
+     "lo": 0.4886466666666667,
+     "hi": 0.62771
+    },
+    "flat recall": {
+     "value": 0.03611111111111111,
+     "lo": 0.01428267907729664,
+     "hi": 0.07397513952308471
+    },
+    "flat recall speed": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "flat recall, no fallback": {
+     "value": 0.03611111111111111,
+     "lo": 0.01428267907729664,
+     "hi": 0.07397513952308471
+    },
+    "flat spoke on a change": {
+     "value": 0.15681818181818183,
+     "lo": 0.08901101443909663,
+     "hi": 0.2574729978398272
+    },
+    "flat spoke on am": {
+     "value": 0.1,
+     "lo": 0.0,
+     "hi": 0.21052631578947367
+    },
+    "flat spoke on faults": {
+     "value": 0.09,
+     "lo": 0.03,
+     "hi": 0.21024999999999863
+    },
+    "flat spoke on sham": {
+     "value": 0.10666666666666667,
+     "lo": 0.02468383017163505,
+     "hi": 0.22500880281690136
+    },
+    "flat spoke on sham_b": {
+     "value": 0.13333333333333333,
+     "lo": 0.04705422794117647,
+     "hi": 0.25
+    },
+    "priced false alarms": {
+     "value": 0.16666666666666666,
+     "lo": 0.03333333333333333,
+     "hi": 0.26666666666666666
+    },
+    "priced false alarms, phone moved": {
+     "value": 0.2,
+     "lo": 0.02702702702702703,
+     "hi": 0.32051282051282054
+    },
+    "priced false alarms, phone still": {
+     "value": 0.13333333333333333,
+     "lo": 0.014700554134697357,
+     "hi": 0.25007530120481886
+    },
+    "priced fault AUC": {
+     "value": 0.5696,
+     "lo": 0.49942166666666665,
+     "hi": 0.6401066666666666
+    },
+    "priced recall": {
+     "value": 0.07222222222222222,
+     "lo": 0.014083517961702801,
+     "hi": 0.10411248311788539
+    },
+    "priced recall speed": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "priced recall, no fallback": {
+     "value": 0.07222222222222222,
+     "lo": 0.014083517961702801,
+     "hi": 0.10411248311788539
+    },
+    "priced spoke on a change": {
+     "value": 0.25227272727272726,
+     "lo": 0.07880386282508924,
+     "hi": 0.3892657782653588
+    },
+    "priced spoke on am": {
+     "value": 0.1,
+     "lo": 0.0,
+     "hi": 0.4102941176470586
+    },
+    "priced spoke on faults": {
+     "value": 0.21,
+     "lo": 0.03,
+     "hi": 0.38024999999999864
+    },
+    "priced spoke on sham": {
+     "value": 0.16,
+     "lo": 0.013157894736842105,
+     "hi": 0.363667076167076
+    },
+    "priced spoke on sham_b": {
+     "value": 0.13333333333333333,
+     "lo": 0.03894855144855145,
+     "hi": 0.28
+    }
+   },
+   "verifier, sayable kinds": {
+    "f1": {
+     "value": 0.11212814645308924,
+     "lo": 0.0907600902250877,
+     "hi": 0.135260390246109
+    },
+    "flat false alarms": {
+     "value": 0.1,
+     "lo": 0.04666666666666667,
+     "hi": 0.18
+    },
+    "flat false alarms, phone moved": {
+     "value": 0.10666666666666667,
+     "lo": 0.039473684210526314,
+     "hi": 0.19402985074626866
+    },
+    "flat false alarms, phone still": {
+     "value": 0.09333333333333334,
+     "lo": 0.02701801801801802,
+     "hi": 0.2
+    },
+    "flat fault AUC": {
+     "value": 0.5484333333333333,
+     "lo": 0.48083583333333335,
+     "hi": 0.6203724999999999
+    },
+    "flat recall": {
+     "value": 0.03611111111111111,
+     "lo": 0.01428267907729664,
+     "hi": 0.07397513952308471
+    },
+    "flat recall speed": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "flat recall, no fallback": {
+     "value": 0.03611111111111111,
+     "lo": 0.01428267907729664,
+     "hi": 0.07397513952308471
+    },
+    "flat spoke on a change": {
+     "value": 0.15681818181818183,
+     "lo": 0.08901101443909663,
+     "hi": 0.2574729978398272
+    },
+    "flat spoke on am": {
+     "value": 0.1,
+     "lo": 0.0,
+     "hi": 0.21052631578947367
+    },
+    "flat spoke on faults": {
+     "value": 0.09,
+     "lo": 0.03,
+     "hi": 0.21024999999999863
+    },
+    "flat spoke on sham": {
+     "value": 0.10666666666666667,
+     "lo": 0.02468383017163505,
+     "hi": 0.22500880281690136
+    },
+    "flat spoke on sham_b": {
+     "value": 0.13333333333333333,
+     "lo": 0.04705422794117647,
+     "hi": 0.25
+    },
+    "priced false alarms": {
+     "value": 0.14666666666666667,
+     "lo": 0.03333333333333333,
+     "hi": 0.24666666666666667
+    },
+    "priced false alarms, phone moved": {
+     "value": 0.17333333333333334,
+     "lo": 0.02702702702702703,
+     "hi": 0.2878787878787879
+    },
+    "priced false alarms, phone still": {
+     "value": 0.12,
+     "lo": 0.014492753623188406,
+     "hi": 0.23081395348837186
+    },
+    "priced fault AUC": {
+     "value": 0.5480333333333334,
+     "lo": 0.4798575,
+     "hi": 0.6202266666666665
+    },
+    "priced recall": {
+     "value": 0.07222222222222222,
+     "lo": 0.014083517961702801,
+     "hi": 0.10411248311788539
+    },
+    "priced recall speed": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "priced recall, no fallback": {
+     "value": 0.07222222222222222,
+     "lo": 0.014083517961702801,
+     "hi": 0.10411248311788539
+    },
+    "priced spoke on a change": {
+     "value": 0.2409090909090909,
+     "lo": 0.07880386282508924,
+     "hi": 0.37892960834418776
+    },
+    "priced spoke on am": {
+     "value": 0.1,
+     "lo": 0.0,
+     "hi": 0.4
+    },
+    "priced spoke on faults": {
+     "value": 0.15,
+     "lo": 0.03,
+     "hi": 0.32
+    },
+    "priced spoke on sham": {
+     "value": 0.14666666666666667,
+     "lo": 0.013157894736842105,
+     "hi": 0.337842596117244
+    },
+    "priced spoke on sham_b": {
+     "value": 0.12,
+     "lo": 0.038461538461538464,
+     "hi": 0.2687260127931766
+    }
+   }
+  }
+ },
+ "detail": {
+  "fan_04": {
+   "hearing": {
+    "flat": {
+     "recall_by_class": {
+      "tone low": 0.0,
+      "tone mid": 0.0,
+      "tone high": 0.1,
+      "knock slow": 0.375,
+      "knock fast": 0.375,
+      "band up": 0.075,
+      "band down": 0.05,
+      "level up": 0.675,
+      "level down": 0.75,
+      "speed up": 0.375,
+      "speed down": 0.3
+     },
+     "recall_phone_still": 0.3,
+     "recall_phone_moved": 0.23333333333333334,
+     "recall_by_strength": [
+      0.1125,
+      0.21739130434782608,
+      0.3424657534246575,
+      0.37333333333333335,
+      0.30158730158730157
+     ],
+     "am_says": {
+      "knock slow": 4,
+      "tone mid": 27,
+      "tone high": 1,
+      "band down": 1,
+      "knock fast": 1
+     },
+     "listening": {
+      "9": {
+       "mean": 0.17403333333333337,
+       "sd": 0.10844844653362054,
+       "minutes": 2.25,
+       "threshold_minutes": 1.35,
+       "provable": 0.1
+      },
+      "19": {
+       "mean": 0.17436666666666667,
+       "sd": 0.06969169406910856,
+       "minutes": 3.75,
+       "threshold_minutes": 2.85,
+       "provable": 0.05
+      },
+      "39": {
+       "mean": 0.18593333333333334,
+       "sd": 0.05069643862135573,
+       "minutes": 6.75,
+       "threshold_minutes": 5.85,
+       "provable": 0.025
+      },
+      "99": {
+       "mean": 0.18666666666666668,
+       "sd": 0.0,
+       "minutes": 15.75,
+       "threshold_minutes": 14.85,
+       "provable": 0.01
+      }
+     }
+    },
+    "priced": {
+     "recall_by_class": {
+      "tone low": 0.0,
+      "tone mid": 0.0,
+      "tone high": 0.1,
+      "knock slow": 0.375,
+      "knock fast": 0.375,
+      "band up": 0.075,
+      "band down": 0.05,
+      "level up": 0.7,
+      "level down": 0.775,
+      "speed up": 0.375,
+      "speed down": 0.375
+     },
+     "recall_phone_still": 0.3055555555555556,
+     "recall_phone_moved": 0.2388888888888889,
+     "recall_by_strength": [
+      0.1375,
+      0.21739130434782608,
+      0.3424657534246575,
+      0.37333333333333335,
+      0.30158730158730157
+     ],
+     "am_says": {
+      "knock slow": 3,
+      "tone mid": 27,
+      "level up": 2,
+      "tone high": 1,
+      "knock fast": 1
+     },
+     "listening": {
+      "9": {
+       "mean": 0.32943333333333336,
+       "sd": 0.09675691763957299,
+       "minutes": 11.7,
+       "threshold_minutes": 1.35,
+       "provable": 0.1
+      },
+      "19": {
+       "mean": 0.3350333333333333,
+       "sd": 0.04154781716421588,
+       "minutes": 13.2,
+       "threshold_minutes": 2.85,
+       "provable": 0.05
+      },
+      "39": {
+       "mean": 0.34380000000000005,
+       "sd": 0.0363349235126024,
+       "minutes": 16.2,
+       "threshold_minutes": 5.85,
+       "provable": 0.025
+      },
+      "99": {
+       "mean": 0.34,
+       "sd": 0.0,
+       "minutes": 25.2,
+       "threshold_minutes": 14.85,
+       "provable": 0.01
+      }
+     }
+    },
+    "raw_false_claims_healthy": 0.06666666666666667
+   },
+   "blind": {
+    "flat": {
+     "recall_by_class": {
+      "tone low": 0.0,
+      "tone mid": 0.0,
+      "tone high": 0.0,
+      "knock slow": 0.0,
+      "knock fast": 0.0,
+      "band up": 0.0,
+      "band down": 0.0,
+      "level up": 0.0,
+      "level down": 0.0,
+      "speed up": 0.0,
+      "speed down": 0.0
+     },
+     "recall_phone_still": 0.0,
+     "recall_phone_moved": 0.0,
+     "recall_by_strength": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "am_says": {},
+     "listening": {
+      "9": {
+       "mean": 0.0,
+       "sd": 0.0,
+       "minutes": 2.25,
+       "threshold_minutes": 1.35,
+       "provable": 0.1
+      },
+      "19": {
+       "mean": 0.0,
+       "sd": 0.0,
+       "minutes": 3.75,
+       "threshold_minutes": 2.85,
+       "provable": 0.05
+      },
+      "39": {
+       "mean": 0.0,
+       "sd": 0.0,
+       "minutes": 6.75,
+       "threshold_minutes": 5.85,
+       "provable": 0.025
+      },
+      "99": {
+       "mean": 0.0,
+       "sd": 0.0,
+       "minutes": 15.75,
+       "threshold_minutes": 14.85,
+       "provable": 0.01
+      }
+     }
+    },
+    "priced": {
+     "recall_by_class": {
+      "tone low": 0.0,
+      "tone mid": 0.0,
+      "tone high": 0.0,
+      "knock slow": 0.0,
+      "knock fast": 0.0,
+      "band up": 0.0,
+      "band down": 0.0,
+      "level up": 0.0,
+      "level down": 0.0,
+      "speed up": 0.0,
+      "speed down": 0.0
+     },
+     "recall_phone_still": 0.0,
+     "recall_phone_moved": 0.0,
+     "recall_by_strength": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "am_says": {},
+     "listening": {
+      "9": {
+       "mean": 0.0,
+       "sd": 0.0,
+       "minutes": 11.7,
+       "threshold_minutes": 1.35,
+       "provable": 0.1
+      },
+      "19": {
+       "mean": 0.0,
+       "sd": 0.0,
+       "minutes": 13.2,
+       "threshold_minutes": 2.85,
+       "provable": 0.05
+      },
+      "39": {
+       "mean": 0.0,
+       "sd": 0.0,
+       "minutes": 16.2,
+       "threshold_minutes": 5.85,
+       "provable": 0.025
+      },
+      "99": {
+       "mean": 0.0,
+       "sd": 0.0,
+       "minutes": 25.2,
+       "threshold_minutes": 14.85,
+       "provable": 0.01
+      }
+     }
+    },
+    "raw_false_claims_healthy": 1.0
+   },
+   "nolang": {
+    "flat": {
+     "recall_by_class": {
+      "tone low": 0.0,
+      "tone mid": 0.025,
+      "tone high": 0.1,
+      "knock slow": 0.425,
+      "knock fast": 0.425,
+      "band up": 0.075,
+      "band down": 0.1,
+      "level up": 0.75,
+      "level down": 0.725,
+      "speed up": 0.1,
+      "speed down": 0.025
+     },
+     "recall_phone_still": 0.3388888888888889,
+     "recall_phone_moved": 0.24444444444444444,
+     "recall_by_strength": [
+      0.075,
+      0.2898550724637681,
+      0.4383561643835616,
+      0.4,
+      0.2698412698412698
+     ],
+     "am_says": {
+      "tone high": 15,
+      "tone mid": 6,
+      "band down": 4,
+      "level up": 1,
+      "band up": 2,
+      "knock slow": 1,
+      "tone low": 2,
+      "knock fast": 1
+     },
+     "listening": {
+      "9": {
+       "mean": 0.22133333333333333,
+       "sd": 0.11293262494858507,
+       "minutes": 2.25,
+       "threshold_minutes": 1.35,
+       "provable": 0.1
+      },
+      "19": {
+       "mean": 0.22979999999999998,
+       "sd": 0.0752445199185813,
+       "minutes": 3.75,
+       "threshold_minutes": 2.85,
+       "provable": 0.05
+      },
+      "39": {
+       "mean": 0.26003333333333334,
+       "sd": 0.04752775797129271,
+       "minutes": 6.75,
+       "threshold_minutes": 5.85,
+       "provable": 0.025
+      },
+      "99": {
+       "mean": 0.26,
+       "sd": 0.0,
+       "minutes": 15.75,
+       "threshold_minutes": 14.85,
+       "provable": 0.01
+      }
+     }
+    },
+    "priced": {
+     "recall_by_class": {
+      "tone low": 0.0,
+      "tone mid": 0.025,
+      "tone high": 0.1,
+      "knock slow": 0.425,
+      "knock fast": 0.425,
+      "band up": 0.05,
+      "band down": 0.0,
+      "level up": 0.775,
+      "level down": 0.75,
+      "speed up": 0.15,
+      "speed down": 0.025
+     },
+     "recall_phone_still": 0.31666666666666665,
+     "recall_phone_moved": 0.25,
+     "recall_by_strength": [
+      0.0875,
+      0.2608695652173913,
+      0.410958904109589,
+      0.4,
+      0.2698412698412698
+     ],
+     "am_says": {
+      "tone high": 17,
+      "tone mid": 8,
+      "band down": 2,
+      "level up": 2,
+      "knock slow": 2,
+      "speed up": 1,
+      "band up": 1,
+      "knock fast": 1
+     },
+     "listening": {
+      "9": {
+       "mean": 0.24583333333333335,
+       "sd": 0.1192400706325036,
+       "minutes": 11.7,
+       "threshold_minutes": 1.35,
+       "provable": 0.1
+      },
+      "19": {
+       "mean": 0.26153333333333334,
+       "sd": 0.07245446079358323,
+       "minutes": 13.2,
+       "threshold_minutes": 2.85,
+       "provable": 0.05
+      },
+      "39": {
+       "mean": 0.28586666666666666,
+       "sd": 0.04785886658824163,
+       "minutes": 16.2,
+       "threshold_minutes": 5.85,
+       "provable": 0.025
+      },
+      "99": {
+       "mean": 0.3,
+       "sd": 0.0,
+       "minutes": 25.2,
+       "threshold_minutes": 14.85,
+       "provable": 0.01
+      }
+     }
+    },
+    "raw_false_claims_healthy": 0.03333333333333333
+   },
+   "spectral rule": {
+    "flat": {
+     "recall_by_class": {
+      "tone low": 0.0,
+      "tone mid": 0.0,
+      "tone high": 0.0,
+      "knock slow": 0.0,
+      "knock fast": 0.0,
+      "band up": 0.0,
+      "band down": 0.0,
+      "level up": 0.0,
+      "level down": 0.0,
+      "speed up": 0.0,
+      "speed down": 0.0
+     },
+     "recall_phone_still": 0.0,
+     "recall_phone_moved": 0.0,
+     "recall_by_strength": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "am_says": {
+      "spoke": 17
+     },
+     "listening": {
+      "9": {
+       "mean": 0.35336666666666666,
+       "sd": 0.15565274384560868,
+       "minutes": 2.25,
+       "threshold_minutes": 1.35,
+       "provable": 0.1
+      },
+      "19": {
+       "mean": 0.39483333333333337,
+       "sd": 0.09601027144124853,
+       "minutes": 3.75,
+       "threshold_minutes": 2.85,
+       "provable": 0.05
+      },
+      "39": {
+       "mean": 0.41186666666666666,
+       "sd": 0.054630719888681276,
+       "minutes": 6.75,
+       "threshold_minutes": 5.85,
+       "provable": 0.025
+      },
+      "99": {
+       "mean": 0.4066666666666667,
+       "sd": 0.0,
+       "minutes": 15.75,
+       "threshold_minutes": 14.85,
+       "provable": 0.01
+      }
+     }
+    },
+    "priced": {
+     "recall_by_class": {
+      "tone low": 0.0,
+      "tone mid": 0.0,
+      "tone high": 0.0,
+      "knock slow": 0.0,
+      "knock fast": 0.0,
+      "band up": 0.0,
+      "band down": 0.0,
+      "level up": 0.0,
+      "level down": 0.0,
+      "speed up": 0.0,
+      "speed down": 0.0
+     },
+     "recall_phone_still": 0.0,
+     "recall_phone_moved": 0.0,
+     "recall_by_strength": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "am_says": {
+      "spoke": 17
+     },
+     "listening": {
+      "9": {
+       "mean": 0.35336666666666666,
+       "sd": 0.15565274384560868,
+       "minutes": 11.7,
+       "threshold_minutes": 1.35,
+       "provable": 0.1
+      },
+      "19": {
+       "mean": 0.39483333333333337,
+       "sd": 0.09601027144124853,
+       "minutes": 13.2,
+       "threshold_minutes": 2.85,
+       "provable": 0.05
+      },
+      "39": {
+       "mean": 0.41186666666666666,
+       "sd": 0.054630719888681276,
+       "minutes": 16.2,
+       "threshold_minutes": 5.85,
+       "provable": 0.025
+      },
+      "99": {
+       "mean": 0.4066666666666667,
+       "sd": 0.0,
+       "minutes": 25.2,
+       "threshold_minutes": 14.85,
+       "provable": 0.01
+      }
+     }
+    }
+   },
+   "mn10 distance": {
+    "flat": {
+     "recall_by_class": {
+      "tone low": 0.0,
+      "tone mid": 0.0,
+      "tone high": 0.0,
+      "knock slow": 0.0,
+      "knock fast": 0.0,
+      "band up": 0.0,
+      "band down": 0.0,
+      "level up": 0.0,
+      "level down": 0.0,
+      "speed up": 0.0,
+      "speed down": 0.0
+     },
+     "recall_phone_still": 0.0,
+     "recall_phone_moved": 0.0,
+     "recall_by_strength": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "am_says": {
+      "spoke": 40
+     },
+     "listening": {
+      "9": {
+       "mean": 0.11126666666666667,
+       "sd": 0.11029534089082013,
+       "minutes": 2.25,
+       "threshold_minutes": 1.35,
+       "provable": 0.1
+      },
+      "19": {
+       "mean": 0.11786666666666669,
+       "sd": 0.0909377320539231,
+       "minutes": 3.75,
+       "threshold_minutes": 2.85,
+       "provable": 0.05
+      },
+      "39": {
+       "mean": 0.1036,
+       "sd": 0.061564203163129716,
+       "minutes": 6.75,
+       "threshold_minutes": 5.85,
+       "provable": 0.025
+      },
+      "99": {
+       "mean": 0.08666666666666667,
+       "sd": 0.0,
+       "minutes": 15.75,
+       "threshold_minutes": 14.85,
+       "provable": 0.01
+      }
+     }
+    },
+    "priced": {
+     "recall_by_class": {
+      "tone low": 0.0,
+      "tone mid": 0.0,
+      "tone high": 0.0,
+      "knock slow": 0.0,
+      "knock fast": 0.0,
+      "band up": 0.0,
+      "band down": 0.0,
+      "level up": 0.0,
+      "level down": 0.0,
+      "speed up": 0.0,
+      "speed down": 0.0
+     },
+     "recall_phone_still": 0.0,
+     "recall_phone_moved": 0.0,
+     "recall_by_strength": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "am_says": {
+      "spoke": 40
+     },
+     "listening": {
+      "9": {
+       "mean": 0.11126666666666667,
+       "sd": 0.11029534089082013,
+       "minutes": 11.7,
+       "threshold_minutes": 1.35,
+       "provable": 0.1
+      },
+      "19": {
+       "mean": 0.11786666666666669,
+       "sd": 0.0909377320539231,
+       "minutes": 13.2,
+       "threshold_minutes": 2.85,
+       "provable": 0.05
+      },
+      "39": {
+       "mean": 0.1036,
+       "sd": 0.061564203163129716,
+       "minutes": 16.2,
+       "threshold_minutes": 5.85,
+       "provable": 0.025
+      },
+      "99": {
+       "mean": 0.08666666666666667,
+       "sd": 0.0,
+       "minutes": 25.2,
+       "threshold_minutes": 14.85,
+       "provable": 0.01
+      }
+     }
+    }
+   },
+   "verifier": {
+    "flat": {
+     "recall_by_class": {
+      "tone low": 0.05,
+      "tone mid": 0.25,
+      "tone high": 0.125,
+      "knock slow": 0.0,
+      "knock fast": 0.05,
+      "band up": 0.05,
+      "band down": 0.15,
+      "level up": 0.675,
+      "level down": 0.7,
+      "speed up": 0.0,
+      "speed down": 0.0
+     },
+     "recall_phone_still": 0.28888888888888886,
+     "recall_phone_moved": 0.16666666666666666,
+     "recall_by_strength": [
+      0.075,
+      0.18840579710144928,
+      0.2602739726027397,
+      0.25333333333333335,
+      0.3968253968253968
+     ],
+     "am_says": {
+      "spoke": 10
+     },
+     "listening": {
+      "9": {
+       "mean": 0.24026666666666663,
+       "sd": 0.10744681371626512,
+       "minutes": 2.25,
+       "threshold_minutes": 1.35,
+       "provable": 0.1
+      },
+      "19": {
+       "mean": 0.23576666666666665,
+       "sd": 0.0628160542112179,
+       "minutes": 3.75,
+       "threshold_minutes": 2.85,
+       "provable": 0.05
+      },
+      "39": {
+       "mean": 0.23903333333333332,
+       "sd": 0.03430191118744131,
+       "minutes": 6.75,
+       "threshold_minutes": 5.85,
+       "provable": 0.025
+      },
+      "99": {
+       "mean": 0.24,
+       "sd": 0.0,
+       "minutes": 15.75,
+       "threshold_minutes": 14.85,
+       "provable": 0.01
+      }
+     }
+    },
+    "priced": {
+     "recall_by_class": {
+      "tone low": 0.05,
+      "tone mid": 0.25,
+      "tone high": 0.125,
+      "knock slow": 0.05,
+      "knock fast": 0.25,
+      "band up": 0.05,
+      "band down": 0.1,
+      "level up": 0.7,
+      "level down": 0.725,
+      "speed up": 0.0,
+      "speed down": 0.0
+     },
+     "recall_phone_still": 0.31666666666666665,
+     "recall_phone_moved": 0.19444444444444445,
+     "recall_by_strength": [
+      0.1,
+      0.18840579710144928,
+      0.2602739726027397,
+      0.26666666666666666,
+      0.5079365079365079
+     ],
+     "am_says": {
+      "spoke": 29
+     },
+     "listening": {
+      "9": {
+       "mean": 0.3178,
+       "sd": 0.10020004435572316,
+       "minutes": 11.7,
+       "threshold_minutes": 1.35,
+       "provable": 0.1
+      },
+      "19": {
+       "mean": 0.31956666666666667,
+       "sd": 0.04843817365122954,
+       "minutes": 13.2,
+       "threshold_minutes": 2.85,
+       "provable": 0.05
+      },
+      "39": {
+       "mean": 0.3155,
+       "sd": 0.029806319240501117,
+       "minutes": 16.2,
+       "threshold_minutes": 5.85,
+       "provable": 0.025
+      },
+      "99": {
+       "mean": 0.30666666666666664,
+       "sd": 0.0,
+       "minutes": 25.2,
+       "threshold_minutes": 14.85,
+       "provable": 0.01
+      }
+     }
+    },
+    "raw_false_claims_healthy": 0.66
+   },
+   "verifier, sayable kinds": {
+    "flat": {
+     "recall_by_class": {
+      "tone low": 0.05,
+      "tone mid": 0.25,
+      "tone high": 0.125,
+      "knock slow": 0.0,
+      "knock fast": 0.05,
+      "band up": 0.05,
+      "band down": 0.15,
+      "level up": 0.675,
+      "level down": 0.7,
+      "speed up": 0.0,
+      "speed down": 0.0
+     },
+     "recall_phone_still": 0.28888888888888886,
+     "recall_phone_moved": 0.16666666666666666,
+     "recall_by_strength": [
+      0.075,
+      0.18840579710144928,
+      0.2602739726027397,
+      0.25333333333333335,
+      0.3968253968253968
+     ],
+     "am_says": {
+      "spoke": 9
+     },
+     "listening": {
+      "9": {
+       "mean": 0.22949999999999995,
+       "sd": 0.11510466251778567,
+       "minutes": 2.25,
+       "threshold_minutes": 1.35,
+       "provable": 0.1
+      },
+      "19": {
+       "mean": 0.22243333333333332,
+       "sd": 0.0658320337424469,
+       "minutes": 3.75,
+       "threshold_minutes": 2.85,
+       "provable": 0.05
+      },
+      "39": {
+       "mean": 0.22716666666666666,
+       "sd": 0.0411227836282192,
+       "minutes": 6.75,
+       "threshold_minutes": 5.85,
+       "provable": 0.025
+      },
+      "99": {
+       "mean": 0.22666666666666666,
+       "sd": 0.0,
+       "minutes": 15.75,
+       "threshold_minutes": 14.85,
+       "provable": 0.01
+      }
+     }
+    },
+    "priced": {
+     "recall_by_class": {
+      "tone low": 0.05,
+      "tone mid": 0.25,
+      "tone high": 0.125,
+      "knock slow": 0.05,
+      "knock fast": 0.25,
+      "band up": 0.05,
+      "band down": 0.1,
+      "level up": 0.7,
+      "level down": 0.725,
+      "speed up": 0.0,
+      "speed down": 0.0
+     },
+     "recall_phone_still": 0.31666666666666665,
+     "recall_phone_moved": 0.19444444444444445,
+     "recall_by_strength": [
+      0.1,
+      0.18840579710144928,
+      0.2602739726027397,
+      0.26666666666666666,
+      0.5079365079365079
+     ],
+     "am_says": {
+      "spoke": 28
+     },
+     "listening": {
+      "9": {
+       "mean": 0.31673333333333337,
+       "sd": 0.08776734396497747,
+       "minutes": 11.7,
+       "threshold_minutes": 1.35,
+       "provable": 0.1
+      },
+      "19": {
+       "mean": 0.30123333333333335,
+       "sd": 0.05080278863737043,
+       "minutes": 13.2,
+       "threshold_minutes": 2.85,
+       "provable": 0.05
+      },
+      "39": {
+       "mean": 0.2980333333333333,
+       "sd": 0.0353257696306818,
+       "minutes": 16.2,
+       "threshold_minutes": 5.85,
+       "provable": 0.025
+      },
+      "99": {
+       "mean": 0.2866666666666667,
+       "sd": 0.0,
+       "minutes": 25.2,
+       "threshold_minutes": 14.85,
+       "provable": 0.01
+      }
+     }
+    },
+    "raw_false_claims_healthy": 0.66
+   }
+  },
+  "pump_04": {
+   "hearing": {
+    "flat": {
+     "recall_by_class": {
+      "tone low": 0.0,
+      "tone mid": 0.0,
+      "tone high": 0.0,
+      "knock slow": 0.075,
+      "knock fast": 0.075,
+      "band up": 0.0,
+      "band down": 0.0,
+      "level up": 0.55,
+      "level down": 0.675,
+      "speed up": 0.375,
+      "speed down": 0.425
+     },
+     "recall_phone_still": 0.17777777777777778,
+     "recall_phone_moved": 0.12777777777777777,
+     "recall_by_strength": [
+      0.024691358024691357,
+      0.1,
+      0.21875,
+      0.18181818181818182,
+      0.2647058823529412
+     ],
+     "am_says": {
+      "knock slow": 10,
+      "tone high": 1,
+      "speed down": 1
+     },
+     "listening": {
+      "9": {
+       "mean": 0.12086666666666666,
+       "sd": 0.08285277437854584,
+       "minutes": 2.25,
+       "threshold_minutes": 1.35,
+       "provable": 0.1
+      },
+      "19": {
+       "mean": 0.11843333333333333,
+       "sd": 0.05330406488564764,
+       "minutes": 3.75,
+       "threshold_minutes": 2.85,
+       "provable": 0.05
+      },
+      "39": {
+       "mean": 0.12366666666666667,
+       "sd": 0.03835361782153021,
+       "minutes": 6.75,
+       "threshold_minutes": 5.85,
+       "provable": 0.025
+      },
+      "99": {
+       "mean": 0.10666666666666667,
+       "sd": 0.0,
+       "minutes": 15.75,
+       "threshold_minutes": 14.85,
+       "provable": 0.01
+      }
+     }
+    },
+    "priced": {
+     "recall_by_class": {
+      "tone low": 0.0,
+      "tone mid": 0.0,
+      "tone high": 0.0,
+      "knock slow": 0.075,
+      "knock fast": 0.1,
+      "band up": 0.0,
+      "band down": 0.0,
+      "level up": 0.65,
+      "level down": 0.825,
+      "speed up": 0.425,
+      "speed down": 0.5
+     },
+     "recall_phone_still": 0.21666666666666667,
+     "recall_phone_moved": 0.15,
+     "recall_by_strength": [
+      0.1111111111111111,
+      0.14285714285714285,
+      0.21875,
+      0.19480519480519481,
+      0.2647058823529412
+     ],
+     "am_says": {
+      "knock slow": 9,
+      "level up": 4,
+      "level down": 2,
+      "tone low": 1,
+      "speed down": 1
+     },
+     "listening": {
+      "9": {
+       "mean": 0.21023333333333333,
+       "sd": 0.14435431333277776,
+       "minutes": 11.7,
+       "threshold_minutes": 1.35,
+       "provable": 0.1
+      },
+      "19": {
+       "mean": 0.22060000000000002,
+       "sd": 0.11883918171676844,
+       "minutes": 13.2,
+       "threshold_minutes": 2.85,
+       "provable": 0.05
+      },
+      "39": {
+       "mean": 0.2561,
+       "sd": 0.08349125702730796,
+       "minutes": 16.2,
+       "threshold_minutes": 5.85,
+       "provable": 0.025
+      },
+      "99": {
+       "mean": 0.29333333333333333,
+       "sd": 0.0,
+       "minutes": 25.2,
+       "threshold_minutes": 14.85,
+       "provable": 0.01
+      }
+     }
+    },
+    "raw_false_claims_healthy": 0.54
+   },
+   "blind": {
+    "flat": {
+     "recall_by_class": {
+      "tone low": 0.0,
+      "tone mid": 0.0,
+      "tone high": 0.0,
+      "knock slow": 0.0,
+      "knock fast": 0.0,
+      "band up": 0.0,
+      "band down": 0.0,
+      "level up": 0.0,
+      "level down": 0.0,
+      "speed up": 0.0,
+      "speed down": 0.0
+     },
+     "recall_phone_still": 0.0,
+     "recall_phone_moved": 0.0,
+     "recall_by_strength": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "am_says": {},
+     "listening": {
+      "9": {
+       "mean": 0.0,
+       "sd": 0.0,
+       "minutes": 2.25,
+       "threshold_minutes": 1.35,
+       "provable": 0.1
+      },
+      "19": {
+       "mean": 0.0,
+       "sd": 0.0,
+       "minutes": 3.75,
+       "threshold_minutes": 2.85,
+       "provable": 0.05
+      },
+      "39": {
+       "mean": 0.0,
+       "sd": 0.0,
+       "minutes": 6.75,
+       "threshold_minutes": 5.85,
+       "provable": 0.025
+      },
+      "99": {
+       "mean": 0.0,
+       "sd": 0.0,
+       "minutes": 15.75,
+       "threshold_minutes": 14.85,
+       "provable": 0.01
+      }
+     }
+    },
+    "priced": {
+     "recall_by_class": {
+      "tone low": 0.0,
+      "tone mid": 0.0,
+      "tone high": 0.0,
+      "knock slow": 0.0,
+      "knock fast": 0.0,
+      "band up": 0.0,
+      "band down": 0.0,
+      "level up": 0.0,
+      "level down": 0.0,
+      "speed up": 0.0,
+      "speed down": 0.0
+     },
+     "recall_phone_still": 0.0,
+     "recall_phone_moved": 0.0,
+     "recall_by_strength": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "am_says": {},
+     "listening": {
+      "9": {
+       "mean": 0.0,
+       "sd": 0.0,
+       "minutes": 11.7,
+       "threshold_minutes": 1.35,
+       "provable": 0.1
+      },
+      "19": {
+       "mean": 0.0,
+       "sd": 0.0,
+       "minutes": 13.2,
+       "threshold_minutes": 2.85,
+       "provable": 0.05
+      },
+      "39": {
+       "mean": 0.0,
+       "sd": 0.0,
+       "minutes": 16.2,
+       "threshold_minutes": 5.85,
+       "provable": 0.025
+      },
+      "99": {
+       "mean": 0.0,
+       "sd": 0.0,
+       "minutes": 25.2,
+       "threshold_minutes": 14.85,
+       "provable": 0.01
+      }
+     }
+    },
+    "raw_false_claims_healthy": 1.0
+   },
+   "nolang": {
+    "flat": {
+     "recall_by_class": {
+      "tone low": 0.0,
+      "tone mid": 0.0,
+      "tone high": 0.0,
+      "knock slow": 0.175,
+      "knock fast": 0.025,
+      "band up": 0.0,
+      "band down": 0.0,
+      "level up": 0.45,
+      "level down": 0.55,
+      "speed up": 0.4,
+      "speed down": 0.025
+     },
+     "recall_phone_still": 0.15,
+     "recall_phone_moved": 0.11666666666666667,
+     "recall_by_strength": [
+      0.0,
+      0.02857142857142857,
+      0.25,
+      0.14285714285714285,
+      0.27941176470588236
+     ],
+     "am_says": {
+      "knock slow": 19,
+      "band up": 1,
+      "band down": 3,
+      "tone mid": 1
+     },
+     "listening": {
+      "9": {
+       "mean": 0.10243333333333332,
+       "sd": 0.08671838841265957,
+       "minutes": 2.25,
+       "threshold_minutes": 1.35,
+       "provable": 0.1
+      },
+      "19": {
+       "mean": 0.09276666666666668,
+       "sd": 0.06426603561239276,
+       "minutes": 3.75,
+       "threshold_minutes": 2.85,
+       "provable": 0.05
+      },
+      "39": {
+       "mean": 0.09353333333333333,
+       "sd": 0.05437282818140366,
+       "minutes": 6.75,
+       "threshold_minutes": 5.85,
+       "provable": 0.025
+      },
+      "99": {
+       "mean": 0.07333333333333333,
+       "sd": 0.0,
+       "minutes": 15.75,
+       "threshold_minutes": 14.85,
+       "provable": 0.01
+      }
+     }
+    },
+    "priced": {
+     "recall_by_class": {
+      "tone low": 0.0,
+      "tone mid": 0.0,
+      "tone high": 0.0,
+      "knock slow": 0.175,
+      "knock fast": 0.025,
+      "band up": 0.0,
+      "band down": 0.0,
+      "level up": 0.45,
+      "level down": 0.55,
+      "speed up": 0.4,
+      "speed down": 0.025
+     },
+     "recall_phone_still": 0.15,
+     "recall_phone_moved": 0.11666666666666667,
+     "recall_by_strength": [
+      0.0,
+      0.02857142857142857,
+      0.25,
+      0.14285714285714285,
+      0.27941176470588236
+     ],
+     "am_says": {
+      "knock slow": 19,
+      "band up": 1,
+      "band down": 3,
+      "tone mid": 1
+     },
+     "listening": {
+      "9": {
+       "mean": 0.11016666666666666,
+       "sd": 0.10296264155292227,
+       "minutes": 11.7,
+       "threshold_minutes": 1.35,
+       "provable": 0.1
+      },
+      "19": {
+       "mean": 0.0975,
+       "sd": 0.07520767543571896,
+       "minutes": 13.2,
+       "threshold_minutes": 2.85,
+       "provable": 0.05
+      },
+      "39": {
+       "mean": 0.09993333333333332,
+       "sd": 0.06690952431787603,
+       "minutes": 16.2,
+       "threshold_minutes": 5.85,
+       "provable": 0.025
+      },
+      "99": {
+       "mean": 0.07333333333333333,
+       "sd": 0.0,
+       "minutes": 25.2,
+       "threshold_minutes": 14.85,
+       "provable": 0.01
+      }
+     }
+    },
+    "raw_false_claims_healthy": 0.08
+   },
+   "spectral rule": {
+    "flat": {
+     "recall_by_class": {
+      "tone low": 0.0,
+      "tone mid": 0.0,
+      "tone high": 0.0,
+      "knock slow": 0.0,
+      "knock fast": 0.0,
+      "band up": 0.0,
+      "band down": 0.0,
+      "level up": 0.0,
+      "level down": 0.0,
+      "speed up": 0.0,
+      "speed down": 0.0
+     },
+     "recall_phone_still": 0.0,
+     "recall_phone_moved": 0.0,
+     "recall_by_strength": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "am_says": {
+      "spoke": 12
+     },
+     "listening": {
+      "9": {
+       "mean": 0.23803333333333335,
+       "sd": 0.14984999536573604,
+       "minutes": 2.25,
+       "threshold_minutes": 1.35,
+       "provable": 0.1
+      },
+      "19": {
+       "mean": 0.27673333333333333,
+       "sd": 0.10609637128573247,
+       "minutes": 3.75,
+       "threshold_minutes": 2.85,
+       "provable": 0.05
+      },
+      "39": {
+       "mean": 0.2704666666666667,
+       "sd": 0.06964516414575307,
+       "minutes": 6.75,
+       "threshold_minutes": 5.85,
+       "provable": 0.025
+      },
+      "99": {
+       "mean": 0.30666666666666664,
+       "sd": 0.0,
+       "minutes": 15.75,
+       "threshold_minutes": 14.85,
+       "provable": 0.01
+      }
+     }
+    },
+    "priced": {
+     "recall_by_class": {
+      "tone low": 0.0,
+      "tone mid": 0.0,
+      "tone high": 0.0,
+      "knock slow": 0.0,
+      "knock fast": 0.0,
+      "band up": 0.0,
+      "band down": 0.0,
+      "level up": 0.0,
+      "level down": 0.0,
+      "speed up": 0.0,
+      "speed down": 0.0
+     },
+     "recall_phone_still": 0.0,
+     "recall_phone_moved": 0.0,
+     "recall_by_strength": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "am_says": {
+      "spoke": 12
+     },
+     "listening": {
+      "9": {
+       "mean": 0.23803333333333335,
+       "sd": 0.14984999536573604,
+       "minutes": 11.7,
+       "threshold_minutes": 1.35,
+       "provable": 0.1
+      },
+      "19": {
+       "mean": 0.27673333333333333,
+       "sd": 0.10609637128573247,
+       "minutes": 13.2,
+       "threshold_minutes": 2.85,
+       "provable": 0.05
+      },
+      "39": {
+       "mean": 0.2704666666666667,
+       "sd": 0.06964516414575307,
+       "minutes": 16.2,
+       "threshold_minutes": 5.85,
+       "provable": 0.025
+      },
+      "99": {
+       "mean": 0.30666666666666664,
+       "sd": 0.0,
+       "minutes": 25.2,
+       "threshold_minutes": 14.85,
+       "provable": 0.01
+      }
+     }
+    }
+   },
+   "mn10 distance": {
+    "flat": {
+     "recall_by_class": {
+      "tone low": 0.0,
+      "tone mid": 0.0,
+      "tone high": 0.0,
+      "knock slow": 0.0,
+      "knock fast": 0.0,
+      "band up": 0.0,
+      "band down": 0.0,
+      "level up": 0.0,
+      "level down": 0.0,
+      "speed up": 0.0,
+      "speed down": 0.0
+     },
+     "recall_phone_still": 0.0,
+     "recall_phone_moved": 0.0,
+     "recall_by_strength": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "am_says": {
+      "spoke": 40
+     },
+     "listening": {
+      "9": {
+       "mean": 0.13243333333333332,
+       "sd": 0.1139389261354033,
+       "minutes": 2.25,
+       "threshold_minutes": 1.35,
+       "provable": 0.1
+      },
+      "19": {
+       "mean": 0.13749999999999998,
+       "sd": 0.09404594031051468,
+       "minutes": 3.75,
+       "threshold_minutes": 2.85,
+       "provable": 0.05
+      },
+      "39": {
+       "mean": 0.10716666666666665,
+       "sd": 0.0391460938877261,
+       "minutes": 6.75,
+       "threshold_minutes": 5.85,
+       "provable": 0.025
+      },
+      "99": {
+       "mean": 0.11333333333333333,
+       "sd": 0.0,
+       "minutes": 15.75,
+       "threshold_minutes": 14.85,
+       "provable": 0.01
+      }
+     }
+    },
+    "priced": {
+     "recall_by_class": {
+      "tone low": 0.0,
+      "tone mid": 0.0,
+      "tone high": 0.0,
+      "knock slow": 0.0,
+      "knock fast": 0.0,
+      "band up": 0.0,
+      "band down": 0.0,
+      "level up": 0.0,
+      "level down": 0.0,
+      "speed up": 0.0,
+      "speed down": 0.0
+     },
+     "recall_phone_still": 0.0,
+     "recall_phone_moved": 0.0,
+     "recall_by_strength": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "am_says": {
+      "spoke": 40
+     },
+     "listening": {
+      "9": {
+       "mean": 0.13243333333333332,
+       "sd": 0.1139389261354033,
+       "minutes": 11.7,
+       "threshold_minutes": 1.35,
+       "provable": 0.1
+      },
+      "19": {
+       "mean": 0.13749999999999998,
+       "sd": 0.09404594031051468,
+       "minutes": 13.2,
+       "threshold_minutes": 2.85,
+       "provable": 0.05
+      },
+      "39": {
+       "mean": 0.10716666666666665,
+       "sd": 0.0391460938877261,
+       "minutes": 16.2,
+       "threshold_minutes": 5.85,
+       "provable": 0.025
+      },
+      "99": {
+       "mean": 0.11333333333333333,
+       "sd": 0.0,
+       "minutes": 25.2,
+       "threshold_minutes": 14.85,
+       "provable": 0.01
+      }
+     }
+    }
+   },
+   "verifier": {
+    "flat": {
+     "recall_by_class": {
+      "tone low": 0.175,
+      "tone mid": 0.175,
+      "tone high": 0.025,
+      "knock slow": 0.0,
+      "knock fast": 0.0,
+      "band up": 0.0,
+      "band down": 0.0,
+      "level up": 0.425,
+      "level down": 0.525,
+      "speed up": 0.075,
+      "speed down": 0.025
+     },
+     "recall_phone_still": 0.18333333333333332,
+     "recall_phone_moved": 0.1111111111111111,
+     "recall_by_strength": [
+      0.012345679012345678,
+      0.07142857142857142,
+      0.140625,
+      0.16883116883116883,
+      0.36764705882352944
+     ],
+     "am_says": {
+      "spoke": 10
+     },
+     "listening": {
+      "9": {
+       "mean": 0.15169999999999997,
+       "sd": 0.12278707405731092,
+       "minutes": 2.25,
+       "threshold_minutes": 1.35,
+       "provable": 0.1
+      },
+      "19": {
+       "mean": 0.17633333333333334,
+       "sd": 0.08948929172439199,
+       "minutes": 3.75,
+       "threshold_minutes": 2.85,
+       "provable": 0.05
+      },
+      "39": {
+       "mean": 0.1793333333333333,
+       "sd": 0.05766184950978323,
+       "minutes": 6.75,
+       "threshold_minutes": 5.85,
+       "provable": 0.025
+      },
+      "99": {
+       "mean": 0.20666666666666667,
+       "sd": 0.0,
+       "minutes": 15.75,
+       "threshold_minutes": 14.85,
+       "provable": 0.01
+      }
+     }
+    },
+    "priced": {
+     "recall_by_class": {
+      "tone low": 0.075,
+      "tone mid": 0.05,
+      "tone high": 0.025,
+      "knock slow": 0.0,
+      "knock fast": 0.0,
+      "band up": 0.0,
+      "band down": 0.0,
+      "level up": 0.675,
+      "level down": 0.675,
+      "speed up": 0.2,
+      "speed down": 0.125
+     },
+     "recall_phone_still": 0.20555555555555555,
+     "recall_phone_moved": 0.12777777777777777,
+     "recall_by_strength": [
+      0.08641975308641975,
+      0.14285714285714285,
+      0.171875,
+      0.14285714285714285,
+      0.3088235294117647
+     ],
+     "am_says": {
+      "spoke": 19
+     },
+     "listening": {
+      "9": {
+       "mean": 0.2357,
+       "sd": 0.15374567383254145,
+       "minutes": 11.7,
+       "threshold_minutes": 1.35,
+       "provable": 0.1
+      },
+      "19": {
+       "mean": 0.2377,
+       "sd": 0.10327653815525253,
+       "minutes": 13.2,
+       "threshold_minutes": 2.85,
+       "provable": 0.05
+      },
+      "39": {
+       "mean": 0.2601333333333333,
+       "sd": 0.07027868334945764,
+       "minutes": 16.2,
+       "threshold_minutes": 5.85,
+       "provable": 0.025
+      },
+      "99": {
+       "mean": 0.25333333333333335,
+       "sd": 0.0,
+       "minutes": 25.2,
+       "threshold_minutes": 14.85,
+       "provable": 0.01
+      }
+     }
+    },
+    "raw_false_claims_healthy": 0.7333333333333333
+   },
+   "verifier, sayable kinds": {
+    "flat": {
+     "recall_by_class": {
+      "tone low": 0.175,
+      "tone mid": 0.175,
+      "tone high": 0.025,
+      "knock slow": 0.0,
+      "knock fast": 0.0,
+      "band up": 0.0,
+      "band down": 0.0,
+      "level up": 0.425,
+      "level down": 0.525,
+      "speed up": 0.075,
+      "speed down": 0.025
+     },
+     "recall_phone_still": 0.18333333333333332,
+     "recall_phone_moved": 0.1111111111111111,
+     "recall_by_strength": [
+      0.012345679012345678,
+      0.07142857142857142,
+      0.140625,
+      0.16883116883116883,
+      0.36764705882352944
+     ],
+     "am_says": {
+      "spoke": 8
+     },
+     "listening": {
+      "9": {
+       "mean": 0.13916666666666666,
+       "sd": 0.11051985744149731,
+       "minutes": 2.25,
+       "threshold_minutes": 1.35,
+       "provable": 0.1
+      },
+      "19": {
+       "mean": 0.1605,
+       "sd": 0.08009976418331219,
+       "minutes": 3.75,
+       "threshold_minutes": 2.85,
+       "provable": 0.05
+      },
+      "39": {
+       "mean": 0.16703333333333334,
+       "sd": 0.05760863168349379,
+       "minutes": 6.75,
+       "threshold_minutes": 5.85,
+       "provable": 0.025
+      },
+      "99": {
+       "mean": 0.19333333333333333,
+       "sd": 0.0,
+       "minutes": 15.75,
+       "threshold_minutes": 14.85,
+       "provable": 0.01
+      }
+     }
+    },
+    "priced": {
+     "recall_by_class": {
+      "tone low": 0.1,
+      "tone mid": 0.1,
+      "tone high": 0.025,
+      "knock slow": 0.0,
+      "knock fast": 0.0,
+      "band up": 0.0,
+      "band down": 0.0,
+      "level up": 0.7,
+      "level down": 0.675,
+      "speed up": 0.2,
+      "speed down": 0.125
+     },
+     "recall_phone_still": 0.2222222222222222,
+     "recall_phone_moved": 0.13333333333333333,
+     "recall_by_strength": [
+      0.08641975308641975,
+      0.15714285714285714,
+      0.171875,
+      0.16883116883116883,
+      0.3235294117647059
+     ],
+     "am_says": {
+      "spoke": 12
+     },
+     "listening": {
+      "9": {
+       "mean": 0.23053333333333334,
+       "sd": 0.14528800516369011,
+       "minutes": 11.7,
+       "threshold_minutes": 1.35,
+       "provable": 0.1
+      },
+      "19": {
+       "mean": 0.2456,
+       "sd": 0.10047761497523273,
+       "minutes": 13.2,
+       "threshold_minutes": 2.85,
+       "provable": 0.05
+      },
+      "39": {
+       "mean": 0.26183333333333336,
+       "sd": 0.06859199013814303,
+       "minutes": 16.2,
+       "threshold_minutes": 5.85,
+       "provable": 0.025
+      },
+      "99": {
+       "mean": 0.25333333333333335,
+       "sd": 0.0,
+       "minutes": 25.2,
+       "threshold_minutes": 14.85,
+       "provable": 0.01
+      }
+     }
+    },
+    "raw_false_claims_healthy": 0.7333333333333333
+   }
+  },
+  "slider_04": {
+   "hearing": {
+    "flat": {
+     "recall_by_class": {
+      "tone low": 0.0,
+      "tone mid": 0.0,
+      "tone high": 0.025,
+      "knock slow": 0.325,
+      "knock fast": 0.325,
+      "band up": 0.025,
+      "band down": 0.0,
+      "level up": 0.725,
+      "level down": 0.725,
+      "speed up": 0.875,
+      "speed down": 0.725
+     },
+     "recall_phone_still": 0.2722222222222222,
+     "recall_phone_moved": 0.20555555555555555,
+     "recall_by_strength": [
+      0.0759493670886076,
+      0.1625,
+      0.2911392405063291,
+      0.35,
+      0.3709677419354839
+     ],
+     "am_says": {
+      "knock fast": 1,
+      "tone mid": 8,
+      "knock slow": 1,
+      "tone low": 1
+     },
+     "listening": {
+      "9": {
+       "mean": 0.09116666666666667,
+       "sd": 0.056067172015162106,
+       "minutes": 2.25,
+       "threshold_minutes": 1.35,
+       "provable": 0.1
+      },
+      "19": {
+       "mean": 0.0972,
+       "sd": 0.04376888798628034,
+       "minutes": 3.75,
+       "threshold_minutes": 2.85,
+       "provable": 0.05
+      },
+      "39": {
+       "mean": 0.09406666666666669,
+       "sd": 0.025261213131773555,
+       "minutes": 6.75,
+       "threshold_minutes": 5.85,
+       "provable": 0.025
+      },
+      "99": {
+       "mean": 0.09333333333333334,
+       "sd": 0.0,
+       "minutes": 15.75,
+       "threshold_minutes": 14.85,
+       "provable": 0.01
+      }
+     }
+    },
+    "priced": {
+     "recall_by_class": {
+      "tone low": 0.0,
+      "tone mid": 0.0,
+      "tone high": 0.025,
+      "knock slow": 0.325,
+      "knock fast": 0.325,
+      "band up": 0.025,
+      "band down": 0.0,
+      "level up": 0.825,
+      "level down": 0.825,
+      "speed up": 0.9,
+      "speed down": 0.75
+     },
+     "recall_phone_still": 0.28888888888888886,
+     "recall_phone_moved": 0.23333333333333334,
+     "recall_by_strength": [
+      0.16455696202531644,
+      0.175,
+      0.2911392405063291,
+      0.35,
+      0.3709677419354839
+     ],
+     "am_says": {
+      "knock fast": 6,
+      "band down": 2,
+      "speed up": 2,
+      "tone mid": 3,
+      "knock slow": 1,
+      "level up": 5,
+      "level down": 1,
+      "tone low": 1,
+      "band up": 3,
+      "speed down": 1
+     },
+     "listening": {
+      "9": {
+       "mean": 0.22673333333333334,
+       "sd": 0.18223914691049964,
+       "minutes": 11.7,
+       "threshold_minutes": 1.35,
+       "provable": 0.1
+      },
+      "19": {
+       "mean": 0.25420000000000004,
+       "sd": 0.15531803930430405,
+       "minutes": 13.2,
+       "threshold_minutes": 2.85,
+       "provable": 0.05
+      },
+      "39": {
+       "mean": 0.25189999999999996,
+       "sd": 0.13731695290660784,
+       "minutes": 16.2,
+       "threshold_minutes": 5.85,
+       "provable": 0.025
+      },
+      "99": {
+       "mean": 0.32666666666666666,
+       "sd": 0.0,
+       "minutes": 25.2,
+       "threshold_minutes": 14.85,
+       "provable": 0.01
+      }
+     }
+    },
+    "raw_false_claims_healthy": 0.12666666666666668
+   },
+   "blind": {
+    "flat": {
+     "recall_by_class": {
+      "tone low": 0.0,
+      "tone mid": 0.0,
+      "tone high": 0.0,
+      "knock slow": 0.0,
+      "knock fast": 0.0,
+      "band up": 0.0,
+      "band down": 0.0,
+      "level up": 0.0,
+      "level down": 0.0,
+      "speed up": 0.0,
+      "speed down": 0.0
+     },
+     "recall_phone_still": 0.0,
+     "recall_phone_moved": 0.0,
+     "recall_by_strength": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "am_says": {},
+     "listening": {
+      "9": {
+       "mean": 0.0,
+       "sd": 0.0,
+       "minutes": 2.25,
+       "threshold_minutes": 1.35,
+       "provable": 0.1
+      },
+      "19": {
+       "mean": 0.0,
+       "sd": 0.0,
+       "minutes": 3.75,
+       "threshold_minutes": 2.85,
+       "provable": 0.05
+      },
+      "39": {
+       "mean": 0.0,
+       "sd": 0.0,
+       "minutes": 6.75,
+       "threshold_minutes": 5.85,
+       "provable": 0.025
+      },
+      "99": {
+       "mean": 0.0,
+       "sd": 0.0,
+       "minutes": 15.75,
+       "threshold_minutes": 14.85,
+       "provable": 0.01
+      }
+     }
+    },
+    "priced": {
+     "recall_by_class": {
+      "tone low": 0.0,
+      "tone mid": 0.0,
+      "tone high": 0.0,
+      "knock slow": 0.0,
+      "knock fast": 0.0,
+      "band up": 0.0,
+      "band down": 0.0,
+      "level up": 0.0,
+      "level down": 0.0,
+      "speed up": 0.0,
+      "speed down": 0.0
+     },
+     "recall_phone_still": 0.0,
+     "recall_phone_moved": 0.0,
+     "recall_by_strength": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "am_says": {},
+     "listening": {
+      "9": {
+       "mean": 0.0,
+       "sd": 0.0,
+       "minutes": 11.7,
+       "threshold_minutes": 1.35,
+       "provable": 0.1
+      },
+      "19": {
+       "mean": 0.0,
+       "sd": 0.0,
+       "minutes": 13.2,
+       "threshold_minutes": 2.85,
+       "provable": 0.05
+      },
+      "39": {
+       "mean": 0.0,
+       "sd": 0.0,
+       "minutes": 16.2,
+       "threshold_minutes": 5.85,
+       "provable": 0.025
+      },
+      "99": {
+       "mean": 0.0,
+       "sd": 0.0,
+       "minutes": 25.2,
+       "threshold_minutes": 14.85,
+       "provable": 0.01
+      }
+     }
+    },
+    "raw_false_claims_healthy": 1.0
+   },
+   "nolang": {
+    "flat": {
+     "recall_by_class": {
+      "tone low": 0.0,
+      "tone mid": 0.0,
+      "tone high": 0.05,
+      "knock slow": 0.4,
+      "knock fast": 0.225,
+      "band up": 0.0,
+      "band down": 0.0,
+      "level up": 0.65,
+      "level down": 0.625,
+      "speed up": 0.475,
+      "speed down": 0.425
+     },
+     "recall_phone_still": 0.23333333333333334,
+     "recall_phone_moved": 0.2,
+     "recall_by_strength": [
+      0.0759493670886076,
+      0.1,
+      0.31645569620253167,
+      0.2833333333333333,
+      0.3548387096774194
+     ],
+     "am_says": {
+      "knock fast": 7,
+      "band up": 10,
+      "tone high": 8
+     },
+     "listening": {
+      "9": {
+       "mean": 0.12663333333333335,
+       "sd": 0.09851677240168014,
+       "minutes": 2.25,
+       "threshold_minutes": 1.35,
+       "provable": 0.1
+      },
+      "19": {
+       "mean": 0.14253333333333335,
+       "sd": 0.07876705459066556,
+       "minutes": 3.75,
+       "threshold_minutes": 2.85,
+       "provable": 0.05
+      },
+      "39": {
+       "mean": 0.13613333333333333,
+       "sd": 0.04865461037878231,
+       "minutes": 6.75,
+       "threshold_minutes": 5.85,
+       "provable": 0.025
+      },
+      "99": {
+       "mean": 0.11333333333333333,
+       "sd": 0.0,
+       "minutes": 15.75,
+       "threshold_minutes": 14.85,
+       "provable": 0.01
+      }
+     }
+    },
+    "priced": {
+     "recall_by_class": {
+      "tone low": 0.0,
+      "tone mid": 0.0,
+      "tone high": 0.025,
+      "knock slow": 0.4,
+      "knock fast": 0.225,
+      "band up": 0.0,
+      "band down": 0.0,
+      "level up": 0.725,
+      "level down": 0.825,
+      "speed up": 0.475,
+      "speed down": 0.5
+     },
+     "recall_phone_still": 0.26666666666666666,
+     "recall_phone_moved": 0.2222222222222222,
+     "recall_by_strength": [
+      0.12658227848101267,
+      0.1875,
+      0.3037974683544304,
+      0.2833333333333333,
+      0.3548387096774194
+     ],
+     "am_says": {
+      "knock fast": 14,
+      "band up": 10,
+      "tone high": 4,
+      "level down": 1
+     },
+     "listening": {
+      "9": {
+       "mean": 0.20823333333333335,
+       "sd": 0.11396096310189341,
+       "minutes": 11.7,
+       "threshold_minutes": 1.35,
+       "provable": 0.1
+      },
+      "19": {
+       "mean": 0.2267,
+       "sd": 0.08219082809062227,
+       "minutes": 13.2,
+       "threshold_minutes": 2.85,
+       "provable": 0.05
+      },
+      "39": {
+       "mean": 0.24436666666666668,
+       "sd": 0.03557525669463102,
+       "minutes": 16.2,
+       "threshold_minutes": 5.85,
+       "provable": 0.025
+      },
+      "99": {
+       "mean": 0.25333333333333335,
+       "sd": 0.0,
+       "minutes": 25.2,
+       "threshold_minutes": 14.85,
+       "provable": 0.01
+      }
+     }
+    },
+    "raw_false_claims_healthy": 0.1
+   },
+   "spectral rule": {
+    "flat": {
+     "recall_by_class": {
+      "tone low": 0.0,
+      "tone mid": 0.0,
+      "tone high": 0.0,
+      "knock slow": 0.0,
+      "knock fast": 0.0,
+      "band up": 0.0,
+      "band down": 0.0,
+      "level up": 0.0,
+      "level down": 0.0,
+      "speed up": 0.0,
+      "speed down": 0.0
+     },
+     "recall_phone_still": 0.0,
+     "recall_phone_moved": 0.0,
+     "recall_by_strength": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "am_says": {
+      "spoke": 17
+     },
+     "listening": {
+      "9": {
+       "mean": 0.37343333333333334,
+       "sd": 0.16643647770579353,
+       "minutes": 2.25,
+       "threshold_minutes": 1.35,
+       "provable": 0.1
+      },
+      "19": {
+       "mean": 0.3857333333333334,
+       "sd": 0.1099313725315329,
+       "minutes": 3.75,
+       "threshold_minutes": 2.85,
+       "provable": 0.05
+      },
+      "39": {
+       "mean": 0.4114,
+       "sd": 0.057436302883184326,
+       "minutes": 6.75,
+       "threshold_minutes": 5.85,
+       "provable": 0.025
+      },
+      "99": {
+       "mean": 0.43333333333333335,
+       "sd": 0.0,
+       "minutes": 15.75,
+       "threshold_minutes": 14.85,
+       "provable": 0.01
+      }
+     }
+    },
+    "priced": {
+     "recall_by_class": {
+      "tone low": 0.0,
+      "tone mid": 0.0,
+      "tone high": 0.0,
+      "knock slow": 0.0,
+      "knock fast": 0.0,
+      "band up": 0.0,
+      "band down": 0.0,
+      "level up": 0.0,
+      "level down": 0.0,
+      "speed up": 0.0,
+      "speed down": 0.0
+     },
+     "recall_phone_still": 0.0,
+     "recall_phone_moved": 0.0,
+     "recall_by_strength": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "am_says": {
+      "spoke": 17
+     },
+     "listening": {
+      "9": {
+       "mean": 0.37343333333333334,
+       "sd": 0.16643647770579353,
+       "minutes": 11.7,
+       "threshold_minutes": 1.35,
+       "provable": 0.1
+      },
+      "19": {
+       "mean": 0.3857333333333334,
+       "sd": 0.1099313725315329,
+       "minutes": 13.2,
+       "threshold_minutes": 2.85,
+       "provable": 0.05
+      },
+      "39": {
+       "mean": 0.4114,
+       "sd": 0.057436302883184326,
+       "minutes": 16.2,
+       "threshold_minutes": 5.85,
+       "provable": 0.025
+      },
+      "99": {
+       "mean": 0.43333333333333335,
+       "sd": 0.0,
+       "minutes": 25.2,
+       "threshold_minutes": 14.85,
+       "provable": 0.01
+      }
+     }
+    }
+   },
+   "mn10 distance": {
+    "flat": {
+     "recall_by_class": {
+      "tone low": 0.0,
+      "tone mid": 0.0,
+      "tone high": 0.0,
+      "knock slow": 0.0,
+      "knock fast": 0.0,
+      "band up": 0.0,
+      "band down": 0.0,
+      "level up": 0.0,
+      "level down": 0.0,
+      "speed up": 0.0,
+      "speed down": 0.0
+     },
+     "recall_phone_still": 0.0,
+     "recall_phone_moved": 0.0,
+     "recall_by_strength": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "am_says": {
+      "spoke": 38
+     },
+     "listening": {
+      "9": {
+       "mean": 0.10226666666666664,
+       "sd": 0.0688942506873961,
+       "minutes": 2.25,
+       "threshold_minutes": 1.35,
+       "provable": 0.1
+      },
+      "19": {
+       "mean": 0.10433333333333333,
+       "sd": 0.044913497105237996,
+       "minutes": 3.75,
+       "threshold_minutes": 2.85,
+       "provable": 0.05
+      },
+      "39": {
+       "mean": 0.09996666666666666,
+       "sd": 0.029653536420167867,
+       "minutes": 6.75,
+       "threshold_minutes": 5.85,
+       "provable": 0.025
+      },
+      "99": {
+       "mean": 0.1,
+       "sd": 0.0,
+       "minutes": 15.75,
+       "threshold_minutes": 14.85,
+       "provable": 0.01
+      }
+     }
+    },
+    "priced": {
+     "recall_by_class": {
+      "tone low": 0.0,
+      "tone mid": 0.0,
+      "tone high": 0.0,
+      "knock slow": 0.0,
+      "knock fast": 0.0,
+      "band up": 0.0,
+      "band down": 0.0,
+      "level up": 0.0,
+      "level down": 0.0,
+      "speed up": 0.0,
+      "speed down": 0.0
+     },
+     "recall_phone_still": 0.0,
+     "recall_phone_moved": 0.0,
+     "recall_by_strength": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "am_says": {
+      "spoke": 38
+     },
+     "listening": {
+      "9": {
+       "mean": 0.10226666666666664,
+       "sd": 0.0688942506873961,
+       "minutes": 11.7,
+       "threshold_minutes": 1.35,
+       "provable": 0.1
+      },
+      "19": {
+       "mean": 0.10433333333333333,
+       "sd": 0.044913497105237996,
+       "minutes": 13.2,
+       "threshold_minutes": 2.85,
+       "provable": 0.05
+      },
+      "39": {
+       "mean": 0.09996666666666666,
+       "sd": 0.029653536420167867,
+       "minutes": 16.2,
+       "threshold_minutes": 5.85,
+       "provable": 0.025
+      },
+      "99": {
+       "mean": 0.1,
+       "sd": 0.0,
+       "minutes": 25.2,
+       "threshold_minutes": 14.85,
+       "provable": 0.01
+      }
+     }
+    }
+   },
+   "verifier": {
+    "flat": {
+     "recall_by_class": {
+      "tone low": 0.1,
+      "tone mid": 0.0,
+      "tone high": 0.0,
+      "knock slow": 0.0,
+      "knock fast": 0.0,
+      "band up": 0.0,
+      "band down": 0.0,
+      "level up": 0.475,
+      "level down": 0.375,
+      "speed up": 0.125,
+      "speed down": 0.025
+     },
+     "recall_phone_still": 0.15,
+     "recall_phone_moved": 0.06111111111111111,
+     "recall_by_strength": [
+      0.05063291139240506,
+      0.0625,
+      0.11392405063291139,
+      0.13333333333333333,
+      0.1935483870967742
+     ],
+     "am_says": {
+      "spoke": 1
+     },
+     "listening": {
+      "9": {
+       "mean": 0.1144,
+       "sd": 0.09844894898146732,
+       "minutes": 2.25,
+       "threshold_minutes": 1.35,
+       "provable": 0.1
+      },
+      "19": {
+       "mean": 0.1092,
+       "sd": 0.06096468923346803,
+       "minutes": 3.75,
+       "threshold_minutes": 2.85,
+       "provable": 0.05
+      },
+      "39": {
+       "mean": 0.1061,
+       "sd": 0.03692501410516544,
+       "minutes": 6.75,
+       "threshold_minutes": 5.85,
+       "provable": 0.025
+      },
+      "99": {
+       "mean": 0.1,
+       "sd": 0.0,
+       "minutes": 15.75,
+       "threshold_minutes": 14.85,
+       "provable": 0.01
+      }
+     }
+    },
+    "priced": {
+     "recall_by_class": {
+      "tone low": 0.05,
+      "tone mid": 0.0,
+      "tone high": 0.0,
+      "knock slow": 0.0,
+      "knock fast": 0.0,
+      "band up": 0.05,
+      "band down": 0.0,
+      "level up": 0.8,
+      "level down": 0.575,
+      "speed up": 0.125,
+      "speed down": 0.05
+     },
+     "recall_phone_still": 0.21666666666666667,
+     "recall_phone_moved": 0.1111111111111111,
+     "recall_by_strength": [
+      0.12658227848101267,
+      0.15,
+      0.20253164556962025,
+      0.16666666666666666,
+      0.1774193548387097
+     ],
+     "am_says": {
+      "spoke": 20
+     },
+     "listening": {
+      "9": {
+       "mean": 0.24439999999999998,
+       "sd": 0.11739097069195738,
+       "minutes": 11.7,
+       "threshold_minutes": 1.35,
+       "provable": 0.1
+      },
+      "19": {
+       "mean": 0.2791666666666667,
+       "sd": 0.07546577590758166,
+       "minutes": 13.2,
+       "threshold_minutes": 2.85,
+       "provable": 0.05
+      },
+      "39": {
+       "mean": 0.30193333333333333,
+       "sd": 0.04540969059573077,
+       "minutes": 16.2,
+       "threshold_minutes": 5.85,
+       "provable": 0.025
+      },
+      "99": {
+       "mean": 0.32,
+       "sd": 0.0,
+       "minutes": 25.2,
+       "threshold_minutes": 14.85,
+       "provable": 0.01
+      }
+     }
+    },
+    "raw_false_claims_healthy": 0.62
+   },
+   "verifier, sayable kinds": {
+    "flat": {
+     "recall_by_class": {
+      "tone low": 0.1,
+      "tone mid": 0.0,
+      "tone high": 0.0,
+      "knock slow": 0.0,
+      "knock fast": 0.0,
+      "band up": 0.0,
+      "band down": 0.0,
+      "level up": 0.475,
+      "level down": 0.375,
+      "speed up": 0.125,
+      "speed down": 0.025
+     },
+     "recall_phone_still": 0.15,
+     "recall_phone_moved": 0.06111111111111111,
+     "recall_by_strength": [
+      0.05063291139240506,
+      0.0625,
+      0.11392405063291139,
+      0.13333333333333333,
+      0.1935483870967742
+     ],
+     "am_says": {
+      "spoke": 1
+     },
+     "listening": {
+      "9": {
+       "mean": 0.11443333333333332,
+       "sd": 0.09861885665981374,
+       "minutes": 2.25,
+       "threshold_minutes": 1.35,
+       "provable": 0.1
+      },
+      "19": {
+       "mean": 0.1092,
+       "sd": 0.06096468923346803,
+       "minutes": 3.75,
+       "threshold_minutes": 2.85,
+       "provable": 0.05
+      },
+      "39": {
+       "mean": 0.1061,
+       "sd": 0.03692501410516544,
+       "minutes": 6.75,
+       "threshold_minutes": 5.85,
+       "provable": 0.025
+      },
+      "99": {
+       "mean": 0.1,
+       "sd": 0.0,
+       "minutes": 15.75,
+       "threshold_minutes": 14.85,
+       "provable": 0.01
+      }
+     }
+    },
+    "priced": {
+     "recall_by_class": {
+      "tone low": 0.075,
+      "tone mid": 0.0,
+      "tone high": 0.0,
+      "knock slow": 0.0,
+      "knock fast": 0.0,
+      "band up": 0.05,
+      "band down": 0.0,
+      "level up": 0.8,
+      "level down": 0.575,
+      "speed up": 0.125,
+      "speed down": 0.05
+     },
+     "recall_phone_still": 0.2222222222222222,
+     "recall_phone_moved": 0.1111111111111111,
+     "recall_by_strength": [
+      0.12658227848101267,
+      0.15,
+      0.20253164556962025,
+      0.16666666666666666,
+      0.1935483870967742
+     ],
+     "am_says": {
+      "spoke": 16
+     },
+     "listening": {
+      "9": {
+       "mean": 0.26216666666666666,
+       "sd": 0.12451316307032674,
+       "minutes": 11.7,
+       "threshold_minutes": 1.35,
+       "provable": 0.1
+      },
+      "19": {
+       "mean": 0.29303333333333337,
+       "sd": 0.07026393890973599,
+       "minutes": 13.2,
+       "threshold_minutes": 2.85,
+       "provable": 0.05
+      },
+      "39": {
+       "mean": 0.30860000000000004,
+       "sd": 0.034029986776371215,
+       "minutes": 16.2,
+       "threshold_minutes": 5.85,
+       "provable": 0.025
+      },
+      "99": {
+       "mean": 0.31333333333333335,
+       "sd": 0.0,
+       "minutes": 25.2,
+       "threshold_minutes": 14.85,
+       "provable": 0.01
+      }
+     }
+    },
+    "raw_false_claims_healthy": 0.62
+   }
+  },
+  "valve_04": {
+   "hearing": {
+    "flat": {
+     "recall_by_class": {
+      "tone low": 0.0,
+      "tone mid": 0.0,
+      "tone high": 0.175,
+      "knock slow": 0.325,
+      "knock fast": 0.375,
+      "band up": 0.025,
+      "band down": 0.0,
+      "level up": 0.575,
+      "level down": 0.675,
+      "speed up": 0.85,
+      "speed down": 0.975
+     },
+     "recall_phone_still": 0.26666666666666666,
+     "recall_phone_moved": 0.2111111111111111,
+     "recall_by_strength": [
+      0.09333333333333334,
+      0.20930232558139536,
+      0.31343283582089554,
+      0.3103448275862069,
+      0.2972972972972973
+     ],
+     "am_says": {
+      "tone mid": 21,
+      "knock slow": 1,
+      "tone high": 3,
+      "knock fast": 2
+     },
+     "listening": {
+      "9": {
+       "mean": 0.06970000000000001,
+       "sd": 0.08580286837992201,
+       "minutes": 2.25,
+       "threshold_minutes": 1.35,
+       "provable": 0.1
+      },
+      "19": {
+       "mean": 0.05836666666666666,
+       "sd": 0.053713219974229814,
+       "minutes": 3.75,
+       "threshold_minutes": 2.85,
+       "provable": 0.05
+      },
+      "39": {
+       "mean": 0.062266666666666665,
+       "sd": 0.03318928876744558,
+       "minutes": 6.75,
+       "threshold_minutes": 5.85,
+       "provable": 0.025
+      },
+      "99": {
+       "mean": 0.05333333333333334,
+       "sd": 0.0,
+       "minutes": 15.75,
+       "threshold_minutes": 14.85,
+       "provable": 0.01
+      }
+     }
+    },
+    "priced": {
+     "recall_by_class": {
+      "tone low": 0.0,
+      "tone mid": 0.0,
+      "tone high": 0.175,
+      "knock slow": 0.3,
+      "knock fast": 0.375,
+      "band up": 0.025,
+      "band down": 0.0,
+      "level up": 0.3,
+      "level down": 0.725,
+      "speed up": 0.85,
+      "speed down": 0.975
+     },
+     "recall_phone_still": 0.24444444444444444,
+     "recall_phone_moved": 0.17777777777777778,
+     "recall_by_strength": [
+      0.10666666666666667,
+      0.11627906976744186,
+      0.2835820895522388,
+      0.29310344827586204,
+      0.2972972972972973
+     ],
+     "am_says": {
+      "knock fast": 5,
+      "tone mid": 20,
+      "knock slow": 1,
+      "tone high": 3
+     },
+     "listening": {
+      "9": {
+       "mean": 0.09630000000000001,
+       "sd": 0.10941398955851629,
+       "minutes": 11.7,
+       "threshold_minutes": 1.35,
+       "provable": 0.1
+      },
+      "19": {
+       "mean": 0.0977,
+       "sd": 0.09390917006460137,
+       "minutes": 13.2,
+       "threshold_minutes": 2.85,
+       "provable": 0.05
+      },
+      "39": {
+       "mean": 0.10469999999999999,
+       "sd": 0.07143543316247974,
+       "minutes": 16.2,
+       "threshold_minutes": 5.85,
+       "provable": 0.025
+      },
+      "99": {
+       "mean": 0.10666666666666667,
+       "sd": 0.0,
+       "minutes": 25.2,
+       "threshold_minutes": 14.85,
+       "provable": 0.01
+      }
+     }
+    },
+    "raw_false_claims_healthy": 0.15333333333333332
+   },
+   "blind": {
+    "flat": {
+     "recall_by_class": {
+      "tone low": 0.0,
+      "tone mid": 0.0,
+      "tone high": 0.0,
+      "knock slow": 0.0,
+      "knock fast": 0.0,
+      "band up": 0.0,
+      "band down": 0.0,
+      "level up": 0.0,
+      "level down": 0.0,
+      "speed up": 0.0,
+      "speed down": 0.0
+     },
+     "recall_phone_still": 0.0,
+     "recall_phone_moved": 0.0,
+     "recall_by_strength": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "am_says": {},
+     "listening": {
+      "9": {
+       "mean": 0.0,
+       "sd": 0.0,
+       "minutes": 2.25,
+       "threshold_minutes": 1.35,
+       "provable": 0.1
+      },
+      "19": {
+       "mean": 0.0,
+       "sd": 0.0,
+       "minutes": 3.75,
+       "threshold_minutes": 2.85,
+       "provable": 0.05
+      },
+      "39": {
+       "mean": 0.0,
+       "sd": 0.0,
+       "minutes": 6.75,
+       "threshold_minutes": 5.85,
+       "provable": 0.025
+      },
+      "99": {
+       "mean": 0.0,
+       "sd": 0.0,
+       "minutes": 15.75,
+       "threshold_minutes": 14.85,
+       "provable": 0.01
+      }
+     }
+    },
+    "priced": {
+     "recall_by_class": {
+      "tone low": 0.0,
+      "tone mid": 0.0,
+      "tone high": 0.0,
+      "knock slow": 0.0,
+      "knock fast": 0.0,
+      "band up": 0.0,
+      "band down": 0.0,
+      "level up": 0.0,
+      "level down": 0.0,
+      "speed up": 0.0,
+      "speed down": 0.0
+     },
+     "recall_phone_still": 0.0,
+     "recall_phone_moved": 0.0,
+     "recall_by_strength": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "am_says": {},
+     "listening": {
+      "9": {
+       "mean": 0.0,
+       "sd": 0.0,
+       "minutes": 11.7,
+       "threshold_minutes": 1.35,
+       "provable": 0.1
+      },
+      "19": {
+       "mean": 0.0,
+       "sd": 0.0,
+       "minutes": 13.2,
+       "threshold_minutes": 2.85,
+       "provable": 0.05
+      },
+      "39": {
+       "mean": 0.0,
+       "sd": 0.0,
+       "minutes": 16.2,
+       "threshold_minutes": 5.85,
+       "provable": 0.025
+      },
+      "99": {
+       "mean": 0.0,
+       "sd": 0.0,
+       "minutes": 25.2,
+       "threshold_minutes": 14.85,
+       "provable": 0.01
+      }
+     }
+    },
+    "raw_false_claims_healthy": 1.0
+   },
+   "nolang": {
+    "flat": {
+     "recall_by_class": {
+      "tone low": 0.0,
+      "tone mid": 0.0,
+      "tone high": 0.125,
+      "knock slow": 0.35,
+      "knock fast": 0.475,
+      "band up": 0.0,
+      "band down": 0.05,
+      "level up": 0.675,
+      "level down": 0.7,
+      "speed up": 0.3,
+      "speed down": 0.25
+     },
+     "recall_phone_still": 0.31666666666666665,
+     "recall_phone_moved": 0.2111111111111111,
+     "recall_by_strength": [
+      0.02666666666666667,
+      0.3023255813953488,
+      0.43283582089552236,
+      0.27586206896551724,
+      0.2972972972972973
+     ],
+     "am_says": {
+      "knock fast": 3,
+      "band up": 12,
+      "tone high": 12,
+      "tone mid": 4
+     },
+     "listening": {
+      "9": {
+       "mean": 0.11286666666666668,
+       "sd": 0.10118082822353255,
+       "minutes": 2.25,
+       "threshold_minutes": 1.35,
+       "provable": 0.1
+      },
+      "19": {
+       "mean": 0.10593333333333332,
+       "sd": 0.07122668039435784,
+       "minutes": 3.75,
+       "threshold_minutes": 2.85,
+       "provable": 0.05
+      },
+      "39": {
+       "mean": 0.11663333333333334,
+       "sd": 0.0472957479883528,
+       "minutes": 6.75,
+       "threshold_minutes": 5.85,
+       "provable": 0.025
+      },
+      "99": {
+       "mean": 0.09333333333333334,
+       "sd": 0.0,
+       "minutes": 15.75,
+       "threshold_minutes": 14.85,
+       "provable": 0.01
+      }
+     }
+    },
+    "priced": {
+     "recall_by_class": {
+      "tone low": 0.0,
+      "tone mid": 0.0,
+      "tone high": 0.125,
+      "knock slow": 0.35,
+      "knock fast": 0.5,
+      "band up": 0.0,
+      "band down": 0.05,
+      "level up": 0.65,
+      "level down": 0.8,
+      "speed up": 0.3,
+      "speed down": 0.275
+     },
+     "recall_phone_still": 0.3333333333333333,
+     "recall_phone_moved": 0.21666666666666667,
+     "recall_by_strength": [
+      0.08,
+      0.3023255813953488,
+      0.43283582089552236,
+      0.27586206896551724,
+      0.2972972972972973
+     ],
+     "am_says": {
+      "knock fast": 7,
+      "band up": 14,
+      "tone high": 7,
+      "band down": 1,
+      "knock slow": 1
+     },
+     "listening": {
+      "9": {
+       "mean": 0.16066666666666665,
+       "sd": 0.11428619047519843,
+       "minutes": 11.7,
+       "threshold_minutes": 1.35,
+       "provable": 0.1
+      },
+      "19": {
+       "mean": 0.1599,
+       "sd": 0.07706123827479315,
+       "minutes": 13.2,
+       "threshold_minutes": 2.85,
+       "provable": 0.05
+      },
+      "39": {
+       "mean": 0.1734,
+       "sd": 0.03518200297500604,
+       "minutes": 16.2,
+       "threshold_minutes": 5.85,
+       "provable": 0.025
+      },
+      "99": {
+       "mean": 0.17333333333333334,
+       "sd": 0.0,
+       "minutes": 25.2,
+       "threshold_minutes": 14.85,
+       "provable": 0.01
+      }
+     }
+    },
+    "raw_false_claims_healthy": 0.04
+   },
+   "spectral rule": {
+    "flat": {
+     "recall_by_class": {
+      "tone low": 0.0,
+      "tone mid": 0.0,
+      "tone high": 0.0,
+      "knock slow": 0.0,
+      "knock fast": 0.0,
+      "band up": 0.0,
+      "band down": 0.0,
+      "level up": 0.0,
+      "level down": 0.0,
+      "speed up": 0.0,
+      "speed down": 0.0
+     },
+     "recall_phone_still": 0.0,
+     "recall_phone_moved": 0.0,
+     "recall_by_strength": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "am_says": {
+      "spoke": 8
+     },
+     "listening": {
+      "9": {
+       "mean": 0.21369999999999997,
+       "sd": 0.15463390098336566,
+       "minutes": 2.25,
+       "threshold_minutes": 1.35,
+       "provable": 0.1
+      },
+      "19": {
+       "mean": 0.18766666666666665,
+       "sd": 0.09281941846642029,
+       "minutes": 3.75,
+       "threshold_minutes": 2.85,
+       "provable": 0.05
+      },
+      "39": {
+       "mean": 0.21800000000000005,
+       "sd": 0.07718376340483361,
+       "minutes": 6.75,
+       "threshold_minutes": 5.85,
+       "provable": 0.025
+      },
+      "99": {
+       "mean": 0.21333333333333335,
+       "sd": 0.0,
+       "minutes": 15.75,
+       "threshold_minutes": 14.85,
+       "provable": 0.01
+      }
+     }
+    },
+    "priced": {
+     "recall_by_class": {
+      "tone low": 0.0,
+      "tone mid": 0.0,
+      "tone high": 0.0,
+      "knock slow": 0.0,
+      "knock fast": 0.0,
+      "band up": 0.0,
+      "band down": 0.0,
+      "level up": 0.0,
+      "level down": 0.0,
+      "speed up": 0.0,
+      "speed down": 0.0
+     },
+     "recall_phone_still": 0.0,
+     "recall_phone_moved": 0.0,
+     "recall_by_strength": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "am_says": {
+      "spoke": 8
+     },
+     "listening": {
+      "9": {
+       "mean": 0.21369999999999997,
+       "sd": 0.15463390098336566,
+       "minutes": 11.7,
+       "threshold_minutes": 1.35,
+       "provable": 0.1
+      },
+      "19": {
+       "mean": 0.18766666666666665,
+       "sd": 0.09281941846642029,
+       "minutes": 13.2,
+       "threshold_minutes": 2.85,
+       "provable": 0.05
+      },
+      "39": {
+       "mean": 0.21800000000000005,
+       "sd": 0.07718376340483361,
+       "minutes": 16.2,
+       "threshold_minutes": 5.85,
+       "provable": 0.025
+      },
+      "99": {
+       "mean": 0.21333333333333335,
+       "sd": 0.0,
+       "minutes": 25.2,
+       "threshold_minutes": 14.85,
+       "provable": 0.01
+      }
+     }
+    }
+   },
+   "mn10 distance": {
+    "flat": {
+     "recall_by_class": {
+      "tone low": 0.0,
+      "tone mid": 0.0,
+      "tone high": 0.0,
+      "knock slow": 0.0,
+      "knock fast": 0.0,
+      "band up": 0.0,
+      "band down": 0.0,
+      "level up": 0.0,
+      "level down": 0.0,
+      "speed up": 0.0,
+      "speed down": 0.0
+     },
+     "recall_phone_still": 0.0,
+     "recall_phone_moved": 0.0,
+     "recall_by_strength": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "am_says": {
+      "spoke": 38
+     },
+     "listening": {
+      "9": {
+       "mean": 0.08833333333333332,
+       "sd": 0.09756764035500932,
+       "minutes": 2.25,
+       "threshold_minutes": 1.35,
+       "provable": 0.1
+      },
+      "19": {
+       "mean": 0.0798,
+       "sd": 0.05494607457417783,
+       "minutes": 3.75,
+       "threshold_minutes": 2.85,
+       "provable": 0.05
+      },
+      "39": {
+       "mean": 0.09073333333333335,
+       "sd": 0.03629992347711555,
+       "minutes": 6.75,
+       "threshold_minutes": 5.85,
+       "provable": 0.025
+      },
+      "99": {
+       "mean": 0.09333333333333334,
+       "sd": 0.0,
+       "minutes": 15.75,
+       "threshold_minutes": 14.85,
+       "provable": 0.01
+      }
+     }
+    },
+    "priced": {
+     "recall_by_class": {
+      "tone low": 0.0,
+      "tone mid": 0.0,
+      "tone high": 0.0,
+      "knock slow": 0.0,
+      "knock fast": 0.0,
+      "band up": 0.0,
+      "band down": 0.0,
+      "level up": 0.0,
+      "level down": 0.0,
+      "speed up": 0.0,
+      "speed down": 0.0
+     },
+     "recall_phone_still": 0.0,
+     "recall_phone_moved": 0.0,
+     "recall_by_strength": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "am_says": {
+      "spoke": 38
+     },
+     "listening": {
+      "9": {
+       "mean": 0.08833333333333332,
+       "sd": 0.09756764035500932,
+       "minutes": 11.7,
+       "threshold_minutes": 1.35,
+       "provable": 0.1
+      },
+      "19": {
+       "mean": 0.0798,
+       "sd": 0.05494607457417783,
+       "minutes": 13.2,
+       "threshold_minutes": 2.85,
+       "provable": 0.05
+      },
+      "39": {
+       "mean": 0.09073333333333335,
+       "sd": 0.03629992347711555,
+       "minutes": 16.2,
+       "threshold_minutes": 5.85,
+       "provable": 0.025
+      },
+      "99": {
+       "mean": 0.09333333333333334,
+       "sd": 0.0,
+       "minutes": 25.2,
+       "threshold_minutes": 14.85,
+       "provable": 0.01
+      }
+     }
+    }
+   },
+   "verifier": {
+    "flat": {
+     "recall_by_class": {
+      "tone low": 0.075,
+      "tone mid": 0.1,
+      "tone high": 0.075,
+      "knock slow": 0.0,
+      "knock fast": 0.0,
+      "band up": 0.0,
+      "band down": 0.0,
+      "level up": 0.025,
+      "level down": 0.05,
+      "speed up": 0.0,
+      "speed down": 0.0
+     },
+     "recall_phone_still": 0.044444444444444446,
+     "recall_phone_moved": 0.027777777777777776,
+     "recall_by_strength": [
+      0.0,
+      0.0,
+      0.0,
+      0.05172413793103448,
+      0.13513513513513514
+     ],
+     "am_says": {
+      "spoke": 4
+     },
+     "listening": {
+      "9": {
+       "mean": 0.09043333333333335,
+       "sd": 0.08773337765956327,
+       "minutes": 2.25,
+       "threshold_minutes": 1.35,
+       "provable": 0.1
+      },
+      "19": {
+       "mean": 0.09230000000000001,
+       "sd": 0.051042890461519386,
+       "minutes": 3.75,
+       "threshold_minutes": 2.85,
+       "provable": 0.05
+      },
+      "39": {
+       "mean": 0.09926666666666667,
+       "sd": 0.025723227722127803,
+       "minutes": 6.75,
+       "threshold_minutes": 5.85,
+       "provable": 0.025
+      },
+      "99": {
+       "mean": 0.1,
+       "sd": 0.0,
+       "minutes": 15.75,
+       "threshold_minutes": 14.85,
+       "provable": 0.01
+      }
+     }
+    },
+    "priced": {
+     "recall_by_class": {
+      "tone low": 0.075,
+      "tone mid": 0.075,
+      "tone high": 0.075,
+      "knock slow": 0.0,
+      "knock fast": 0.0,
+      "band up": 0.0,
+      "band down": 0.0,
+      "level up": 0.2,
+      "level down": 0.225,
+      "speed up": 0.0,
+      "speed down": 0.0
+     },
+     "recall_phone_still": 0.1,
+     "recall_phone_moved": 0.044444444444444446,
+     "recall_by_strength": [
+      0.02666666666666667,
+      0.011627906976744186,
+      0.05970149253731343,
+      0.06896551724137931,
+      0.20270270270270271
+     ],
+     "am_says": {
+      "spoke": 4
+     },
+     "listening": {
+      "9": {
+       "mean": 0.11653333333333332,
+       "sd": 0.11575253296964559,
+       "minutes": 11.7,
+       "threshold_minutes": 1.35,
+       "provable": 0.1
+      },
+      "19": {
+       "mean": 0.1313,
+       "sd": 0.08759045483257738,
+       "minutes": 13.2,
+       "threshold_minutes": 2.85,
+       "provable": 0.05
+      },
+      "39": {
+       "mean": 0.12906666666666666,
+       "sd": 0.07222508028532902,
+       "minutes": 16.2,
+       "threshold_minutes": 5.85,
+       "provable": 0.025
+      },
+      "99": {
+       "mean": 0.16666666666666666,
+       "sd": 0.0,
+       "minutes": 25.2,
+       "threshold_minutes": 14.85,
+       "provable": 0.01
+      }
+     }
+    },
+    "raw_false_claims_healthy": 0.5666666666666667
+   },
+   "verifier, sayable kinds": {
+    "flat": {
+     "recall_by_class": {
+      "tone low": 0.075,
+      "tone mid": 0.1,
+      "tone high": 0.075,
+      "knock slow": 0.0,
+      "knock fast": 0.0,
+      "band up": 0.0,
+      "band down": 0.0,
+      "level up": 0.025,
+      "level down": 0.05,
+      "speed up": 0.0,
+      "speed down": 0.0
+     },
+     "recall_phone_still": 0.044444444444444446,
+     "recall_phone_moved": 0.027777777777777776,
+     "recall_by_strength": [
+      0.0,
+      0.0,
+      0.0,
+      0.05172413793103448,
+      0.13513513513513514
+     ],
+     "am_says": {
+      "spoke": 4
+     },
+     "listening": {
+      "9": {
+       "mean": 0.09040000000000001,
+       "sd": 0.08757381648262985,
+       "minutes": 2.25,
+       "threshold_minutes": 1.35,
+       "provable": 0.1
+      },
+      "19": {
+       "mean": 0.09230000000000001,
+       "sd": 0.051042890461519386,
+       "minutes": 3.75,
+       "threshold_minutes": 2.85,
+       "provable": 0.05
+      },
+      "39": {
+       "mean": 0.09926666666666667,
+       "sd": 0.025723227722127803,
+       "minutes": 6.75,
+       "threshold_minutes": 5.85,
+       "provable": 0.025
+      },
+      "99": {
+       "mean": 0.1,
+       "sd": 0.0,
+       "minutes": 15.75,
+       "threshold_minutes": 14.85,
+       "provable": 0.01
+      }
+     }
+    },
+    "priced": {
+     "recall_by_class": {
+      "tone low": 0.075,
+      "tone mid": 0.075,
+      "tone high": 0.075,
+      "knock slow": 0.0,
+      "knock fast": 0.0,
+      "band up": 0.0,
+      "band down": 0.0,
+      "level up": 0.2,
+      "level down": 0.225,
+      "speed up": 0.0,
+      "speed down": 0.0
+     },
+     "recall_phone_still": 0.1,
+     "recall_phone_moved": 0.044444444444444446,
+     "recall_by_strength": [
+      0.02666666666666667,
+      0.011627906976744186,
+      0.05970149253731343,
+      0.06896551724137931,
+      0.20270270270270271
+     ],
+     "am_says": {
+      "spoke": 4
+     },
+     "listening": {
+      "9": {
+       "mean": 0.10906666666666666,
+       "sd": 0.10935170577341516,
+       "minutes": 11.7,
+       "threshold_minutes": 1.35,
+       "provable": 0.1
+      },
+      "19": {
+       "mean": 0.12026666666666667,
+       "sd": 0.07914498650507742,
+       "minutes": 13.2,
+       "threshold_minutes": 2.85,
+       "provable": 0.05
+      },
+      "39": {
+       "mean": 0.11770000000000001,
+       "sd": 0.06324413894671277,
+       "minutes": 16.2,
+       "threshold_minutes": 5.85,
+       "provable": 0.025
+      },
+      "99": {
+       "mean": 0.14666666666666667,
+       "sd": 0.0,
+       "minutes": 25.2,
+       "threshold_minutes": 14.85,
+       "provable": 0.01
+      }
+     }
+    },
+    "raw_false_claims_healthy": 0.5666666666666667
+   }
+  }
+ },
+ "calib": {
+  "hearing": [
+   -2.1156342533683925,
+   -0.8011058579228053,
+   -1.0919628251818563,
+   -0.515621465845977,
+   -0.4172466440914616,
+   0.2638341981881652,
+   -0.0545744925059797,
+   -0.13511762515899545,
+   0.629901617507986,
+   0.13405936731290155,
+   2.4221653146003033,
+   1.6813026664661188,
+   -0.004598448625952189
+  ],
+  "blind": [
+   -0.4662592409507552,
+   0.01490398875960814,
+   0.47837183783135606,
+   -0.17050246719014028,
+   -0.056185356056409674,
+   -0.11798817373460554,
+   -0.3001235658941181,
+   0.055271080966889985,
+   0.017657188899961006,
+   0.24164475477617778,
+   0.08981599038690886,
+   0.213393962198609,
+   -0.7019872775243002
+  ],
+  "nolang": [
+   -2.098002237243606,
+   -0.4137823599165643,
+   -0.2818584913104648,
+   -0.11874655331064386,
+   -0.00691050662811883,
+   1.0093251584229859,
+   0.041972270085552585,
+   0.00015467930320107223,
+   0.6535112880956261,
+   0.3137007942076972,
+   0.4213242097428542,
+   0.4793117485514746,
+   -0.05656580143623159
+  ]
+ },
+ "model_bar": "priced",
+ "note": "The model's bar, the bias terms and the checkpoints were all picked on these units, so these numbers lean high.",
+ "G1_dev": true
+}

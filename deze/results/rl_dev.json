@@ -1,0 +1,79 @@
+{
+ "label": "development units",
+ "versions": {
+  "python": "3.13.16",
+  "torch": "2.11.0+cu130",
+  "cuda": "13.0",
+  "transformers": "5.20.2",
+  "numpy": "2.1.3",
+  "scipy": "1.16.3",
+  "lm": "HuggingFaceTB/SmolLM2-135M-Instruct",
+  "lm_revision": "12fd25f77366fa6b3b4b768ec3050bf629380bac",
+  "cpus": 4,
+  "core_sha256": "1337f6d0a2c85518fbc8a90efe3e48ddddfa434dea92416d58ab1f337836630e",
+  "spec_sha256": "41cefe3eaef6ffe97a51416836ba59d6030678e703f18e094d88b21ac4c38b7d",
+  "verifier": "0.3.0",
+  "verifier_sha256": "614cd2ff16c38fc1bfb67f101fe94151bdc6f5dc8d8a0e2caa994cc35ebf5225",
+  "script_sha256": "f83465f714ec3703021d5dd4319294438cde6f806e48153070d47aea7b8265f1"
+ },
+ "exit_codes": [
+  0,
+  0
+ ],
+ "arms": {
+  "A": {
+   "start": {
+    "f1": 0.38968481375358166,
+    "tp": 136,
+    "fp": 170,
+    "fn": 256,
+    "silent": 0.405,
+    "malformed": 0.0
+   },
+   "end": {
+    "f1": 0.3776978417266187,
+    "tp": 105,
+    "fp": 59,
+    "fn": 287,
+    "silent": 0.625,
+    "malformed": 0.0
+   },
+   "stopped": "finished"
+  },
+  "B": {
+   "start": {
+    "f1": 0.3902439024390244,
+    "tp": 136,
+    "fp": 169,
+    "fn": 256,
+    "silent": 0.405,
+    "malformed": 0.0
+   },
+   "end": {
+    "f1": 0.41785714285714287,
+    "tp": 117,
+    "fp": 51,
+    "fn": 275,
+    "silent": 0.6225,
+    "malformed": 0.0
+   },
+   "stopped": "finished"
+  }
+ },
+ "G7 RL in bits": {
+  "passed": true,
+  "true_claims": 105,
+  "false_arm_A": 59,
+  "false_arm_B": 40,
+  "raw": {
+   "A": [
+    105,
+    59
+   ],
+   "B": [
+    117,
+    51
+   ]
+  }
+ }
+}

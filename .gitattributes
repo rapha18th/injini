@@ -1,2 +1,10 @@
 # Consent texts are hashed byte for byte. Never convert their line endings.
 android/app/src/main/assets/deze1/*.txt -text
+# Deze-1 v0: these files match published SHA-256 hashes. Never convert their line endings.
+deze/*.py -text
+deze/deviations.md -text
+deze/results/* -text
+# and these are binary
+deze/*.npy binary
+deze/*.gz binary
+deze/results/*.png binary
