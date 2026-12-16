@@ -152,6 +152,43 @@ How to read it:
 
 Two adversarial review passes (signal processing, reward hacking, robustness) found 42 confirmed defects in earlier drafts. Each is fixed and has a regression test in `tests/test_deze_verify.py`.
 
+## Deze-1 v0: pass marks, published before the result
+
+A first Deze-1 language model is in training as this section is written (16 December 2026). No final test result exists yet. The marks below were fixed before training started. They go up now so the result can be held to them, pass or fail.
+
+**The question.** Can a small language model hear a known change in a machine it never met, name it, and stay quiet when nothing changed?
+
+**The build.** SmolLM2-135M reads a machine's healthy clips and one new clip through a frozen mn10 encoder, a fine spectrum, an envelope rhythm and loudness. It trains on MIMII 2019 (CC BY-SA 4.0): fan, pump, slider and valve. The changes are ours, added to healthy clips: tones, knocks, band shifts, level and speed. The reward and the labels come from what we added. In v0 the verifier above is a rival to beat.
+
+**The split.** Machine ids 00 and 02 train. Id 04 is for development. Id 06, one unit of each type, is sealed and opened once. These are unheard units of machine types the model has heard. The test changes come from a second change-maker that training never uses.
+
+**The rivals.** The same model with its hearing set to zero. A network with the same ears and no language. The verifier, tuned to the same 10% false-alarm bar, at its best of four versions.
+
+| Gate | Passes when |
+|---|---|
+| G1 Hears | Claim F1 beats the deaf model by at least 0.20, and swapping in another clip leaves at most half of F1 |
+| G2 Compares | Swapping in another unit's healthy baseline lowers F1 by at least 0.10 |
+| G3 Beats hand-written rules | Recall at the 10% bar beats the verifier by at least 10 points on 3 of 4 units, the pooled 95% interval sits above 0, and false alarms on healthy test clips stay at or below 15% |
+| G4 Carries information | Acoustic bits: the model's 95% interval sits above 0 and the deaf model's does not |
+| G5 Language earns its place | F1 beats the no-language network by more than 2 points, interval above 0 |
+| G6 Price helps | Pricing each kind of claim by how often healthy clips trigger it beats one flat bar on recall at 10%, interval above 0 |
+| G7 Paying in bits helps | Reinforcement learning paid in bits makes at least 25% fewer false claims than plain +1 and -1 at equal recall, on development units |
+
+G1 alone makes a first model worth citing. A full pass is G1 to G4. Every failed gate will be listed here.
+
+**Known limits.** We wrote the changes, the grammar and one of the rivals, so only outside recordings can break that circle. Added sounds are cleaner than real faults. Healthy clips of one machine may come from one session. In an early pilot the verifier, held to the same bar, named few of the faint changes, so G3 is easier than it looks. No field recording is used. The model names changes. It does not name causes.
+
+Files frozen at 13:36 Harare time, before the training run was pushed (SHA-256):
+
+```
+41cefe3eaef6ffe97a51416836ba59d6030678e703f18e094d88b21ac4c38b7d  spec
+1337f6d0a2c85518fbc8a90efe3e48ddddfa434dea92416d58ab1f337836630e  claim grammar and scorer
+479f579458d71def5c0fc62c9123204d5f5d7197e5882b348690bccb7c938a60  training and test script
+1e65702db0ecb615a64ea3a217353c23d1f6c76fb05e72462dfa332c3a6eff79  logged deviations
+d69a6d8fd617397e0051615f164914ec245ce632bacdc4e7ae0a5e40ae849935  training and development index
+5497423e71ed2037d3b072cbc1432b753164f234d8b52d1af1a8f7e79df1fd29  sealed test index
+```
+
 ## Limitations
 
 - The public HuggingFace mirror used for evaluation holds 5 of the 7 official DCASE 2025 machine types. ToyCar and ToyTrain are missing. Every result here covers bearing, fan, gearbox, slider, and valve.
