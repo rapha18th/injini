@@ -154,6 +154,30 @@ Two adversarial review passes (signal processing, reward hacking, robustness) fo
 
 ## Deze-1 v0: pass marks, published before the result
 
+### Result: it hears, and it does not yet know the machine well enough
+
+The sealed test ran once, on 16 December 2026, after the pass marks below were public. Three of the six sealed gates passed. This is not a full pass.
+
+| Gate | Sealed test | Measured |
+|---|---|---|
+| G1 Hears | pass | Claim F1 0.35 (0.33 to 0.36). The deaf model scores 0.00. With another clip swapped in, F1 falls to 0.02. |
+| G2 Compares | **fail** | With another unit's healthy baseline, F1 falls by 0.09 (0.08 to 0.10), to 0.26. The mark was 0.10. |
+| G3 Beats hand-written rules | **fail** | It named 22% of single changes against 14% for the verifier. The gap of 8 points misses the mark of 10, it led by 10 points on 1 of 4 units, and false alarms were 17% against a limit of 15%. |
+| G4 Carries information | pass | 1.72 acoustic bits (1.65 to 1.80) out of a possible 3.58. The deaf model carries none. |
+| G5 Language earns its place | pass | F1 0.35 against 0.27 for the same ears with no language. Gap 0.08 (0.06 to 0.10). |
+| G6 Price helps | **fail** | Priced and flat bars name the same share, 22%. |
+| G7 Paying in bits helps | pass, development units only | 40 false claims against 59 at equal recall, from one run of each. |
+
+Brackets hold 95% intervals.
+
+**What it means.** A 135M language model can hear a known change in a factory machine it never met and put it in words. It still leans on today's sound more than on the machine's own healthy past, and it speaks too often when nothing changed. Those two failures are the work ahead, and they need many healthy recordings of the same real machines.
+
+**It is no fault detector.** On real MIMII faults it reaches an AUC of 0.75. The frozen encoder alone, as distance from the baseline, reaches 0.79.
+
+**Read with care.** Four units support no claim about machines in general. The English is templated, and AI helped write the wordings. The healthy clips sit in one corpus. A harmless resample of a healthy clip, an edit it never trained on, made it speak 14% of the time.
+
+### The pass marks, as published at 14:18 Harare time, before the sealed test
+
 A first Deze-1 language model is in training as this section is written (16 December 2026). No final test result exists yet. The marks below were fixed before training started. They go up now so the result can be held to them, pass or fail.
 
 **The question.** Can a small language model hear a known change in a machine it never met, name it, and stay quiet when nothing changed?
