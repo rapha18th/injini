@@ -11,7 +11,7 @@
 
 A mechanic listens to a machine and says what is different. Deze-1 is an open attempt to do that in writing. It joins a 135M language model to a frozen acoustic encoder. It is built in Harare, Zimbabwe, with old machines in mind.
 
-This is v0, released on 16 December 2026 as research. It hears. It is also wrong often: it named 22% of single changes we added to the sound of four machines it had never heard. Three of six sealed gates passed. The marks were public before the result, and the failures are listed beside the passes.
+This is v0, released on 16 December 2026 as research. It hears. It is also wrong often: it named 22% of single changes we added, speed changes aside, to the sound of four machines it had never heard. Three of six sealed gates passed. The marks were public before the result, and the failures are listed beside the passes.
 
 [Results](#results) · [Sample answers](#what-it-says) · [Run it](#run-it) · [The road here](#the-road-here) · [Limits](#limits-of-v0) · [Pass marks](#deze-1-v0-pass-marks-published-before-the-result) · [Injini, the ear](#injini-the-ear)
 
@@ -53,7 +53,7 @@ Sealed test, 16 December 2026, four unheard units of known machine types. Bracke
 | Same ears, no language model | 0.27 (0.25 to 0.29) | 21% | 24% | 1.25 |
 | Hand-written rules, the verifier | 0.18 (0.17 to 0.19) | 14% | 16% | |
 
-*Changes named* counts clips with one added change. *False alarms* counts healthy clips that drew a claim. Both are read at a bar that aimed for 10% false alarms. No system that spoke held to it.
+*Changes named* counts clips with one added change other than speed, which is scored apart. *False alarms* counts healthy clips that drew a claim. Both are read at a bar that aimed for 10% false alarms. In this table, no system that spoke held to it.
 
 **What passed.** It hears (G1). Its words carry information about the sound (G4). Language earns its place over the same ears without it (G5).
 
